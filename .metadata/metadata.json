@@ -1,0 +1,15 @@
+{
+  "name": "Shattered World",
+  "id": "shattered_world",
+  "version": "0.1.0",
+  "supported_game_version": "1.*",
+  "short_description": "Every province in Europe, North Africa, the Levant and Anatolia starts as its own independent monarchy. Reforge the great nations.",
+  "tags": [
+    "Alternative History",
+    "Map"
+  ],
+  "relationships": [],
+  "game_custom_data": {
+    "replace_paths": []
+  }
+}

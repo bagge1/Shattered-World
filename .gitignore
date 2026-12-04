@@ -1,0 +1,10 @@
+# Vanilla copies and generator scratch output
+/vanilla/
+/tools/out/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Throwaway exports
+*.tgz

@@ -1,0 +1,64 @@
+# Shattered World: generation plan
+
+## Rules (agreed)
+
+- **Scope:** Europe, North Africa, the Levant and Anatolia. Every EU5 *province* (not location)
+  in scope becomes one independent country named after the province.
+- **Identity:** each country takes the majority culture and religion of its province capital
+  (the location that vanilla uses as the province's main/capital location, else the most
+  populous location).
+- **Government:** all start as monarchies with `ruler = random` and a generated dynasty.
+- **Rest of Asia:** vanilla countries removed, land barren and uncolonizable.
+- **New World:** untouched (vanilla).
+- **Formables:** major 1337 nations (Castile, Aragon, Portugal, France, England, Bohemia,
+  Austria, Brandenburg, Sweden, Poland, Hungary, ...) plus vanilla formables. Small minors are
+  skipped unless they gate unique advancements.
+  - Requirement: own the nation's 1337 capital + 60-70% of its 1337 core locations
+    (subject/vassal land counts).
+  - France: 60-70% of the whole France region, Gascony included.
+  - England: England only (not Gascony).
+  - Republic formables (e.g. Venice) switch government type on formation.
+
+## How it works now
+
+`tools/generate.py` reads a vanilla copy and writes:
+
+| Output | Kind |
+|---|---|
+| `in_game/setup/countries/sw_countries.txt` | new file (additive) |
+| `in_game/localization/english/sw_countries_l_english.yml` | new file (additive) |
+| `main_menu/setup/1337/10_countries.txt` | full override: vanilla minus removed countries, plus our nations |
+| `main_menu/setup/1337/{05,07,11,12,13,15,16,18,20,23,25,26,27}_*.txt` | filtered copies: entries for removed countries dropped |
+
+Vanilla country definitions are left alone, so nothing that only names a tag breaks.
+
+Rules the generator applies:
+- A province becomes a nation if it has populated land. Capital = its highest-ranked town
+  (then a vanilla capital, then most people). Culture/religion = majority pops in the capital.
+- A vanilla country is removed if its capital is in scope or in the barren area.
+  Its characters move to the new nation holding its old capital (keeps family trees intact);
+  characters of removed Asian countries are deleted along with references to them.
+- Buildings follow their location's new owner. Wars, subjects, rivalries, opinions, armies
+  and colonies involving removed countries are dropped (everyone starts independent).
+- International organisations: religious ones and the HRE are kept. HRE members = every
+  nation with its capital in vanilla HRE land; leader = the nation holding the old
+  emperor's capital. Political IOs (Tatar Yoke, Ilkhanate, Lordship of Ireland, ...) are removed.
+- Government template: inherited from the 1337 owner of the capital if it is a monarchy
+  template of the same religion (subject templates excluded), else by religion; `_no_coast`
+  variant for landlocked provinces. Government `monarchy`, `ruler = random`.
+
+## Next steps
+
+1. Test in game, fix `error.log` issues.
+2. Barren Asia: countries are already removed, but the land still has pops and can be colonised.
+   Options: make locations wasteland (override `location_templates.txt`), or remove pops
+   (override `06_pops.txt`) and block colonisation by trigger.
+3. Formable decisions for major nations (65% of 1337 core + capital, France/England overrides,
+   republics switch government).
+4. 1658 bookmark is untouched for now.
+
+## Open questions
+
+- Scope edges: Iraq/Jazira (now barren), Arabia (barren), Caucasus, Urals, Greenland/Iceland
+  (now nations), sub-Saharan Africa (now vanilla).
+- Formation threshold: fixed 65% or per nation.
