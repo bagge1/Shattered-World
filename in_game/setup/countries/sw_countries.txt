@@ -226,57 +226,9 @@ VAE = { # vasterbotten_province
 	difficulty = 3
 }
 
-NOA = { # norra_osterbotten_province
-	color = rgb { 165 69 178 }
-	color2 = rgb { 90 186 77 }
-	culture_definition = kvens
-	religion_definition = muinaisusko
-	difficulty = 3
-}
-
 UME = { # ume_lappmark_province
 	color = rgb { 126 32 181 }
 	color2 = rgb { 129 223 74 }
-	culture_definition = sapmi
-	religion_definition = sapmi_shamanism
-	difficulty = 3
-}
-
-PIT = { # pite_lappmark_province
-	color = rgb { 155 101 153 }
-	color2 = rgb { 100 154 102 }
-	culture_definition = sapmi
-	religion_definition = sapmi_shamanism
-	difficulty = 3
-}
-
-LUL = { # lule_lappmark_province
-	color = rgb { 114 74 30 }
-	color2 = rgb { 141 181 225 }
-	culture_definition = sapmi
-	religion_definition = sapmi_shamanism
-	difficulty = 3
-}
-
-TOE = { # torne_lappmark_province
-	color = rgb { 140 56 170 }
-	color2 = rgb { 115 199 85 }
-	culture_definition = sapmi
-	religion_definition = sapmi_shamanism
-	difficulty = 3
-}
-
-KEM = { # kemi_lappmark_province
-	color = rgb { 135 64 55 }
-	color2 = rgb { 120 191 200 }
-	culture_definition = sapmi
-	religion_definition = sapmi_shamanism
-	difficulty = 3
-}
-
-KAJ = { # kajanaland_province
-	color = rgb { 179 48 186 }
-	color2 = rgb { 76 207 69 }
 	culture_definition = sapmi
 	religion_definition = sapmi_shamanism
 	difficulty = 3
@@ -301,7 +253,7 @@ FIL = { # finland_province
 NYL = { # nyland_province
 	color = rgb { 110 76 173 }
 	color2 = rgb { 145 179 82 }
-	culture_definition = tavastian
+	culture_definition = finnish
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -322,19 +274,11 @@ TAD = { # tavastland_province
 	difficulty = 3
 }
 
-SAX = { # savolax_province
-	color = rgb { 43 55 114 }
-	color2 = rgb { 212 200 141 }
-	culture_definition = savonian
-	religion_definition = muinaisusko
-	difficulty = 3
-}
-
 VYB = { # vyborg_province
 	color = rgb { 85 77 127 }
 	color2 = rgb { 170 178 128 }
-	culture_definition = tavastian
-	religion_definition = catholic
+	culture_definition = karelian
+	religion_definition = orthodox
 	difficulty = 3
 }
 
@@ -485,7 +429,7 @@ FIM = { # finnmark_province
 AUN = { # aunus_karelia_province
 	color = rgb { 87 155 99 }
 	color2 = rgb { 168 100 156 }
-	culture_definition = karelian
+	culture_definition = vepsian
 	religion_definition = muinaisusko
 	difficulty = 3
 }
@@ -495,14 +439,6 @@ INN = { # inner_aunus_karelia_province
 	color2 = rgb { 95 177 148 }
 	culture_definition = karelian
 	religion_definition = muinaisusko
-	difficulty = 3
-}
-
-INE = { # inner_white_karelia_province
-	color = rgb { 191 191 70 }
-	color2 = rgb { 64 64 185 }
-	culture_definition = sapmi
-	religion_definition = sapmi_shamanism
 	difficulty = 3
 }
 
@@ -519,30 +455,6 @@ WHI = { # white_karelia_province
 	color2 = rgb { 97 109 169 }
 	culture_definition = karelian
 	religion_definition = muinaisusko
-	difficulty = 3
-}
-
-NOH = { # north_kola_province
-	color = rgb { 76 158 163 }
-	color2 = rgb { 179 97 92 }
-	culture_definition = sapmi
-	religion_definition = sapmi_shamanism
-	difficulty = 3
-}
-
-SUH = { # south_kola_province
-	color = rgb { 193 112 165 }
-	color2 = rgb { 62 143 90 }
-	culture_definition = sapmi
-	religion_definition = sapmi_shamanism
-	difficulty = 3
-}
-
-WET = { # western_kola_province
-	color = rgb { 66 97 181 }
-	color2 = rgb { 189 158 74 }
-	culture_definition = sapmi
-	religion_definition = sapmi_shamanism
 	difficulty = 3
 }
 
@@ -725,7 +637,7 @@ SUO = { # south_holland_province
 GEE = { # gelderland_province
 	color = rgb { 107 127 165 }
 	color2 = rgb { 148 128 90 }
-	culture_definition = low_franconian
+	culture_definition = westphalian
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -765,7 +677,7 @@ NAU = { # namur_province
 WEU = { # west_luxembourg_province
 	color = rgb { 72 53 214 }
 	color2 = rgb { 183 202 41 }
-	culture_definition = walloon
+	culture_definition = lorrain
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -789,7 +701,7 @@ HOS = { # holstein_province
 NEA = { # neumark_province
 	color = rgb { 114 79 57 }
 	color2 = rgb { 141 176 198 }
-	culture_definition = brandenburgish
+	culture_definition = greater_polish
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -813,7 +725,7 @@ PRI = { # prignitz_province
 UCK = { # uckermark_province
 	color = rgb { 121 69 188 }
 	color2 = rgb { 134 186 67 }
-	culture_definition = markish
+	culture_definition = polabian
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -821,7 +733,7 @@ UCK = { # uckermark_province
 MIL = { # mittelmark_province
 	color = rgb { 93 211 136 }
 	color2 = rgb { 162 44 119 }
-	culture_definition = markish
+	culture_definition = brandenburgish
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -829,7 +741,7 @@ MIL = { # mittelmark_province
 FLM = { # flaming_province
 	color = rgb { 174 198 107 }
 	color2 = rgb { 81 57 148 }
-	culture_definition = brandenburgish
+	culture_definition = saxon
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -853,7 +765,7 @@ EIF = { # eifel_province
 HUS = { # hunsruck_province
 	color = rgb { 56 178 48 }
 	color2 = rgb { 199 77 207 }
-	culture_definition = rhine_franconian
+	culture_definition = moselle_franconian
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -957,7 +869,7 @@ MUE = { # munsterland_province
 OSE = { # ostwestphalia_province
 	color = rgb { 177 188 96 }
 	color2 = rgb { 78 67 159 }
-	culture_definition = angrian
+	culture_definition = westphalian
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -973,7 +885,7 @@ LPE = { # lippe_province
 SAE = { # sauerland_province
 	color = rgb { 160 170 42 }
 	color2 = rgb { 95 85 213 }
-	culture_definition = rhine_franconian
+	culture_definition = angrian
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -981,7 +893,7 @@ SAE = { # sauerland_province
 RUH = { # ruhr_province
 	color = rgb { 112 201 195 }
 	color2 = rgb { 143 54 60 }
-	culture_definition = low_franconian
+	culture_definition = westphalian
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -1021,7 +933,7 @@ ELB = { # elbmarch_province
 HAO = { # hanover_province
 	color = rgb { 163 97 27 }
 	color2 = rgb { 92 158 228 }
-	culture_definition = eastphalian
+	culture_definition = angrian
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -1045,7 +957,7 @@ LEN = { # leine_province
 LUU = { # luneburger_heide_province
 	color = rgb { 219 111 111 }
 	color2 = rgb { 36 144 144 }
-	culture_definition = polabian
+	culture_definition = lower_saxon
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -1053,7 +965,7 @@ LUU = { # luneburger_heide_province
 AER = { # aller_province
 	color = rgb { 153 130 91 }
 	color2 = rgb { 102 125 164 }
-	culture_definition = angrian
+	culture_definition = lower_saxon
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -1061,7 +973,7 @@ AER = { # aller_province
 HAR = { # harz_province
 	color = rgb { 93 55 142 }
 	color2 = rgb { 162 200 113 }
-	culture_definition = saxon
+	culture_definition = eastphalian
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -1109,7 +1021,7 @@ LEP = { # leipziger_bucht_province
 VOT = { # vogtland_province
 	color = rgb { 72 168 28 }
 	color2 = rgb { 183 87 227 }
-	culture_definition = east_franconian
+	culture_definition = saxon
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -1189,7 +1101,7 @@ STO = { # stolp_province
 PYR = { # pyritz_province
 	color = rgb { 98 147 48 }
 	color2 = rgb { 157 108 207 }
-	culture_definition = eastern_pomeranian
+	culture_definition = kashubian
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -1261,7 +1173,7 @@ SAZ = { # salzburger_land_province
 PIZ = { # pinzgau_province
 	color = rgb { 142 118 47 }
 	color2 = rgb { 113 137 208 }
-	culture_definition = southern_bavarian
+	culture_definition = danube_bavarian
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -1357,7 +1269,7 @@ OBI = { # oberinntal_province
 VOA = { # vorarlberg_province
 	color = rgb { 180 188 116 }
 	color2 = rgb { 75 67 139 }
-	culture_definition = romansh
+	culture_definition = high_alemannic
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -1373,7 +1285,7 @@ BEB = { # bern_province
 OBL = { # oberwallis_province
 	color = rgb { 103 198 133 }
 	color2 = rgb { 152 57 122 }
-	culture_definition = high_alemannic
+	culture_definition = arpitan
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -1421,7 +1333,7 @@ VAU = { # vaud_province
 NEC = { # neuchatel_province
 	color = rgb { 191 100 72 }
 	color2 = rgb { 64 155 183 }
-	culture_definition = franc_comtois
+	culture_definition = high_alemannic
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -1509,7 +1421,7 @@ WEN = { # western_upper_swabia_province
 AGA = { # allgau_province
 	color = rgb { 52 145 55 }
 	color2 = rgb { 203 110 200 }
-	culture_definition = high_alemannic
+	culture_definition = swabian
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -1573,7 +1485,7 @@ TAB = { # tauberfranken_province
 ALP = { # alpenvorland_province
 	color = rgb { 132 174 214 }
 	color2 = rgb { 123 81 41 }
-	culture_definition = southern_bavarian
+	culture_definition = danube_bavarian
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -1605,7 +1517,7 @@ GAB = { # gauboden_province
 DON = { # donau_moos_province
 	color = rgb { 80 131 186 }
 	color2 = rgb { 175 124 69 }
-	culture_definition = danube_bavarian
+	culture_definition = upper_palatine
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -1645,7 +1557,7 @@ BOE = { # boleslavsko_province
 CEK = { # chebsko_province
 	color = rgb { 165 156 54 }
 	color2 = rgb { 90 99 201 }
-	culture_definition = upper_palatine
+	culture_definition = czech
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -1877,7 +1789,7 @@ WAW = { # warwickshire_province
 SHE = { # shropshire_province
 	color = rgb { 73 119 53 }
 	color2 = rgb { 182 136 202 }
-	culture_definition = english
+	culture_definition = welsh
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -1885,7 +1797,7 @@ SHE = { # shropshire_province
 HEF = { # herefordshire_province
 	color = rgb { 124 118 77 }
 	color2 = rgb { 131 137 178 }
-	culture_definition = english
+	culture_definition = welsh
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -2109,7 +2021,7 @@ OUT = { # outer_hebrides_province
 INB = { # inner_hebrides_province
 	color = rgb { 160 124 193 }
 	color2 = rgb { 95 131 62 }
-	culture_definition = highland
+	culture_definition = norse_gael
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -2165,7 +2077,7 @@ PET = { # perthshire_province
 AGU = { # angus_province
 	color = rgb { 40 191 70 }
 	color2 = rgb { 215 64 185 }
-	culture_definition = highland
+	culture_definition = scottish
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -2181,7 +2093,7 @@ ABE = { # aberdeenshire_province
 DEH = { # deheubarth_province
 	color = rgb { 127 82 56 }
 	color2 = rgb { 128 173 199 }
-	culture_definition = welsh
+	culture_definition = english
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -2437,7 +2349,7 @@ BOB = { # bourbon_province
 COB = { # combraille_province
 	color = rgb { 191 184 122 }
 	color2 = rgb { 64 71 133 }
-	culture_definition = limousin
+	culture_definition = auvergnat
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -2469,7 +2381,7 @@ NAN = { # nantais_province
 PLO = { # ploermel_province
 	color = rgb { 80 66 135 }
 	color2 = rgb { 175 189 120 }
-	culture_definition = gallo
+	culture_definition = breton
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -2485,7 +2397,7 @@ REN = { # rennais_province
 TRG = { # tregor_province
 	color = rgb { 145 165 77 }
 	color2 = rgb { 110 90 178 }
-	culture_definition = gallo
+	culture_definition = breton
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -2725,7 +2637,7 @@ PAY = { # pays_france_province
 SIS = { # soissonais_province
 	color = rgb { 124 47 37 }
 	color2 = rgb { 131 208 218 }
-	culture_definition = french
+	culture_definition = champenais
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -2749,7 +2661,7 @@ FOX = { # foix_province
 GEV = { # gevaudan_province
 	color = rgb { 118 40 130 }
 	color2 = rgb { 137 215 125 }
-	culture_definition = auvergnat
+	culture_definition = languedocien
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -3373,7 +3285,7 @@ NAE = { # navarre_province
 ALZ = { # alcaniz_province
 	color = rgb { 75 39 142 }
 	color2 = rgb { 180 216 113 }
-	culture_definition = aragonese
+	culture_definition = catalan
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -3381,7 +3293,7 @@ ALZ = { # alcaniz_province
 BBS = { # barbastro_province
 	color = rgb { 158 101 105 }
 	color2 = rgb { 97 154 150 }
-	culture_definition = aragonese
+	culture_definition = catalan
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -4029,7 +3941,7 @@ TIC = { # ticino_province
 MCH = { # marche_province
 	color = rgb { 147 84 35 }
 	color2 = rgb { 108 171 220 }
-	culture_definition = median
+	culture_definition = neapolitan
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -4101,7 +4013,7 @@ TIN = { # torino_province
 SLU = { # saluzzo_province
 	color = rgb { 92 224 180 }
 	color2 = rgb { 163 31 75 }
-	culture_definition = vivaro_alpine
+	culture_definition = piedmontese
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -4189,7 +4101,7 @@ FLR = { # florence_province
 GRO = { # grosseto_province
 	color = rgb { 219 123 78 }
 	color2 = rgb { 36 132 177 }
-	culture_definition = tuscan
+	culture_definition = median
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -4349,8 +4261,8 @@ HEV = { # heves_province
 KRS = { # kraszna_province
 	color = rgb { 97 150 138 }
 	color2 = rgb { 158 105 117 }
-	culture_definition = transylvanian
-	religion_definition = orthodox
+	culture_definition = hungarian
+	religion_definition = catholic
 	difficulty = 3
 }
 
@@ -4373,8 +4285,8 @@ SZA = { # szabolcs_province
 SZT = { # szatmar_province
 	color = rgb { 95 39 127 }
 	color2 = rgb { 160 216 128 }
-	culture_definition = hungarian
-	religion_definition = catholic
+	culture_definition = transylvanian
+	religion_definition = orthodox
 	difficulty = 3
 }
 
@@ -4389,7 +4301,7 @@ SZO = { # szolnok_province
 HNT = { # hont_province
 	color = rgb { 116 127 81 }
 	color2 = rgb { 139 128 174 }
-	culture_definition = hungarian
+	culture_definition = slovak
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -4397,8 +4309,8 @@ HNT = { # hont_province
 MRR = { # maramaros_province
 	color = rgb { 88 78 124 }
 	color2 = rgb { 167 177 131 }
-	culture_definition = hungarian
-	religion_definition = catholic
+	culture_definition = transylvanian
+	religion_definition = orthodox
 	difficulty = 3
 }
 
@@ -4421,7 +4333,7 @@ POZ = { # pozsony_province
 SZE = { # szepes_province
 	color = rgb { 89 47 168 }
 	color2 = rgb { 166 208 87 }
-	culture_definition = slovak
+	culture_definition = hungarian
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -4437,7 +4349,7 @@ TEC = { # trencsen_province
 ZEM = { # zemplen_province
 	color = rgb { 183 53 111 }
 	color2 = rgb { 72 202 144 }
-	culture_definition = hungarian
+	culture_definition = slovak
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -4469,16 +4381,16 @@ EAB = { # east_banat_province
 ZAA = { # zarand_hun_province
 	color = rgb { 78 142 65 }
 	color2 = rgb { 177 113 190 }
-	culture_definition = hungarian
-	religion_definition = catholic
+	culture_definition = transylvanian
+	religion_definition = orthodox
 	difficulty = 3
 }
 
 WEB = { # west_banat_province
 	color = rgb { 221 133 201 }
 	color2 = rgb { 34 122 54 }
-	culture_definition = hungarian
-	religion_definition = catholic
+	culture_definition = serbian
+	religion_definition = orthodox
 	difficulty = 3
 }
 
@@ -4549,8 +4461,8 @@ ZAL = { # zala_province
 DOB = { # doboka_province
 	color = rgb { 181 114 97 }
 	color2 = rgb { 74 141 158 }
-	culture_definition = hungarian
-	religion_definition = catholic
+	culture_definition = transylvanian
+	religion_definition = orthodox
 	difficulty = 3
 }
 
@@ -4638,7 +4550,7 @@ CUR = { # courland_province
 	color = rgb { 117 96 21 }
 	color2 = rgb { 138 159 234 }
 	culture_definition = curonian
-	religion_definition = romuva
+	religion_definition = catholic
 	difficulty = 3
 }
 
@@ -4893,7 +4805,7 @@ SAD = { # sandomierz_province
 SZC = { # szczyrzyc_province
 	color = rgb { 29 145 42 }
 	color2 = rgb { 226 110 213 }
-	culture_definition = lesser_polish
+	culture_definition = silesian
 	religion_definition = catholic
 	difficulty = 3
 }
@@ -5069,8 +4981,8 @@ LWR = { # lower_prussia_province
 MSU = { # masuria_province
 	color = rgb { 158 96 63 }
 	color2 = rgb { 97 159 192 }
-	culture_definition = pruthenian
-	religion_definition = romuva
+	culture_definition = prussian
+	religion_definition = catholic
 	difficulty = 3
 }
 
@@ -5301,7 +5213,7 @@ BRV = { # bratslav_province
 EAP = { # eastern_podolia_province
 	color = rgb { 130 110 55 }
 	color2 = rgb { 125 145 200 }
-	culture_definition = halychian_culture
+	culture_definition = volhynian_culture
 	religion_definition = orthodox
 	difficulty = 3
 }
@@ -5669,8 +5581,8 @@ VIT = { # vitebsk_province
 AMY = { # amadiya_province
 	color = rgb { 64 67 140 }
 	color2 = rgb { 191 188 115 }
-	culture_definition = kurdish_culture
-	religion_definition = sunni
+	culture_definition = syriac_culture
+	religion_definition = nestorianism
 	difficulty = 3
 }
 
@@ -5829,8 +5741,8 @@ SAS = { # samtskhe_province
 AAN = { # alania_province
 	color = rgb { 186 72 150 }
 	color2 = rgb { 69 183 105 }
-	culture_definition = balkar_culture
-	religion_definition = karachay_balkar_paganism
+	culture_definition = alan_culture
+	religion_definition = orthodox
 	difficulty = 3
 }
 
@@ -5853,7 +5765,7 @@ LES = { # lezgistan_province
 NOC = { # north_caucasus_province
 	color = rgb { 97 163 120 }
 	color2 = rgb { 158 92 135 }
-	culture_definition = karachay_culture
+	culture_definition = alan_culture
 	religion_definition = karachay_balkar_paganism
 	difficulty = 3
 }
@@ -5874,7 +5786,7 @@ TAC = { # tarki_province
 	difficulty = 3
 }
 
-ARF = { # arran_province
+ARP = { # arran_province
 	color = rgb { 105 164 198 }
 	color2 = rgb { 150 91 57 }
 	culture_definition = armenian_culture
@@ -5970,7 +5882,7 @@ LAB = { # labinsk_province
 	difficulty = 3
 }
 
-KHA = { # khadjibey_province
+KHJ = { # khadjibey_province
 	color = rgb { 107 122 67 }
 	color2 = rgb { 148 133 188 }
 	culture_definition = crimean
@@ -5994,7 +5906,7 @@ OLS = { # oleshia_province
 	difficulty = 3
 }
 
-QAL = { # qalancak_province
+QAC = { # qalancak_province
 	color = rgb { 90 136 145 }
 	color2 = rgb { 165 119 110 }
 	culture_definition = crimean
@@ -6013,8 +5925,8 @@ ZAH = { # zaporizhzhia_province
 YEL = { # yelanets_province
 	color = rgb { 181 81 162 }
 	color2 = rgb { 74 174 93 }
-	culture_definition = crimean
-	religion_definition = tengri
+	culture_definition = ruthenian
+	religion_definition = orthodox
 	difficulty = 3
 }
 
@@ -6026,7 +5938,7 @@ KAV = { # karlivka_province
 	difficulty = 3
 }
 
-KOA = { # kodaky_province
+KDK = { # kodaky_province
 	color = rgb { 130 39 35 }
 	color2 = rgb { 125 216 220 }
 	culture_definition = ruthenian
@@ -6074,11 +5986,11 @@ VON = { # voronezh_province
 	difficulty = 3
 }
 
-BIE = { # bielska_sloboda_province
+BIK = { # bielska_sloboda_province
 	color = rgb { 153 136 84 }
 	color2 = rgb { 102 119 171 }
-	culture_definition = mishar
-	religion_definition = tengri
+	culture_definition = ruthenian
+	religion_definition = orthodox
 	difficulty = 3
 }
 
@@ -6101,12 +6013,12 @@ SUB = { # sumy_province
 DOT = { # donetsk_province
 	color = rgb { 107 67 130 }
 	color2 = rgb { 148 188 125 }
-	culture_definition = ruthenian
+	culture_definition = severian
 	religion_definition = orthodox
 	difficulty = 3
 }
 
-BDA = { # berda_province
+BEQ = { # berda_province
 	color = rgb { 224 130 133 }
 	color2 = rgb { 31 125 122 }
 	culture_definition = crimean
@@ -6134,7 +6046,7 @@ AZO = { # azov_province
 	color = rgb { 66 181 112 }
 	color2 = rgb { 189 74 143 }
 	culture_definition = crimean
-	religion_definition = sunni
+	religion_definition = tengri
 	difficulty = 3
 }
 
@@ -6149,7 +6061,7 @@ TAF = { # tana_province
 SEK = { # semikarakorsk_province
 	color = rgb { 124 87 175 }
 	color2 = rgb { 131 168 80 }
-	culture_definition = crimean
+	culture_definition = astrakhani
 	religion_definition = tengri
 	difficulty = 3
 }
@@ -6170,7 +6082,7 @@ LUH = { # luhan_province
 	difficulty = 3
 }
 
-KRY = { # kremenskaya_province
+KEK = { # kremenskaya_province
 	color = rgb { 91 42 117 }
 	color2 = rgb { 164 213 138 }
 	culture_definition = astrakhani
@@ -6213,8 +6125,8 @@ BLJ = { # beljamen_province
 YEA = { # yelan_province
 	color = rgb { 78 59 137 }
 	color2 = rgb { 177 196 118 }
-	culture_definition = mishar
-	religion_definition = tengri
+	culture_definition = astrakhani
+	religion_definition = sunni
 	difficulty = 3
 }
 
@@ -6246,19 +6158,19 @@ CYO = { # chyorny_yar_province
 	color = rgb { 88 168 181 }
 	color2 = rgb { 167 87 74 }
 	culture_definition = astrakhani
-	religion_definition = sunni
+	religion_definition = tengri
 	difficulty = 3
 }
 
 BOK = { # bolkhuny_province
 	color = rgb { 209 102 116 }
 	color2 = rgb { 46 153 139 }
-	culture_definition = astrakhani
+	culture_definition = nogai
 	religion_definition = tengri
 	difficulty = 3
 }
 
-DAR = { # dardeling_province
+DAE = { # dardeling_province
 	color = rgb { 164 117 198 }
 	color2 = rgb { 91 138 57 }
 	culture_definition = astrakhani
@@ -6322,11 +6234,11 @@ RYN = { # ryn_province
 	difficulty = 3
 }
 
-PTR = { # piterka_province
+PIT = { # piterka_province
 	color = rgb { 81 135 83 }
 	color2 = rgb { 174 120 172 }
-	culture_definition = nogai
-	religion_definition = tengri
+	culture_definition = kazani
+	religion_definition = sunni
 	difficulty = 3
 }
 
@@ -6501,8 +6413,8 @@ VYZ = { # vyazma_province
 KAO = { # kasimov_province
 	color = rgb { 123 137 206 }
 	color2 = rgb { 132 118 49 }
-	culture_definition = ryazanian
-	religion_definition = orthodox
+	culture_definition = erzya_culture
+	religion_definition = erzya_religion
 	difficulty = 3
 }
 
@@ -6565,8 +6477,8 @@ TMO = { # tambov_province
 PEZ = { # penza_province
 	color = rgb { 132 92 71 }
 	color2 = rgb { 123 163 184 }
-	culture_definition = moksha_culture
-	religion_definition = moksha_religion
+	culture_definition = kazani
+	religion_definition = tengri
 	difficulty = 3
 }
 
@@ -6594,11 +6506,11 @@ LIS = { # lipetsk_province
 	difficulty = 3
 }
 
-SAF = { # samara_province
+SAX = { # samara_province
 	color = rgb { 160 49 62 }
 	color2 = rgb { 95 206 193 }
-	culture_definition = bolghar_culture
-	religion_definition = sunni
+	culture_definition = kazani
+	religion_definition = tengri
 	difficulty = 3
 }
 
@@ -6613,16 +6525,16 @@ AAT = { # alatyr_province
 CEY = { # cheboksary_province
 	color = rgb { 95 196 70 }
 	color2 = rgb { 160 59 185 }
-	culture_definition = chuvash_culture
-	religion_definition = tengri
+	culture_definition = bolghar_culture
+	religion_definition = sunni
 	difficulty = 3
 }
 
 KUM = { # kurmysh_province
 	color = rgb { 144 109 173 }
 	color2 = rgb { 111 146 82 }
-	culture_definition = erzya_culture
-	religion_definition = erzya_religion
+	culture_definition = mari_culture
+	religion_definition = mari_paganism
 	difficulty = 3
 }
 
@@ -6677,8 +6589,8 @@ URE = { # uren_province
 UNZ = { # unzha_province
 	color = rgb { 219 134 100 }
 	color2 = rgb { 36 121 155 }
-	culture_definition = muscovite
-	religion_definition = orthodox
+	culture_definition = merya_culture
+	religion_definition = mari_paganism
 	difficulty = 3
 }
 
@@ -6845,8 +6757,8 @@ CEE = { # cherepoves_province
 VAH = { # vashki_province
 	color = rgb { 64 140 122 }
 	color2 = rgb { 191 115 133 }
-	culture_definition = vepsian
-	religion_definition = muinaisusko
+	culture_definition = novgorodian
+	religion_definition = orthodox
 	difficulty = 3
 }
 
@@ -6885,7 +6797,7 @@ YST = { # ystyug_province
 YAE = { # yaren_province
 	color = rgb { 216 73 190 }
 	color2 = rgb { 39 182 65 }
-	culture_definition = novgorodian
+	culture_definition = pomor
 	religion_definition = orthodox
 	difficulty = 3
 }
@@ -7037,8 +6949,8 @@ ONE = { # onega_province
 POM = { # pomorye_province
 	color = rgb { 138 82 191 }
 	color2 = rgb { 117 173 64 }
-	culture_definition = pomor
-	religion_definition = orthodox
+	culture_definition = karelian
+	religion_definition = muinaisusko
 	difficulty = 3
 }
 
@@ -7053,7 +6965,7 @@ SEU = { # shenkursk_province
 YET = { # yemetsk_province
 	color = rgb { 163 47 140 }
 	color2 = rgb { 92 208 115 }
-	culture_definition = pomor
+	culture_definition = novgorodian
 	religion_definition = orthodox
 	difficulty = 3
 }
@@ -7071,30 +6983,6 @@ KHO = { # kholmogory_province
 	color2 = rgb { 105 159 46 }
 	culture_definition = pomor
 	religion_definition = orthodox
-	difficulty = 3
-}
-
-KUL = { # kuloy_province
-	color = rgb { 226 162 108 }
-	color2 = rgb { 29 93 147 }
-	culture_definition = pomor
-	religion_definition = orthodox
-	difficulty = 3
-}
-
-MEZ = { # mezen_province
-	color = rgb { 117 93 75 }
-	color2 = rgb { 138 162 180 }
-	culture_definition = bjarmian
-	religion_definition = muinaisusko
-	difficulty = 3
-}
-
-ZAV = { # zavolochye_province
-	color = rgb { 88 155 76 }
-	color2 = rgb { 167 100 179 }
-	culture_definition = bjarmian
-	religion_definition = muinaisusko
 	difficulty = 3
 }
 
@@ -7157,8 +7045,8 @@ OMU = { # omutninsk_province
 ORV = { # orlov_province
 	color = rgb { 142 126 85 }
 	color2 = rgb { 113 129 170 }
-	culture_definition = udmurt
-	religion_definition = udmurt_paganism
+	culture_definition = komi
+	religion_definition = komi_paganism
 	difficulty = 3
 }
 
@@ -7181,8 +7069,8 @@ SEY = { # sergiyevsk_province
 BVL = { # bavly_province
 	color = rgb { 59 131 170 }
 	color2 = rgb { 196 124 85 }
-	culture_definition = erzya_culture
-	religion_definition = erzya_religion
+	culture_definition = bolghar_culture
+	religion_definition = sunni
 	difficulty = 3
 }
 
@@ -7213,8 +7101,8 @@ CIY = { # chishmy_province
 MEL = { # meleuz_province
 	color = rgb { 24 150 83 }
 	color2 = rgb { 231 105 172 }
-	culture_definition = bashkir
-	religion_definition = sunni
+	culture_definition = chiyalik_culture
+	religion_definition = tengri
 	difficulty = 3
 }
 
@@ -7229,8 +7117,8 @@ KSY = { # krasnaya_gorka_province
 KGA = { # karagay_province
 	color = rgb { 120 175 201 }
 	color2 = rgb { 135 80 54 }
-	culture_definition = udmurt
-	religion_definition = udmurt_paganism
+	culture_definition = komi
+	religion_definition = komi_paganism
 	difficulty = 3
 }
 
@@ -7263,14 +7151,6 @@ BYO = { # beryozovka_province
 	color2 = rgb { 64 114 143 }
 	culture_definition = komi
 	religion_definition = komi_paganism
-	difficulty = 3
-}
-
-BSE = { # bisert_province
-	color = rgb { 216 69 86 }
-	color2 = rgb { 39 186 169 }
-	culture_definition = chiyalik_culture
-	religion_definition = tengri
 	difficulty = 3
 }
 
@@ -7314,75 +7194,11 @@ CED = { # cherdyn_province
 	difficulty = 3
 }
 
-VOU = { # vorkuta_province
-	color = rgb { 91 193 91 }
-	color2 = rgb { 164 62 164 }
-	culture_definition = nenets_culture
-	religion_definition = samoyedic_paganism
-	difficulty = 3
-}
-
-IZH = { # izhma_province
-	color = rgb { 33 124 24 }
-	color2 = rgb { 222 131 231 }
-	culture_definition = nenets_culture
-	religion_definition = samoyedic_paganism
-	difficulty = 3
-}
-
 VUK = { # vukyl_province
 	color = rgb { 163 94 138 }
 	color2 = rgb { 92 161 117 }
 	culture_definition = komi
 	religion_definition = komi_paganism
-	difficulty = 3
-}
-
-UKT = { # uktus_province
-	color = rgb { 140 65 61 }
-	color2 = rgb { 115 190 194 }
-	culture_definition = chiyalik_culture
-	religion_definition = tengri
-	difficulty = 3
-}
-
-KUH = { # kushva_province
-	color = rgb { 147 107 50 }
-	color2 = rgb { 108 148 205 }
-	culture_definition = mansi_culture
-	religion_definition = obian_paganism
-	difficulty = 3
-}
-
-PNL = { # ponil_province
-	color = rgb { 79 118 155 }
-	color2 = rgb { 176 137 100 }
-	culture_definition = mansi_culture
-	religion_definition = obian_paganism
-	difficulty = 3
-}
-
-TIS = { # turinsk_province
-	color = rgb { 132 81 140 }
-	color2 = rgb { 123 174 115 }
-	culture_definition = mansi_culture
-	religion_definition = obian_paganism
-	difficulty = 3
-}
-
-KMY = { # kamyshlov_province
-	color = rgb { 201 182 98 }
-	color2 = rgb { 54 73 157 }
-	culture_definition = mansi_culture
-	religion_definition = obian_paganism
-	difficulty = 3
-}
-
-KSL = { # kaslinsky_province
-	color = rgb { 144 219 39 }
-	color2 = rgb { 111 36 216 }
-	culture_definition = yerle_qaliq_culture
-	religion_definition = tengri
 	difficulty = 3
 }
 
@@ -7478,7 +7294,7 @@ DOJ = { # donji_kraji_province
 	color = rgb { 158 102 133 }
 	color2 = rgb { 97 153 122 }
 	culture_definition = bosnian
-	religion_definition = bosnian_church
+	religion_definition = catholic
 	difficulty = 3
 }
 
@@ -7517,7 +7333,7 @@ USR = { # usora_and_soli_province
 BNC = { # branicevo_province
 	color = rgb { 32 153 84 }
 	color2 = rgb { 223 102 171 }
-	culture_definition = serbian
+	culture_definition = wallachian
 	religion_definition = orthodox
 	difficulty = 3
 }
@@ -7589,7 +7405,7 @@ ZLA = { # zlatibor_province
 NOB = { # north_dobruja_province
 	color = rgb { 173 65 98 }
 	color2 = rgb { 82 190 157 }
-	culture_definition = wallachian
+	culture_definition = bulgarian
 	religion_definition = orthodox
 	difficulty = 3
 }
@@ -7938,6 +7754,606 @@ ROD = { # rodos_province
 	difficulty = 3
 }
 
+BDA = { # badakhshan_province
+	color = rgb { 144 214 70 }
+	color2 = rgb { 111 41 185 }
+	culture_definition = tajik_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+DAR = { # darvaz_province
+	color = rgb { 159 39 181 }
+	color2 = rgb { 96 216 74 }
+	culture_definition = tajik_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+HIS = { # hissar_province
+	color = rgb { 214 194 109 }
+	color2 = rgb { 41 61 146 }
+	culture_definition = khorezmian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KUL = { # kulab_province
+	color = rgb { 52 127 42 }
+	color2 = rgb { 203 128 213 }
+	culture_definition = khorezmian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+QAA = { # qarategin_province
+	color = rgb { 168 166 70 }
+	color2 = rgb { 87 89 185 }
+	culture_definition = khorezmian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+SGA = { # sighnan_province
+	color = rgb { 129 56 224 }
+	color2 = rgb { 126 199 31 }
+	culture_definition = pamiri_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+WAK = { # wakhan_province
+	color = rgb { 135 155 221 }
+	color2 = rgb { 120 100 34 }
+	culture_definition = pamiri_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+BKA = { # bakanas_province
+	color = rgb { 204 122 226 }
+	color2 = rgb { 51 133 29 }
+	culture_definition = uzbek_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+BYT = { # baytak_province
+	color = rgb { 70 109 122 }
+	color2 = rgb { 185 146 133 }
+	culture_definition = nogai
+	religion_definition = tengri
+	difficulty = 3
+}
+
+IRG = { # irgiz_province
+	color = rgb { 119 147 206 }
+	color2 = rgb { 136 108 49 }
+	culture_definition = uzbek_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+KRU = { # karagau_province
+	color = rgb { 140 30 122 }
+	color2 = rgb { 115 225 133 }
+	culture_definition = uzbek_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+KHQ = { # khaqmar_province
+	color = rgb { 142 74 57 }
+	color2 = rgb { 113 181 198 }
+	culture_definition = bashkir
+	religion_definition = tengri
+	difficulty = 3
+}
+
+LWM = { # lower_emba_province
+	color = rgb { 216 162 34 }
+	color2 = rgb { 39 93 221 }
+	culture_definition = nogai
+	religion_definition = tengri
+	difficulty = 3
+}
+
+NUA = { # nura_province
+	color = rgb { 128 214 199 }
+	color2 = rgb { 127 41 56 }
+	culture_definition = uzbek_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+SRY = { # sarykopa_province
+	color = rgb { 186 33 58 }
+	color2 = rgb { 69 222 197 }
+	culture_definition = uzbek_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+SRS = { # sarysu_province
+	color = rgb { 116 122 35 }
+	color2 = rgb { 139 133 220 }
+	culture_definition = uzbek_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+SGI = { # shagiz_province
+	color = rgb { 66 158 90 }
+	color2 = rgb { 189 97 165 }
+	culture_definition = nogai
+	religion_definition = tengri
+	difficulty = 3
+}
+
+TEZ = { # tengiz_province
+	color = rgb { 155 60 103 }
+	color2 = rgb { 100 195 152 }
+	culture_definition = uzbek_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+TOE = { # tokrau_province
+	color = rgb { 77 133 165 }
+	color2 = rgb { 178 122 90 }
+	culture_definition = uzbek_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+TAY = { # turgay_province
+	color = rgb { 93 121 163 }
+	color2 = rgb { 162 134 92 }
+	culture_definition = uzbek_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+UIL = { # uil_province
+	color = rgb { 171 186 89 }
+	color2 = rgb { 84 69 166 }
+	culture_definition = nogai
+	religion_definition = tengri
+	difficulty = 3
+}
+
+ULY = { # ulytau_province
+	color = rgb { 173 159 52 }
+	color2 = rgb { 82 96 203 }
+	culture_definition = uzbek_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+UEE = { # upper_emba_province
+	color = rgb { 122 57 74 }
+	color2 = rgb { 133 198 181 }
+	culture_definition = nogai
+	religion_definition = tengri
+	difficulty = 3
+}
+
+URA = { # ural_province
+	color = rgb { 83 158 39 }
+	color2 = rgb { 172 97 216 }
+	culture_definition = bashkir
+	religion_definition = tengri
+	difficulty = 3
+}
+
+ZHA = { # zhamshy_province
+	color = rgb { 91 124 216 }
+	color2 = rgb { 164 131 39 }
+	culture_definition = uzbek_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+BDH = { # badhghis_province
+	color = rgb { 58 36 158 }
+	color2 = rgb { 197 219 97 }
+	culture_definition = tajik_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BLF = { # balkh_province
+	color = rgb { 104 224 226 }
+	color2 = rgb { 151 31 29 }
+	culture_definition = tajik_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BMY = { # bamyan_province
+	color = rgb { 147 88 88 }
+	color2 = rgb { 108 167 167 }
+	culture_definition = tajik_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+HEA = { # herat_province
+	color = rgb { 97 104 181 }
+	color2 = rgb { 158 151 74 }
+	culture_definition = khorasani_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+KUD = { # kunduz_province
+	color = rgb { 130 76 32 }
+	color2 = rgb { 125 179 223 }
+	culture_definition = tajik_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MMN = { # maymana_province
+	color = rgb { 95 101 183 }
+	color2 = rgb { 160 154 72 }
+	culture_definition = tajik_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MEV = { # merv_province
+	color = rgb { 46 106 165 }
+	color2 = rgb { 209 149 90 }
+	culture_definition = tajik_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KTH = { # kath_province
+	color = rgb { 119 69 160 }
+	color2 = rgb { 136 186 95 }
+	culture_definition = nogai
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KHV = { # khiva_province
+	color = rgb { 135 155 87 }
+	color2 = rgb { 120 100 168 }
+	culture_definition = nogai
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MGI = { # mangistau_province
+	color = rgb { 211 110 209 }
+	color2 = rgb { 44 145 46 }
+	culture_definition = nogai
+	religion_definition = tengri
+	difficulty = 3
+}
+
+MNH = { # mangyshlak_province
+	color = rgb { 65 124 53 }
+	color2 = rgb { 190 131 202 }
+	culture_definition = nogai
+	religion_definition = tengri
+	difficulty = 3
+}
+
+USU = { # ust_yurt_province
+	color = rgb { 62 163 122 }
+	color2 = rgb { 193 92 133 }
+	culture_definition = nogai
+	religion_definition = tengri
+	difficulty = 3
+}
+
+UZB = { # uzboy_province
+	color = rgb { 91 142 165 }
+	color2 = rgb { 164 113 90 }
+	culture_definition = turkmen_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+AKK = { # akhsikath_province
+	color = rgb { 66 132 51 }
+	color2 = rgb { 189 123 204 }
+	culture_definition = khorezmian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+AOL = { # amol_province
+	color = rgb { 37 68 155 }
+	color2 = rgb { 218 187 100 }
+	culture_definition = khorezmian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ADI = { # andijan_province
+	color = rgb { 82 165 100 }
+	color2 = rgb { 173 90 155 }
+	culture_definition = khorezmian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BKR = { # bukhara_province
+	color = rgb { 150 96 149 }
+	color2 = rgb { 105 159 106 }
+	culture_definition = khorezmian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+CHQ = { # chach_province
+	color = rgb { 191 30 81 }
+	color2 = rgb { 64 225 174 }
+	culture_definition = khorezmian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+FAG = { # farghana_province
+	color = rgb { 35 206 43 }
+	color2 = rgb { 220 49 212 }
+	culture_definition = khorezmian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ISB = { # isbijab_province
+	color = rgb { 69 144 155 }
+	color2 = rgb { 186 111 100 }
+	culture_definition = khorezmian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+JIA = { # jizzakh_province
+	color = rgb { 83 142 158 }
+	color2 = rgb { 172 113 97 }
+	culture_definition = khorezmian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KEF = { # kelif_province
+	color = rgb { 145 169 224 }
+	color2 = rgb { 110 86 31 }
+	culture_definition = khorezmian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KUJ = { # khujand_province
+	color = rgb { 146 75 221 }
+	color2 = rgb { 109 180 34 }
+	culture_definition = khorezmian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+NAY = { # naryn_province
+	color = rgb { 39 114 29 }
+	color2 = rgb { 216 141 226 }
+	culture_definition = khorezmian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+NUO = { # nurota_province
+	color = rgb { 89 181 204 }
+	color2 = rgb { 166 74 51 }
+	culture_definition = khorezmian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ORR = { # otrar_province
+	color = rgb { 153 50 98 }
+	color2 = rgb { 102 205 157 }
+	culture_definition = khorezmian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+SRK = { # samarkand_province
+	color = rgb { 65 193 42 }
+	color2 = rgb { 190 62 213 }
+	culture_definition = khorezmian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+SIQ = { # sighnaq_province
+	color = rgb { 160 33 139 }
+	color2 = rgb { 95 222 116 }
+	culture_definition = uzbek_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+TUD = { # turkestan_province
+	color = rgb { 206 109 128 }
+	color2 = rgb { 49 146 127 }
+	culture_definition = khorezmian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+YNI = { # yangikent_province
+	color = rgb { 105 135 87 }
+	color2 = rgb { 150 120 168 }
+	culture_definition = uzbek_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BJU = { # bojnurd_province
+	color = rgb { 77 127 85 }
+	color2 = rgb { 178 128 170 }
+	culture_definition = khorasani_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+ESF = { # esfarayen_province
+	color = rgb { 114 113 55 }
+	color2 = rgb { 141 142 200 }
+	culture_definition = khorasani_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+FAA = { # faraveh_province
+	color = rgb { 175 123 110 }
+	color2 = rgb { 80 132 145 }
+	culture_definition = turkmen_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KNJ = { # konjikala_province
+	color = rgb { 99 188 64 }
+	color2 = rgb { 156 67 191 }
+	culture_definition = turkmen_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MHH = { # mashhad_province
+	color = rgb { 68 196 189 }
+	color2 = rgb { 187 59 66 }
+	culture_definition = khorasani_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+NIP = { # nishapur_province
+	color = rgb { 46 211 211 }
+	color2 = rgb { 209 44 44 }
+	culture_definition = khorasani_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+SBV = { # sabzevar_province
+	color = rgb { 74 54 170 }
+	color2 = rgb { 181 201 85 }
+	culture_definition = khorasani_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+TEJ = { # tejend_province
+	color = rgb { 107 201 92 }
+	color2 = rgb { 148 54 163 }
+	culture_definition = turkmen_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+TOB = { # torbat_e_jam_province
+	color = rgb { 42 186 29 }
+	color2 = rgb { 213 69 226 }
+	culture_definition = turkmen_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+AKO = { # akkol_province
+	color = rgb { 140 56 49 }
+	color2 = rgb { 115 199 206 }
+	culture_definition = uzbek_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+ALQ = { # almaliq_province
+	color = rgb { 119 64 86 }
+	color2 = rgb { 136 191 169 }
+	culture_definition = oirat_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+ALK = { # almaty_province
+	color = rgb { 109 32 135 }
+	color2 = rgb { 146 223 120 }
+	culture_definition = kyrgyz_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+CUB = { # chu_province
+	color = rgb { 143 97 155 }
+	color2 = rgb { 112 158 100 }
+	culture_definition = kyrgyz_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+EMI = { # emin_province
+	color = rgb { 144 89 168 }
+	color2 = rgb { 111 166 87 }
+	culture_definition = oirat_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+ILB = { # ilibalyk_province
+	color = rgb { 96 119 53 }
+	color2 = rgb { 159 136 202 }
+	culture_definition = oirat_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+ISS = { # issyk_kul_province
+	color = rgb { 181 110 124 }
+	color2 = rgb { 74 145 131 }
+	culture_definition = kyrgyz_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KYL = { # kayalyk_province
+	color = rgb { 95 135 55 }
+	color2 = rgb { 160 120 200 }
+	culture_definition = oirat_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+KUG = { # kuragharty_province
+	color = rgb { 175 86 128 }
+	color2 = rgb { 80 169 127 }
+	culture_definition = uzbek_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+SOQ = { # sozak_province
+	color = rgb { 193 124 96 }
+	color2 = rgb { 62 131 159 }
+	culture_definition = uzbek_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
+TLS = { # talas_province
+	color = rgb { 148 51 170 }
+	color2 = rgb { 107 204 85 }
+	culture_definition = uzbek_culture
+	religion_definition = tengri
+	difficulty = 3
+}
+
 AMS = { # amasya_province
 	color = rgb { 80 92 168 }
 	color2 = rgb { 175 163 87 }
@@ -8061,8 +8477,8 @@ KOY = { # konya_province
 LAE = { # larende_province
 	color = rgb { 114 113 69 }
 	color2 = rgb { 141 142 186 }
-	culture_definition = turkish_culture
-	religion_definition = sunni
+	culture_definition = cappadocian_greek_culture
+	religion_definition = orthodox
 	difficulty = 3
 }
 
@@ -8109,7 +8525,7 @@ MLY = { # malatya_province
 MAQ = { # marash_province
 	color = rgb { 154 221 115 }
 	color2 = rgb { 101 34 140 }
-	culture_definition = syriac_culture
+	culture_definition = armenian_culture
 	religion_definition = miaphysite
 	difficulty = 3
 }
@@ -8173,8 +8589,8 @@ KTA = { # kutahya_province
 SNN = { # sultanonu_province
 	color = rgb { 87 175 105 }
 	color2 = rgb { 168 80 150 }
-	culture_definition = turkish_culture
-	religion_definition = sunni
+	culture_definition = greek_culture
+	religion_definition = orthodox
 	difficulty = 3
 }
 
@@ -8290,6 +8706,142 @@ USA = { # usak_province
 	difficulty = 3
 }
 
+BGD = { # baghdad_province
+	color = rgb { 114 133 175 }
+	color2 = rgb { 141 122 80 }
+	culture_definition = iraqi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BSB = { # basra_province
+	color = rgb { 96 117 42 }
+	color2 = rgb { 159 138 213 }
+	culture_definition = iraqi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BTH = { # bataih_province
+	color = rgb { 200 221 62 }
+	color2 = rgb { 55 34 193 }
+	culture_definition = iraqi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+GAN = { # garmian_province
+	color = rgb { 142 76 48 }
+	color2 = rgb { 113 179 207 }
+	culture_definition = kurdish_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+HUW = { # hulwan_province
+	color = rgb { 43 132 73 }
+	color2 = rgb { 212 123 182 }
+	culture_definition = kurdish_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KUF = { # kufa_province
+	color = rgb { 116 37 132 }
+	color2 = rgb { 139 218 123 }
+	culture_definition = iraqi_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+SAF = { # safhat_jibal_province
+	color = rgb { 77 124 68 }
+	color2 = rgb { 178 131 187 }
+	culture_definition = kurdish_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+SRR = { # samarra_province
+	color = rgb { 88 196 165 }
+	color2 = rgb { 167 59 90 }
+	culture_definition = iraqi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+WIT = { # wasit_province
+	color = rgb { 191 43 51 }
+	color2 = rgb { 64 212 204 }
+	culture_definition = iraqi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ARH = { # ar_ruha_province
+	color = rgb { 51 93 132 }
+	color2 = rgb { 204 162 123 }
+	culture_definition = syriac_culture
+	religion_definition = nestorianism
+	difficulty = 3
+}
+
+DIY = { # diyarbekir_province
+	color = rgb { 67 127 73 }
+	color2 = rgb { 188 128 182 }
+	culture_definition = kurdish_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+FUA = { # furat_province
+	color = rgb { 94 96 153 }
+	color2 = rgb { 161 159 102 }
+	culture_definition = iraqi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+HAK = { # hasankeyf_province
+	color = rgb { 123 170 97 }
+	color2 = rgb { 132 85 158 }
+	culture_definition = kurdish_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MRF = { # mardin_province
+	color = rgb { 45 80 130 }
+	color2 = rgb { 210 175 125 }
+	culture_definition = kurdish_culture
+	religion_definition = nestorianism
+	difficulty = 3
+}
+
+MOJ = { # mosul_province
+	color = rgb { 118 147 87 }
+	color2 = rgb { 137 108 168 }
+	culture_definition = kurdish_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+NUS = { # nusaybin_province
+	color = rgb { 209 71 66 }
+	color2 = rgb { 46 184 189 }
+	culture_definition = syriac_culture
+	religion_definition = nestorianism
+	difficulty = 3
+}
+
+RAQ = { # raqqa_province
+	color = rgb { 125 91 150 }
+	color2 = rgb { 130 164 105 }
+	culture_definition = iraqi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
 ATY = { # antakya_province
 	color = rgb { 130 102 193 }
 	color2 = rgb { 125 153 62 }
@@ -8309,7 +8861,7 @@ AYN = { # ayntab_province
 DEI = { # deir_province
 	color = rgb { 48 150 173 }
 	color2 = rgb { 207 105 82 }
-	culture_definition = iraqi_culture
+	culture_definition = levantine_culture
 	religion_definition = sunni
 	difficulty = 3
 }
@@ -8334,7 +8886,7 @@ HWR = { # hawran_province
 	color = rgb { 92 143 201 }
 	color2 = rgb { 163 112 54 }
 	culture_definition = levantine_culture
-	religion_definition = druzism
+	religion_definition = sunni
 	difficulty = 3
 }
 
@@ -8357,8 +8909,8 @@ LAK = { # latakia_province
 LEB = { # lebanon_province
 	color = rgb { 114 211 192 }
 	color2 = rgb { 141 44 63 }
-	culture_definition = syriac_culture
-	religion_definition = catholic
+	culture_definition = levantine_culture
+	religion_definition = sunni
 	difficulty = 3
 }
 
@@ -8383,6 +8935,1758 @@ TDM = { # tadmur_province
 	color2 = rgb { 95 174 125 }
 	culture_definition = levantine_culture
 	religion_definition = sunni
+	difficulty = 3
+}
+
+ALH = { # al_ahsa_province
+	color = rgb { 89 137 129 }
+	color2 = rgb { 166 118 126 }
+	culture_definition = bahrani_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+BTB = { # batin_province
+	color = rgb { 82 155 68 }
+	color2 = rgb { 173 100 187 }
+	culture_definition = kaliji_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+NIA = { # nita_province
+	color = rgb { 158 71 78 }
+	color2 = rgb { 97 184 177 }
+	culture_definition = kaliji_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+QAT = { # qatar_province
+	color = rgb { 117 52 26 }
+	color2 = rgb { 138 203 229 }
+	culture_definition = kaliji_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+YBR = { # yabrin_province
+	color = rgb { 221 90 141 }
+	color2 = rgb { 34 165 114 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+DHA = { # dhalam_province
+	color = rgb { 122 70 78 }
+	color2 = rgb { 133 185 177 }
+	culture_definition = hijazi_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+DUA = { # duba_province
+	color = rgb { 38 132 120 }
+	color2 = rgb { 217 123 135 }
+	culture_definition = hijazi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+HIN = { # hinakiyah_province
+	color = rgb { 157 216 47 }
+	color2 = rgb { 98 39 208 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KHA = { # khaybar_province
+	color = rgb { 191 148 68 }
+	color2 = rgb { 64 107 187 }
+	culture_definition = hijazi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KHL = { # khulays_province
+	color = rgb { 46 219 69 }
+	color2 = rgb { 209 36 186 }
+	culture_definition = hijazi_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+MDB = { # madian_province
+	color = rgb { 95 206 132 }
+	color2 = rgb { 160 49 123 }
+	culture_definition = hijazi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MEB = { # mecca_province
+	color = rgb { 206 57 169 }
+	color2 = rgb { 49 198 86 }
+	culture_definition = hijazi_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+MEF = { # medina_province
+	color = rgb { 211 188 133 }
+	color2 = rgb { 44 67 122 }
+	culture_definition = hijazi_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+QUR = { # qura_province
+	color = rgb { 91 47 124 }
+	color2 = rgb { 164 208 131 }
+	culture_definition = hijazi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+TBU = { # tabuk_province
+	color = rgb { 115 79 221 }
+	color2 = rgb { 140 176 34 }
+	culture_definition = hijazi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+TIF = { # taif_province
+	color = rgb { 148 191 99 }
+	color2 = rgb { 107 64 156 }
+	culture_definition = hijazi_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+UML = { # umluj_province
+	color = rgb { 29 71 130 }
+	color2 = rgb { 226 184 125 }
+	culture_definition = hijazi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+YNB = { # yanbu_province
+	color = rgb { 183 111 169 }
+	color2 = rgb { 72 144 86 }
+	culture_definition = hijazi_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+AFI = { # afif_province
+	color = rgb { 71 97 132 }
+	color2 = rgb { 184 158 123 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+AHS = { # al_hisu_province
+	color = rgb { 125 64 178 }
+	color2 = rgb { 130 191 77 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ARF = { # ar_rayn_province
+	color = rgb { 175 219 43 }
+	color2 = rgb { 80 36 212 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ARJ = { # arid_province
+	color = rgb { 137 100 50 }
+	color2 = rgb { 118 155 205 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+DWA = { # dawasir_province
+	color = rgb { 68 142 124 }
+	color2 = rgb { 187 113 131 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+EAQ = { # east_qassim_province
+	color = rgb { 44 160 120 }
+	color2 = rgb { 211 95 135 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+FAD = { # fadak_province
+	color = rgb { 57 97 168 }
+	color2 = rgb { 198 158 87 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+LIA = { # laila_province
+	color = rgb { 224 125 158 }
+	color2 = rgb { 31 130 97 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+SDI = { # sudair_province
+	color = rgb { 122 86 75 }
+	color2 = rgb { 133 169 180 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+UDA = { # udakh_province
+	color = rgb { 109 209 66 }
+	color2 = rgb { 146 46 189 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+YMA = { # yamama_province
+	color = rgb { 67 114 112 }
+	color2 = rgb { 188 141 143 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+WAH = { # washm_province
+	color = rgb { 158 119 93 }
+	color2 = rgb { 97 136 162 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+WET = { # west_qassim_province
+	color = rgb { 39 178 88 }
+	color2 = rgb { 216 77 167 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BTC = { # batina_province
+	color = rgb { 114 109 68 }
+	color2 = rgb { 141 146 187 }
+	culture_definition = omani_culture
+	religion_definition = ibadi
+	difficulty = 3
+}
+
+JUF = { # julfar_province
+	color = rgb { 163 101 128 }
+	color2 = rgb { 92 154 127 }
+	culture_definition = kaliji_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MSQ = { # masqat_province
+	color = rgb { 114 19 18 }
+	color2 = rgb { 141 236 237 }
+	culture_definition = omani_culture
+	religion_definition = ibadi
+	difficulty = 3
+}
+
+NIW = { # nizwa_province
+	color = rgb { 51 188 41 }
+	color2 = rgb { 204 67 214 }
+	culture_definition = omani_culture
+	religion_definition = ibadi
+	difficulty = 3
+}
+
+HIL = { # hail_province
+	color = rgb { 77 160 93 }
+	color2 = rgb { 178 95 162 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+JAF = { # jawf_province
+	color = rgb { 96 147 125 }
+	color2 = rgb { 159 108 130 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+NAD = { # nafud_province
+	color = rgb { 204 174 126 }
+	color2 = rgb { 51 81 129 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+SRH = { # sirhan_province
+	color = rgb { 163 68 145 }
+	color2 = rgb { 92 187 110 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ZUA = { # zubala_province
+	color = rgb { 224 65 94 }
+	color2 = rgb { 31 190 161 }
+	culture_definition = najdi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ABH = { # abha_province
+	color = rgb { 54 219 178 }
+	color2 = rgb { 201 36 77 }
+	culture_definition = hijazi_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+HLI = { # hali_province
+	color = rgb { 188 54 83 }
+	color2 = rgb { 67 201 172 }
+	culture_definition = hijazi_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+HID = { # hirda_province
+	color = rgb { 55 198 175 }
+	color2 = rgb { 200 57 80 }
+	culture_definition = yemeni_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+JAZ = { # jazan_province
+	color = rgb { 168 48 126 }
+	color2 = rgb { 87 207 129 }
+	culture_definition = yemeni_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+RAY = { # ranyah_province
+	color = rgb { 48 134 137 }
+	color2 = rgb { 207 121 118 }
+	culture_definition = hijazi_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+SNA = { # sana_province
+	color = rgb { 117 28 22 }
+	color2 = rgb { 138 227 233 }
+	culture_definition = yemeni_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+TTH = { # tathlith_province
+	color = rgb { 68 112 124 }
+	color2 = rgb { 187 143 131 }
+	culture_definition = yemeni_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+TBH = { # turbah_province
+	color = rgb { 191 120 139 }
+	color2 = rgb { 64 135 116 }
+	culture_definition = hijazi_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+AEN = { # aden_province
+	color = rgb { 51 72 147 }
+	color2 = rgb { 204 183 108 }
+	culture_definition = yemeni_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BIE = { # birali_province
+	color = rgb { 170 71 80 }
+	color2 = rgb { 85 184 175 }
+	culture_definition = hadhrami_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+DAT = { # dathina_province
+	color = rgb { 75 101 130 }
+	color2 = rgb { 180 154 125 }
+	culture_definition = yemeni_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+HDM = { # hadramawt_province
+	color = rgb { 75 127 45 }
+	color2 = rgb { 180 128 210 }
+	culture_definition = hadhrami_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+HDD = { # hudaida_province
+	color = rgb { 88 158 160 }
+	color2 = rgb { 167 97 95 }
+	culture_definition = yemeni_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+IBB = { # ibb_province
+	color = rgb { 38 51 124 }
+	color2 = rgb { 217 204 131 }
+	culture_definition = yemeni_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MHR = { # mahra_province
+	color = rgb { 96 124 58 }
+	color2 = rgb { 159 131 197 }
+	culture_definition = dhofari_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MRG = { # marib_province
+	color = rgb { 58 93 150 }
+	color2 = rgb { 197 162 105 }
+	culture_definition = yemeni_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+SYH = { # sayhad_province
+	color = rgb { 35 52 140 }
+	color2 = rgb { 220 203 115 }
+	culture_definition = yemeni_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+TIZ = { # taizz_province
+	color = rgb { 142 49 102 }
+	color2 = rgb { 113 206 153 }
+	culture_definition = yemeni_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ZAD = { # zabid_province
+	color = rgb { 43 85 127 }
+	color2 = rgb { 212 170 128 }
+	culture_definition = yemeni_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ADB = { # ardabil_province
+	color = rgb { 128 91 173 }
+	color2 = rgb { 127 164 82 }
+	culture_definition = azeri_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BZA = { # barza_province
+	color = rgb { 154 216 132 }
+	color2 = rgb { 101 39 123 }
+	culture_definition = kurdish_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KHY = { # khoy_province
+	color = rgb { 91 165 54 }
+	color2 = rgb { 164 90 201 }
+	culture_definition = kurdish_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MYN = { # miyaneh_province
+	color = rgb { 57 205 221 }
+	color2 = rgb { 198 50 34 }
+	culture_definition = adhari_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+TBR = { # tabriz_province
+	color = rgb { 71 89 127 }
+	color2 = rgb { 184 166 128 }
+	culture_definition = adhari_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+URM = { # urmia_province
+	color = rgb { 170 99 82 }
+	color2 = rgb { 85 156 173 }
+	culture_definition = kurdish_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BMU = { # bampur_province
+	color = rgb { 144 109 219 }
+	color2 = rgb { 111 146 36 }
+	culture_definition = baloch_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BNJ = { # bannajbur_province
+	color = rgb { 92 214 171 }
+	color2 = rgb { 163 41 84 }
+	culture_definition = baloch_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BEP = { # bela_province
+	color = rgb { 61 68 130 }
+	color2 = rgb { 194 187 125 }
+	culture_definition = baloch_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+GWD = { # gwadar_province
+	color = rgb { 58 106 173 }
+	color2 = rgb { 197 149 82 }
+	culture_definition = baloch_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KHC = { # kharan_province
+	color = rgb { 108 125 193 }
+	color2 = rgb { 147 130 62 }
+	culture_definition = dehwar_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KHH = { # khash_province
+	color = rgb { 85 58 183 }
+	color2 = rgb { 170 197 72 }
+	culture_definition = baloch_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+QAQ = { # qasr_qand_province
+	color = rgb { 43 64 124 }
+	color2 = rgb { 212 191 131 }
+	culture_definition = baloch_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+QUT = { # quetta_province
+	color = rgb { 51 173 38 }
+	color2 = rgb { 204 82 217 }
+	culture_definition = afghan_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+QUD = { # qusdar_province
+	color = rgb { 226 63 196 }
+	color2 = rgb { 29 192 59 }
+	culture_definition = brahui_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+TII = { # tiz_province
+	color = rgb { 207 139 214 }
+	color2 = rgb { 48 116 41 }
+	culture_definition = baloch_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+AAU = { # abarkuh_province
+	color = rgb { 147 165 44 }
+	color2 = rgb { 108 90 211 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BHB = { # behbahan_province
+	color = rgb { 67 81 130 }
+	color2 = rgb { 188 174 125 }
+	culture_definition = lur_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+DAB = { # darab_province
+	color = rgb { 113 188 183 }
+	color2 = rgb { 142 67 72 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+FIR = { # firuzabad_province
+	color = rgb { 59 114 75 }
+	color2 = rgb { 196 141 180 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+GMR = { # gamrun_province
+	color = rgb { 82 80 196 }
+	color2 = rgb { 173 175 59 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+HRT = { # harat_province
+	color = rgb { 96 140 46 }
+	color2 = rgb { 159 115 209 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ISR = { # istakhr_province
+	color = rgb { 214 102 158 }
+	color2 = rgb { 41 153 97 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+JAH = { # jahrom_province
+	color = rgb { 214 74 119 }
+	color2 = rgb { 41 181 136 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KRY = { # kariyan_province
+	color = rgb { 55 198 91 }
+	color2 = rgb { 200 57 164 }
+	culture_definition = achomi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KZR = { # kazerun_province
+	color = rgb { 41 132 124 }
+	color2 = rgb { 214 123 131 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+LAD = { # lar_province
+	color = rgb { 56 201 150 }
+	color2 = rgb { 199 54 105 }
+	culture_definition = achomi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+QAL = { # qala_safid_province
+	color = rgb { 137 45 93 }
+	color2 = rgb { 118 210 162 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+SHZ = { # shiraz_province
+	color = rgb { 117 55 79 }
+	color2 = rgb { 138 200 176 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+SIF = { # siraf_province
+	color = rgb { 29 118 165 }
+	color2 = rgb { 226 137 90 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ADS = { # ardestan_province
+	color = rgb { 224 192 130 }
+	color2 = rgb { 31 63 125 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+GOP = { # golpayegan_province
+	color = rgb { 205 124 211 }
+	color2 = rgb { 50 131 44 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+HMA = { # hamadan_province
+	color = rgb { 179 40 204 }
+	color2 = rgb { 76 215 51 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ISF = { # isfahan_province
+	color = rgb { 51 93 221 }
+	color2 = rgb { 204 162 34 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+QAZ = { # qazvin_province
+	color = rgb { 204 173 53 }
+	color2 = rgb { 51 82 202 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+QOA = { # qom_province
+	color = rgb { 65 120 216 }
+	color2 = rgb { 190 135 39 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+QUM = { # qumisha_province
+	color = rgb { 77 144 221 }
+	color2 = rgb { 178 111 34 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+REY = { # rey_province
+	color = rgb { 48 129 147 }
+	color2 = rgb { 207 126 108 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+YAD = { # yazd_province
+	color = rgb { 130 49 48 }
+	color2 = rgb { 125 206 207 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ZNJ = { # zanjan_province
+	color = rgb { 89 140 90 }
+	color2 = rgb { 166 115 165 }
+	culture_definition = adhari_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BMC = { # bam_province
+	color = rgb { 114 20 26 }
+	color2 = rgb { 141 235 229 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+JIR = { # jiroft_province
+	color = rgb { 75 170 113 }
+	color2 = rgb { 180 85 142 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KAJ = { # kahnuj_province
+	color = rgb { 209 141 81 }
+	color2 = rgb { 46 114 174 }
+	culture_definition = baloch_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KEM = { # kerman_province
+	color = rgb { 211 130 95 }
+	color2 = rgb { 44 125 160 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MIP = { # minab_province
+	color = rgb { 50 155 38 }
+	color2 = rgb { 205 100 217 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+RAF = { # rafsanjan_province
+	color = rgb { 177 193 69 }
+	color2 = rgb { 78 62 186 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+SIJ = { # sirjan_province
+	color = rgb { 63 116 181 }
+	color2 = rgb { 192 139 74 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ZRA = { # zarand_province
+	color = rgb { 47 163 161 }
+	color2 = rgb { 208 92 94 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+AHV = { # ahvaz_province
+	color = rgb { 38 160 77 }
+	color2 = rgb { 217 95 178 }
+	culture_definition = iraqi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BUJ = { # borujerd_province
+	color = rgb { 104 42 211 }
+	color2 = rgb { 151 213 44 }
+	culture_definition = lur_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+DEO = { # deh_kord_province
+	color = rgb { 30 108 168 }
+	color2 = rgb { 225 147 87 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+DEZ = { # dezful_province
+	color = rgb { 111 186 94 }
+	color2 = rgb { 144 69 161 }
+	culture_definition = lur_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+IZE = { # izeh_province
+	color = rgb { 38 170 226 }
+	color2 = rgb { 217 85 29 }
+	culture_definition = lur_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+KOA = { # khorramabad_province
+	color = rgb { 73 26 127 }
+	color2 = rgb { 182 229 128 }
+	culture_definition = lur_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+RAM = { # ramhormoz_province
+	color = rgb { 132 101 54 }
+	color2 = rgb { 123 154 201 }
+	culture_definition = lur_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+BJR = { # bijar_province
+	color = rgb { 153 76 45 }
+	color2 = rgb { 102 179 210 }
+	culture_definition = kurdish_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KES = { # kermanshah_province
+	color = rgb { 130 106 66 }
+	color2 = rgb { 125 149 189 }
+	culture_definition = kurdish_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+NAH = { # nahavand_province
+	color = rgb { 214 94 102 }
+	color2 = rgb { 41 161 153 }
+	culture_definition = lur_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+SRZ = { # sahrazur_province
+	color = rgb { 135 37 70 }
+	color2 = rgb { 120 218 185 }
+	culture_definition = kurdish_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+DMG = { # damghan_province
+	color = rgb { 195 206 76 }
+	color2 = rgb { 60 49 179 }
+	culture_definition = khorasani_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+DAY = { # daylam_province
+	color = rgb { 115 221 165 }
+	color2 = rgb { 140 34 90 }
+	culture_definition = adhari_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+GIA = { # gilan_province
+	color = rgb { 108 178 101 }
+	color2 = rgb { 147 77 154 }
+	culture_definition = gilak_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+GOG = { # gorgan_province
+	color = rgb { 170 115 183 }
+	color2 = rgb { 85 140 72 }
+	culture_definition = mazanderani_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+RUS = { # rustamdar_province
+	color = rgb { 61 127 219 }
+	color2 = rgb { 194 128 36 }
+	culture_definition = mazanderani_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+TBI = { # tabaristan_province
+	color = rgb { 122 75 122 }
+	color2 = rgb { 133 180 133 }
+	culture_definition = semnani_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+TLI = { # talish_province
+	color = rgb { 119 100 65 }
+	color2 = rgb { 136 155 190 }
+	culture_definition = gilak_culture
+	religion_definition = shia
+	difficulty = 3
+}
+
+BJN = { # birjand_province
+	color = rgb { 142 49 68 }
+	color2 = rgb { 113 206 187 }
+	culture_definition = khorasani_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+GOD = { # gonabad_province
+	color = rgb { 153 122 99 }
+	color2 = rgb { 102 133 156 }
+	culture_definition = khorasani_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+QAE = { # qaen_province
+	color = rgb { 224 118 129 }
+	color2 = rgb { 31 137 126 }
+	culture_definition = khorasani_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+TBS = { # tabas_al_tamr_province
+	color = rgb { 124 53 191 }
+	color2 = rgb { 131 202 64 }
+	culture_definition = farsi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+TUY = { # turaythith_province
+	color = rgb { 198 57 187 }
+	color2 = rgb { 57 198 68 }
+	culture_definition = khorasani_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ADK = { # adraskan_province
+	color = rgb { 144 173 64 }
+	color2 = rgb { 111 82 191 }
+	culture_definition = afghan_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BOT = { # bost_province
+	color = rgb { 127 77 107 }
+	color2 = rgb { 128 178 148 }
+	culture_definition = mongolian_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+FAR = { # farah_province
+	color = rgb { 198 119 120 }
+	color2 = rgb { 57 136 135 }
+	culture_definition = afghan_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+GRI = { # garmsir_province
+	color = rgb { 214 96 159 }
+	color2 = rgb { 41 159 96 }
+	culture_definition = afghan_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+GHZ = { # ghazni_province
+	color = rgb { 56 153 77 }
+	color2 = rgb { 199 102 178 }
+	culture_definition = afghan_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KBL = { # kabul_province
+	color = rgb { 79 114 45 }
+	color2 = rgb { 176 141 210 }
+	culture_definition = afghan_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KNH = { # kandahar_province
+	color = rgb { 186 57 109 }
+	color2 = rgb { 69 198 146 }
+	culture_definition = afghan_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ZBO = { # zabol_province
+	color = rgb { 85 130 71 }
+	color2 = rgb { 170 125 184 }
+	culture_definition = khorasani_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ZAJ = { # zaranj_province
+	color = rgb { 132 50 76 }
+	color2 = rgb { 123 205 179 }
+	culture_definition = khorasani_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+WDA = { # wadai_province
+	color = rgb { 86 183 154 }
+	color2 = rgb { 169 72 101 }
+	culture_definition = maba_africa_culture
+	religion_definition = kalge_religion
+	difficulty = 3
+}
+
+WEW = { # western_adamawa_province
+	color = rgb { 216 91 107 }
+	color2 = rgb { 39 164 148 }
+	culture_definition = hausa
+	religion_definition = bori_religion
+	difficulty = 3
+}
+
+CEG = { # central_kongo_province
+	color = rgb { 96 145 74 }
+	color2 = rgb { 159 110 181 }
+	culture_definition = cabinda
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+NZE = { # nzere_province
+	color = rgb { 26 142 165 }
+	color2 = rgb { 229 113 90 }
+	culture_definition = mboma
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+MBN = { # mbanza_kongo_province
+	color = rgb { 140 140 30 }
+	color2 = rgb { 115 115 225 }
+	culture_definition = mboma
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+WIZ = { # wizi_province
+	color = rgb { 64 132 93 }
+	color2 = rgb { 191 123 162 }
+	culture_definition = mushikongo
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+KIN = { # kinhasa_province
+	color = rgb { 57 119 77 }
+	color2 = rgb { 198 136 178 }
+	culture_definition = solongo
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+AHA = { # amhara_province
+	color = rgb { 89 162 214 }
+	color2 = rgb { 166 93 41 }
+	culture_definition = amhara
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+AGB = { # argobba_province
+	color = rgb { 78 55 183 }
+	color2 = rgb { 177 200 72 }
+	culture_definition = amhara
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+BGE = { # begemder_province
+	color = rgb { 117 178 198 }
+	color2 = rgb { 138 77 57 }
+	culture_definition = amhara
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+DBA = { # dobea_province
+	color = rgb { 193 62 42 }
+	color2 = rgb { 62 193 213 }
+	culture_definition = afar_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+LTA = { # lasta_province
+	color = rgb { 42 186 133 }
+	color2 = rgb { 213 69 122 }
+	culture_definition = agaw_culture
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+MOB = { # mora_province
+	color = rgb { 124 79 117 }
+	color2 = rgb { 131 176 138 }
+	culture_definition = afar_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+SEA = { # semien_province
+	color = rgb { 51 48 114 }
+	color2 = rgb { 204 207 141 }
+	culture_definition = amhara
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+WEG = { # wej_province
+	color = rgb { 198 87 128 }
+	color2 = rgb { 57 168 127 }
+	culture_definition = gurage
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+AFB = { # afar_province
+	color = rgb { 53 70 117 }
+	color2 = rgb { 202 185 138 }
+	culture_definition = afar_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+AKL = { # akele_guzai_province
+	color = rgb { 100 69 173 }
+	color2 = rgb { 155 186 82 }
+	culture_definition = tigrinya
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+BLW = { # balaw_province
+	color = rgb { 29 170 92 }
+	color2 = rgb { 226 85 163 }
+	culture_definition = tigre
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+BZI = { # bazin_province
+	color = rgb { 122 50 58 }
+	color2 = rgb { 133 205 197 }
+	culture_definition = kunama_culture
+	religion_definition = anna_religion
+	difficulty = 3
+}
+
+DEK = { # denkelia_province
+	color = rgb { 168 42 109 }
+	color2 = rgb { 87 213 146 }
+	culture_definition = afar_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ENE = { # enderta_province
+	color = rgb { 23 119 21 }
+	color2 = rgb { 232 136 234 }
+	culture_definition = tigrinya
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+HAE = { # hamasien_province
+	color = rgb { 89 71 140 }
+	color2 = rgb { 166 184 115 }
+	culture_definition = tigrinya
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+SEB = { # serae_province
+	color = rgb { 51 140 51 }
+	color2 = rgb { 204 115 204 }
+	culture_definition = tigrinya
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+TIG = { # tigray_province
+	color = rgb { 155 37 125 }
+	color2 = rgb { 100 218 130 }
+	culture_definition = agaw_culture
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+DAO = { # damot_province
+	color = rgb { 87 65 226 }
+	color2 = rgb { 168 190 29 }
+	culture_definition = gonga_culture
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+ENA = { # ennarea_province
+	color = rgb { 109 130 168 }
+	color2 = rgb { 146 125 87 }
+	culture_definition = gonga_culture
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+GOJ = { # gojjam_province
+	color = rgb { 201 74 150 }
+	color2 = rgb { 54 181 105 }
+	culture_definition = amhara
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+HDI = { # hadiya_province
+	color = rgb { 71 119 130 }
+	color2 = rgb { 184 136 125 }
+	culture_definition = gurage
+	religion_definition = sunni
+	difficulty = 3
+}
+
+SHW = { # shewa_province
+	color = rgb { 149 24 155 }
+	color2 = rgb { 106 231 100 }
+	culture_definition = gurage
+	religion_definition = sunni
+	difficulty = 3
+}
+
+SDM = { # sidamo_province
+	color = rgb { 66 150 33 }
+	color2 = rgb { 189 105 222 }
+	culture_definition = sidama_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ABI = { # atbai_province
+	color = rgb { 39 173 128 }
+	color2 = rgb { 216 82 127 }
+	culture_definition = beja_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+LWB = { # lower_butana_province
+	color = rgb { 128 97 165 }
+	color2 = rgb { 127 158 90 }
+	culture_definition = nubian
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+LWG = { # lower_gezira_province
+	color = rgb { 128 107 173 }
+	color2 = rgb { 127 148 82 }
+	culture_definition = nubian
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+UPN = { # upper_butana_province
+	color = rgb { 198 123 113 }
+	color2 = rgb { 57 132 142 }
+	culture_definition = nubian
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+UPG = { # upper_gezira_province
+	color = rgb { 77 97 127 }
+	color2 = rgb { 178 158 128 }
+	culture_definition = nubian
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+KOF = { # kordofan_province
+	color = rgb { 156 96 209 }
+	color2 = rgb { 99 159 46 }
+	culture_definition = nubian
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+NRA = { # north_darfur_province
+	color = rgb { 97 119 168 }
+	color2 = rgb { 158 136 87 }
+	culture_definition = fur_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+STF = { # south_darfur_province
+	color = rgb { 112 35 206 }
+	color2 = rgb { 143 220 49 }
+	culture_definition = daju_culture
+	religion_definition = kalge_religion
+	difficulty = 3
+}
+
+BYU = { # bayuda_province
+	color = rgb { 165 157 84 }
+	color2 = rgb { 90 98 171 }
+	culture_definition = sudanese_arab
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MKI = { # makuria_province
+	color = rgb { 103 224 163 }
+	color2 = rgb { 152 31 92 }
+	culture_definition = nubian
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+NBA = { # nobatia_province
+	color = rgb { 183 117 174 }
+	color2 = rgb { 72 138 81 }
+	culture_definition = nubian
+	religion_definition = shia
+	difficulty = 3
+}
+
+SUQ = { # suakin_province
+	color = rgb { 43 127 75 }
+	color2 = rgb { 212 128 180 }
+	culture_definition = beja_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ERG = { # erg_selima_province
+	color = rgb { 93 122 66 }
+	color2 = rgb { 162 133 189 }
+	culture_definition = nubian
+	religion_definition = miaphysite
+	difficulty = 3
+}
+
+ADL = { # adal_province
+	color = rgb { 72 191 153 }
+	color2 = rgb { 183 64 102 }
+	culture_definition = harla_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BAQ = { # bale_province
+	color = rgb { 93 198 216 }
+	color2 = rgb { 162 57 39 }
+	culture_definition = harla_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+HAF = { # haud_province
+	color = rgb { 116 97 153 }
+	color2 = rgb { 139 158 102 }
+	culture_definition = somali_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+OOM = { # oromia_province
+	color = rgb { 132 78 62 }
+	color2 = rgb { 123 177 193 }
+	culture_definition = sidama_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+CII = { # ciid_province
+	color = rgb { 130 52 93 }
+	color2 = rgb { 125 203 162 }
+	culture_definition = somali_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+GUN = { # guban_province
+	color = rgb { 226 93 204 }
+	color2 = rgb { 29 162 51 }
+	culture_definition = somali_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+IFT = { # ifat_province
+	color = rgb { 119 30 28 }
+	color2 = rgb { 136 225 227 }
+	culture_definition = somali_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MHI = { # maakhir_province
+	color = rgb { 211 106 65 }
+	color2 = rgb { 44 149 190 }
+	culture_definition = somali_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MJE = { # majerteen_province
+	color = rgb { 183 53 179 }
+	color2 = rgb { 72 202 76 }
+	culture_definition = somali_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+AJA = { # ajan_province
+	color = rgb { 216 60 177 }
+	color2 = rgb { 39 195 78 }
+	culture_definition = somali_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BNR = { # banaadir_province
+	color = rgb { 90 173 141 }
+	color2 = rgb { 165 82 114 }
+	culture_definition = somali_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+JUB = { # jubaland_province
+	color = rgb { 129 211 157 }
+	color2 = rgb { 126 44 98 }
+	culture_definition = somali_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MUD = { # mudugh_province
+	color = rgb { 58 106 183 }
+	color2 = rgb { 197 149 72 }
+	culture_definition = somali_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+SBE = { # shebelle_province
+	color = rgb { 49 191 181 }
+	color2 = rgb { 206 64 74 }
+	culture_definition = somali_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KFU = { # kafu_province
+	color = rgb { 137 135 82 }
+	color2 = rgb { 118 120 173 }
+	culture_definition = rutara_culture
+	religion_definition = cwezi_religion
+	difficulty = 3
+}
+
+KOG = { # katonga_province
+	color = rgb { 46 33 114 }
+	color2 = rgb { 209 222 141 }
+	culture_definition = rutara_culture
+	religion_definition = cwezi_religion
+	difficulty = 3
+}
+
+MAW = { # mara_province
+	color = rgb { 96 175 112 }
+	color2 = rgb { 159 80 143 }
+	culture_definition = luhya_culture
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+VIO = { # victoria_nile_province
+	color = rgb { 142 141 71 }
+	color2 = rgb { 113 114 184 }
+	culture_definition = baganda_culture
+	religion_definition = cwezi_religion
+	difficulty = 3
+}
+
+MOQ = { # mozambique_province
+	color = rgb { 138 145 74 }
+	color2 = rgb { 117 110 181 }
+	culture_definition = makhuwa_culture
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+UCU = { # ucungo_province
+	color = rgb { 94 137 24 }
+	color2 = rgb { 161 118 231 }
+	culture_definition = makhuwa_culture
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+LOF = { # lower_rufiji_province
+	color = rgb { 112 201 60 }
+	color2 = rgb { 143 54 195 }
+	culture_definition = matuumbi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MBE = { # mbekuru_province
+	color = rgb { 209 60 137 }
+	color2 = rgb { 46 195 118 }
+	culture_definition = matuumbi_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+LWL = { # lower_lurio_province
+	color = rgb { 26 141 147 }
+	color2 = rgb { 229 114 108 }
+	culture_definition = makhuwa_culture
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+LOV = { # lower_ruvuma_province
+	color = rgb { 128 140 39 }
+	color2 = rgb { 127 115 216 }
+	culture_definition = yao_culture
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+MEO = { # messalo_province
+	color = rgb { 201 178 66 }
+	color2 = rgb { 54 77 189 }
+	culture_definition = makhuwa_culture
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+LAP = { # lamu_archipelago_province
+	color = rgb { 165 138 97 }
+	color2 = rgb { 90 117 158 }
+	culture_definition = swahili_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+LWF = { # lower_gafana_province
+	color = rgb { 42 32 119 }
+	color2 = rgb { 213 223 136 }
+	culture_definition = swahili_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+LWP = { # lower_pangani_province
+	color = rgb { 189 68 214 }
+	color2 = rgb { 66 187 41 }
+	culture_definition = swahili_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+LWW = { # lower_wami_province
+	color = rgb { 226 108 205 }
+	color2 = rgb { 29 147 50 }
+	culture_definition = swahili_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ZNB = { # zanzibar_province
+	color = rgb { 109 170 175 }
+	color2 = rgb { 146 85 80 }
+	culture_definition = swahili_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+COJ = { # comoros_province
+	color = rgb { 71 198 188 }
+	color2 = rgb { 184 57 67 }
+	culture_definition = swahili_culture
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+ATN = { # antandroy_province
+	color = rgb { 118 160 201 }
+	color2 = rgb { 137 95 54 }
+	culture_definition = tandroy_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+ATE = { # antemoro_province
+	color = rgb { 170 127 107 }
+	color2 = rgb { 85 128 148 }
+	culture_definition = antaisaka_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+NRR = { # north_betsimisaraka_province
+	color = rgb { 82 25 122 }
+	color2 = rgb { 173 230 133 }
+	culture_definition = betsimisaraka_culture
+	religion_definition = fomba_gasy_religion
+	difficulty = 3
+}
+
+AAK = { # antankarana_province
+	color = rgb { 160 201 122 }
+	color2 = rgb { 95 54 133 }
+	culture_definition = swahili_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+IBO = { # iboina_province
+	color = rgb { 45 127 100 }
+	color2 = rgb { 210 128 155 }
+	culture_definition = sakalava_culture
+	religion_definition = fomba_gasy_religion
+	difficulty = 3
+}
+
+MAX = { # mailaka_province
+	color = rgb { 61 70 114 }
+	color2 = rgb { 194 185 141 }
+	culture_definition = sakalava_culture
+	religion_definition = fomba_gasy_religion
 	difficulty = 3
 }
 
@@ -8477,8 +10781,8 @@ RED = { # red_sea_coast_province
 OAS = { # oasis_province
 	color = rgb { 36 204 181 }
 	color2 = rgb { 219 51 74 }
-	culture_definition = upper_egyptian_culture
-	religion_definition = sunni
+	culture_definition = eastern_amazigh
+	religion_definition = ibadi
 	difficulty = 3
 }
 
@@ -8519,14 +10823,6 @@ TIA = { # tih_province
 	color2 = rgb { 102 149 177 }
 	culture_definition = coptic_culture
 	religion_definition = sunni
-	difficulty = 3
-}
-
-CAY = { # canary_islands_province
-	color = rgb { 219 72 79 }
-	color2 = rgb { 36 183 176 }
-	culture_definition = guanche
-	religion_definition = guanche_religion
 	difficulty = 3
 }
 
@@ -8581,7 +10877,7 @@ DUK = { # dukkala_province
 ERR = { # errif_province
 	color = rgb { 95 50 193 }
 	color2 = rgb { 160 205 62 }
-	culture_definition = masmuda
+	culture_definition = sanhaja
 	religion_definition = sunni
 	difficulty = 3
 }
@@ -8645,7 +10941,7 @@ TDL = { # tadla_province
 TAJ = { # tamasna_province
 	color = rgb { 52 121 150 }
 	color2 = rgb { 203 134 105 }
-	culture_definition = sanhaja
+	culture_definition = moroccan
 	religion_definition = sunni
 	difficulty = 3
 }
@@ -8669,8 +10965,8 @@ HOD = { # hodna_province
 KSU = { # ksour_province
 	color = rgb { 57 117 87 }
 	color2 = rgb { 198 138 168 }
-	culture_definition = algerian
-	religion_definition = sunni
+	culture_definition = mozabite
+	religion_definition = ibadi
 	difficulty = 3
 }
 
@@ -8845,8 +11141,8 @@ DJA = { # djafara_province
 MSR = { # misratah_province
 	color = rgb { 87 142 90 }
 	color2 = rgb { 168 113 165 }
-	culture_definition = eastern_amazigh
-	religion_definition = ibadi
+	culture_definition = libyan_arabic_culture
+	religion_definition = sunni
 	difficulty = 3
 }
 
@@ -8869,16 +11165,16 @@ TIL = { # tripolitania_province
 CTS = { # central_sahara
 	color = rgb { 221 184 108 }
 	color2 = rgb { 34 71 147 }
-	culture_definition = tuareg
-	religion_definition = sunni
+	culture_definition = eastern_amazigh
+	religion_definition = ibadi
 	difficulty = 3
 }
 
 EAZ = { # east_fezzan_province
 	color = rgb { 160 186 57 }
 	color2 = rgb { 95 69 198 }
-	culture_definition = toubou_culture
-	religion_definition = sunni
+	culture_definition = eastern_amazigh
+	religion_definition = ibadi
 	difficulty = 3
 }
 
@@ -8930,18 +11226,690 @@ TUG = { # touggourt_province
 	difficulty = 3
 }
 
-OUE = { # oued_edhahab_province
-	color = rgb { 140 82 118 }
-	color2 = rgb { 115 173 137 }
-	culture_definition = godala_culture
+INM = { # inhambane_province
+	color = rgb { 145 31 155 }
+	color2 = rgb { 110 224 100 }
+	culture_definition = tsonga_culture
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+MZI = { # mzingwane_province
+	color = rgb { 119 128 221 }
+	color2 = rgb { 136 127 34 }
+	culture_definition = shona_culture
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+SSE = { # shashe_province
+	color = rgb { 150 173 107 }
+	color2 = rgb { 105 82 148 }
+	culture_definition = kalanga_culture
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+LWU = { # lower_runde_province
+	color = rgb { 195 40 204 }
+	color2 = rgb { 60 215 51 }
+	culture_definition = shona_culture
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+PUG = { # pungwe_province
+	color = rgb { 78 183 62 }
+	color2 = rgb { 177 72 193 }
+	culture_definition = shona_culture
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+UER = { # upper_runde_province
+	color = rgb { 102 209 182 }
+	color2 = rgb { 153 46 73 }
+	culture_definition = shona_culture
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+UPV = { # upper_save_province
+	color = rgb { 172 181 83 }
+	color2 = rgb { 83 74 172 }
+	culture_definition = shona_culture
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+RUE = { # ruenya_province
+	color = rgb { 188 100 49 }
+	color2 = rgb { 67 155 206 }
+	culture_definition = shona_culture
+	religion_definition = bantu_religion
+	difficulty = 3
+}
+
+BNO = { # bono_province
+	color = rgb { 124 29 101 }
+	color2 = rgb { 131 226 154 }
+	culture_definition = akan
+	religion_definition = akan_religion
+	difficulty = 3
+}
+
+ASE = { # asante_province
+	color = rgb { 58 39 130 }
+	color2 = rgb { 197 216 125 }
+	culture_definition = akan
+	religion_definition = akan_religion
+	difficulty = 3
+}
+
+NRN = { # north_benin_province
+	color = rgb { 94 40 186 }
+	color2 = rgb { 161 215 69 }
+	culture_definition = yoruba
+	religion_definition = isese_religion
+	difficulty = 3
+}
+
+STI = { # south_benin_province
+	color = rgb { 115 47 168 }
+	color2 = rgb { 140 208 87 }
+	culture_definition = edo
+	religion_definition = isese_religion
+	difficulty = 3
+}
+
+WSI = { # west_igbo_province
+	color = rgb { 157 88 173 }
+	color2 = rgb { 98 167 82 }
+	culture_definition = igbo
+	religion_definition = odinala_religion
+	difficulty = 3
+}
+
+TAQ = { # takrur_province
+	color = rgb { 198 101 143 }
+	color2 = rgb { 57 154 112 }
+	culture_definition = fulbe
+	religion_definition = geno_religion
+	difficulty = 3
+}
+
+GAC = { # galam_province
+	color = rgb { 88 132 86 }
+	color2 = rgb { 167 123 169 }
+	culture_definition = fulbe
 	religion_definition = sunni
 	difficulty = 3
 }
 
-SGI = { # saguia_el_hamra_province
-	color = rgb { 81 188 142 }
-	color2 = rgb { 174 67 113 }
-	culture_definition = godala_culture
+BUN = { # bundu_province
+	color = rgb { 119 186 126 }
+	color2 = rgb { 136 69 129 }
+	culture_definition = fulbe
 	religion_definition = sunni
+	difficulty = 3
+}
+
+BMO = { # bambouk_province
+	color = rgb { 142 52 142 }
+	color2 = rgb { 113 203 113 }
+	culture_definition = soninke
+	religion_definition = nyama_religion
+	difficulty = 3
+}
+
+CSC = { # casamance_province
+	color = rgb { 120 136 226 }
+	color2 = rgb { 135 119 29 }
+	culture_definition = mandinka
+	religion_definition = nyama_religion
+	difficulty = 3
+}
+
+KNR = { # kantor_province
+	color = rgb { 137 129 53 }
+	color2 = rgb { 118 126 202 }
+	culture_definition = fulbe
+	religion_definition = geno_religion
+	difficulty = 3
+}
+
+KBU = { # kaabu_province
+	color = rgb { 216 102 54 }
+	color2 = rgb { 39 153 201 }
+	culture_definition = tenda_culture
+	religion_definition = nhaala_religion
+	difficulty = 3
+}
+
+FON = { # fon_province
+	color = rgb { 110 56 135 }
+	color2 = rgb { 145 199 120 }
+	culture_definition = yoruba
+	religion_definition = isese_religion
+	difficulty = 3
+}
+
+EAG = { # east_igbo_province
+	color = rgb { 120 102 196 }
+	color2 = rgb { 135 153 59 }
+	culture_definition = igbo
+	religion_definition = odinala_religion
+	difficulty = 3
+}
+
+DAG = { # dagbon_province
+	color = rgb { 88 98 188 }
+	color2 = rgb { 167 157 67 }
+	culture_definition = dagbani
+	religion_definition = buyli_religion
+	difficulty = 3
+}
+
+MMP = { # mamprusi_province
+	color = rgb { 36 204 67 }
+	color2 = rgb { 219 51 188 }
+	culture_definition = mamprusi
+	religion_definition = naa_wuni_religion
+	difficulty = 3
+}
+
+BGU = { # borgu_province
+	color = rgb { 81 37 135 }
+	color2 = rgb { 174 218 120 }
+	culture_definition = bariba
+	religion_definition = isese_religion
+	difficulty = 3
+}
+
+KDI = { # kandi_province
+	color = rgb { 95 94 188 }
+	color2 = rgb { 160 161 67 }
+	culture_definition = bariba
+	religion_definition = isese_religion
+	difficulty = 3
+}
+
+WAO = { # waalo_province
+	color = rgb { 73 155 51 }
+	color2 = rgb { 182 100 204 }
+	culture_definition = wolof
+	religion_definition = geno_religion
+	difficulty = 3
+}
+
+CAJ = { # cayor_province
+	color = rgb { 130 48 33 }
+	color2 = rgb { 125 207 222 }
+	culture_definition = wolof
+	religion_definition = geno_religion
+	difficulty = 3
+}
+
+BOJ = { # baol_province
+	color = rgb { 43 135 206 }
+	color2 = rgb { 212 120 49 }
+	culture_definition = wolof
+	religion_definition = geno_religion
+	difficulty = 3
+}
+
+SNE = { # siine_province
+	color = rgb { 56 135 54 }
+	color2 = rgb { 199 120 201 }
+	culture_definition = serer
+	religion_definition = a_fat_roog_religion
+	difficulty = 3
+}
+
+SAQ = { # saloum_province
+	color = rgb { 181 109 106 }
+	color2 = rgb { 74 146 149 }
+	culture_definition = serer
+	religion_definition = a_fat_roog_religion
+	difficulty = 3
+}
+
+JOO = { # jolof_province
+	color = rgb { 120 183 201 }
+	color2 = rgb { 135 72 54 }
+	culture_definition = wolof
+	religion_definition = geno_religion
+	difficulty = 3
+}
+
+KOH = { # kong_province
+	color = rgb { 219 98 76 }
+	color2 = rgb { 36 157 179 }
+	culture_definition = dagbani
+	religion_definition = buyli_religion
+	difficulty = 3
+}
+
+NPE = { # nupe_province
+	color = rgb { 112 83 130 }
+	color2 = rgb { 143 172 125 }
+	culture_definition = nupe
+	religion_definition = isese_religion
+	difficulty = 3
+}
+
+SOZ = { # south_zazzau_province
+	color = rgb { 160 83 129 }
+	color2 = rgb { 95 172 126 }
+	culture_definition = benue
+	religion_definition = abwoi_religion
+	difficulty = 3
+}
+
+ENU = { # enugu_province
+	color = rgb { 82 146 206 }
+	color2 = rgb { 173 109 49 }
+	culture_definition = edo
+	religion_definition = isese_religion
+	difficulty = 3
+}
+
+BUE = { # bure_province
+	color = rgb { 211 131 120 }
+	color2 = rgb { 44 124 135 }
+	culture_definition = mandinka
+	religion_definition = nyama_religion
+	difficulty = 3
+}
+
+WAU = { # wassulu_province
+	color = rgb { 81 150 97 }
+	color2 = rgb { 174 105 158 }
+	culture_definition = dan
+	religion_definition = nyama_religion
+	difficulty = 3
+}
+
+IEB = { # ijebu_province
+	color = rgb { 132 64 85 }
+	color2 = rgb { 123 191 170 }
+	culture_definition = yoruba
+	religion_definition = isese_religion
+	difficulty = 3
+}
+
+OYA = { # oyo_province
+	color = rgb { 37 79 163 }
+	color2 = rgb { 218 176 92 }
+	culture_definition = yoruba
+	religion_definition = isese_religion
+	difficulty = 3
+}
+
+IFB = { # ife_province
+	color = rgb { 75 60 150 }
+	color2 = rgb { 180 195 105 }
+	culture_definition = yoruba
+	religion_definition = isese_religion
+	difficulty = 3
+}
+
+IGB = { # igbomina_province
+	color = rgb { 191 54 196 }
+	color2 = rgb { 64 201 59 }
+	culture_definition = yoruba
+	religion_definition = isese_religion
+	difficulty = 3
+}
+
+ADE = { # ader_province
+	color = rgb { 113 106 163 }
+	color2 = rgb { 142 149 92 }
+	culture_definition = hausa
+	religion_definition = bori_religion
+	difficulty = 3
+}
+
+BNU = { # bornu_province
+	color = rgb { 117 51 76 }
+	color2 = rgb { 138 204 179 }
+	culture_definition = kanembu_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MNF = { # manga_province
+	color = rgb { 122 219 200 }
+	color2 = rgb { 133 36 55 }
+	culture_definition = tuareg
+	religion_definition = sunni
+	difficulty = 3
+}
+
+NUU = { # nguru_province
+	color = rgb { 41 147 25 }
+	color2 = rgb { 214 108 230 }
+	culture_definition = sao_culture
+	religion_definition = sao_religion
+	difficulty = 3
+}
+
+DIK = { # dikwa_province
+	color = rgb { 224 139 197 }
+	color2 = rgb { 31 116 58 }
+	culture_definition = mandara_culture
+	religion_definition = sao_religion
+	difficulty = 3
+}
+
+NUN = { # nungu_province
+	color = rgb { 166 175 36 }
+	color2 = rgb { 89 80 219 }
+	culture_definition = gurma
+	religion_definition = rogo_miki_religion
+	difficulty = 3
+}
+
+BOM = { # boussouma_province
+	color = rgb { 139 204 126 }
+	color2 = rgb { 116 51 129 }
+	culture_definition = mossi
+	religion_definition = rogo_miki_religion
+	difficulty = 3
+}
+
+TED = { # tenkodogo_province
+	color = rgb { 91 153 68 }
+	color2 = rgb { 164 102 187 }
+	culture_definition = mossi
+	religion_definition = rogo_miki_religion
+	difficulty = 3
+}
+
+HOM = { # hombori_province
+	color = rgb { 191 57 90 }
+	color2 = rgb { 64 198 165 }
+	culture_definition = songhai
+	religion_definition = sunni
+	difficulty = 3
+}
+
+GAE = { # gao_province
+	color = rgb { 36 204 148 }
+	color2 = rgb { 219 51 107 }
+	culture_definition = songhai
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KSS = { # kissi_province
+	color = rgb { 140 28 54 }
+	color2 = rgb { 115 227 201 }
+	culture_definition = songhai
+	religion_definition = sunni
+	difficulty = 3
+}
+
+GHN = { # ghana_province
+	color = rgb { 80 59 142 }
+	color2 = rgb { 175 196 113 }
+	culture_definition = soninke
+	religion_definition = sunni
+	difficulty = 3
+}
+
+TGA = { # tagant_province
+	color = rgb { 204 201 57 }
+	color2 = rgb { 51 54 198 }
+	culture_definition = lamtuna_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KRB = { # kaarta_province
+	color = rgb { 166 75 193 }
+	color2 = rgb { 89 180 62 }
+	culture_definition = soninke
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KHB = { # khaaso_province
+	color = rgb { 111 193 196 }
+	color2 = rgb { 144 62 59 }
+	culture_definition = soninke
+	religion_definition = sunni
+	difficulty = 3
+}
+
+AGI = { # arguin_province
+	color = rgb { 204 164 106 }
+	color2 = rgb { 51 91 149 }
+	culture_definition = godala_culture
+	religion_definition = godala_religion
+	difficulty = 3
+}
+
+KNM = { # kanem_province
+	color = rgb { 147 48 144 }
+	color2 = rgb { 108 207 111 }
+	culture_definition = kanembu_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KWR = { # kawar_province
+	color = rgb { 198 104 99 }
+	color2 = rgb { 57 151 156 }
+	culture_definition = kanembu_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+TIE = { # tibesti_province
+	color = rgb { 170 105 93 }
+	color2 = rgb { 85 150 162 }
+	culture_definition = toubou_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MNO = { # mondo_province
+	color = rgb { 135 40 135 }
+	color2 = rgb { 120 215 120 }
+	culture_definition = kanembu_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+OLM = { # old_manding_province
+	color = rgb { 55 221 199 }
+	color2 = rgb { 200 34 56 }
+	culture_definition = mandinka
+	religion_definition = sunni
+	difficulty = 3
+}
+
+SSS = { # sosso_province
+	color = rgb { 88 43 140 }
+	color2 = rgb { 167 212 115 }
+	culture_definition = mandinka
+	religion_definition = sunni
+	difficulty = 3
+}
+
+BMA = { # bambara_province
+	color = rgb { 114 33 105 }
+	color2 = rgb { 141 222 150 }
+	culture_definition = mandinka
+	religion_definition = sunni
+	difficulty = 3
+}
+
+KIB = { # kita_province
+	color = rgb { 52 201 99 }
+	color2 = rgb { 203 54 156 }
+	culture_definition = mandinka
+	religion_definition = nyama_religion
+	difficulty = 3
+}
+
+TNR = { # tengrela_province
+	color = rgb { 196 139 86 }
+	color2 = rgb { 59 116 169 }
+	culture_definition = mandinka
+	religion_definition = nyama_religion
+	difficulty = 3
+}
+
+ZAF = { # zamfara_province
+	color = rgb { 124 33 108 }
+	color2 = rgb { 131 222 147 }
+	culture_definition = hausa
+	religion_definition = bori_religion
+	difficulty = 3
+}
+
+GBI = { # gobir_province
+	color = rgb { 125 135 86 }
+	color2 = rgb { 130 120 169 }
+	culture_definition = hausa
+	religion_definition = bori_religion
+	difficulty = 3
+}
+
+KTI = { # katsina_province
+	color = rgb { 75 85 140 }
+	color2 = rgb { 180 170 115 }
+	culture_definition = hausa
+	religion_definition = bori_religion
+	difficulty = 3
+}
+
+KEI = { # kebbi_province
+	color = rgb { 80 160 96 }
+	color2 = rgb { 175 95 159 }
+	culture_definition = hausa
+	religion_definition = bori_religion
+	difficulty = 3
+}
+
+KNC = { # kano_province
+	color = rgb { 169 175 43 }
+	color2 = rgb { 86 80 212 }
+	culture_definition = hausa
+	religion_definition = bori_religion
+	difficulty = 3
+}
+
+YAI = { # yauri_province
+	color = rgb { 224 148 100 }
+	color2 = rgb { 31 107 155 }
+	culture_definition = hausa
+	religion_definition = bori_religion
+	difficulty = 3
+}
+
+ZAU = { # zazzau_province
+	color = rgb { 62 165 41 }
+	color2 = rgb { 193 90 214 }
+	culture_definition = hausa
+	religion_definition = bori_religion
+	difficulty = 3
+}
+
+HAJ = { # hadejia_province
+	color = rgb { 35 96 170 }
+	color2 = rgb { 220 159 85 }
+	culture_definition = hausa
+	religion_definition = bori_religion
+	difficulty = 3
+}
+
+TIU = { # timbuktu_province
+	color = rgb { 95 170 124 }
+	color2 = rgb { 160 85 131 }
+	culture_definition = mandinka
+	religion_definition = sunni
+	difficulty = 3
+}
+
+TGZ = { # taghaza_province
+	color = rgb { 49 119 82 }
+	color2 = rgb { 206 136 173 }
+	culture_definition = messufa_culture
+	religion_definition = sunni
+	difficulty = 3
+}
+
+HYR = { # hayre_province
+	color = rgb { 190 198 111 }
+	color2 = rgb { 65 57 144 }
+	culture_definition = dogon
+	religion_definition = dogon_religion
+	difficulty = 3
+}
+
+SFE = { # safare_province
+	color = rgb { 92 131 170 }
+	color2 = rgb { 163 124 85 }
+	culture_definition = mandinka
+	religion_definition = sunni
+	difficulty = 3
+}
+
+MCB = { # macina_province
+	color = rgb { 175 80 128 }
+	color2 = rgb { 80 175 127 }
+	culture_definition = bambara
+	religion_definition = sunni
+	difficulty = 3
+}
+
+DJN = { # djenne_province
+	color = rgb { 110 209 132 }
+	color2 = rgb { 145 46 123 }
+	culture_definition = bambara
+	religion_definition = nyama_religion
+	difficulty = 3
+}
+
+OUD = { # ouagadougou_province
+	color = rgb { 24 99 150 }
+	color2 = rgb { 231 156 105 }
+	culture_definition = mossi
+	religion_definition = rogo_miki_religion
+	difficulty = 3
+}
+
+GWK = { # gwiriko_province
+	color = rgb { 150 144 78 }
+	color2 = rgb { 105 111 177 }
+	culture_definition = mossi
+	religion_definition = rogo_miki_religion
+	difficulty = 3
+}
+
+YAG = { # yatenga_province
+	color = rgb { 211 135 95 }
+	color2 = rgb { 44 120 160 }
+	culture_definition = mossi
+	religion_definition = rogo_miki_religion
+	difficulty = 3
+}
+
+MHO = { # mouhoun_province
+	color = rgb { 206 86 196 }
+	color2 = rgb { 49 169 59 }
+	culture_definition = bobo
+	religion_definition = nyama_religion
+	difficulty = 3
+}
+
+WAB = { # wa_province
+	color = rgb { 118 79 127 }
+	color2 = rgb { 137 176 128 }
+	culture_definition = gurunsi
+	religion_definition = rogo_miki_religion
 	difficulty = 3
 }

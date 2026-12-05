@@ -216,6 +216,7 @@ international_organization_manager = {
 			OPA
 			LOC
 			UPC
+			LIK
 		}
 		leader = MUB
 		regions = { south_german_region }
@@ -1003,7 +1004,7 @@ international_organization_manager = {
 	add_international_organization = {
 		type = autocephalous_patriarchate
 		creation_date = 301.1.1
-		members = { YER KAE SYI SID }
+		members = { YER KHY KAE SYI SID }
 		variables = {
 			religion = religion:miaphysite
 			seat = location:sis
@@ -1047,7 +1048,7 @@ international_organization_manager = {
 	add_international_organization = {
 		type = autocephalous_patriarchate
 		creation_date = 451.1.1
-		members = { ETH }
+		members = { AGB }
 		variables = {
 			religion = religion:miaphysite
 			seat = location:alexandria

@@ -167,11 +167,18 @@ def main():
         if f.endswith('.txt'):
             vdefs.update({k: v for k, _, v in pdx.read(os.path.join(V(COUNTRY_DEFS_DIR), f)) if isinstance(v, list)})
     vanilla_tags |= set(vdefs)
-    loc_owner = {}
+    loc_owner, settled = {}, set()
     for t, _, cb in vcountries:
         for loc in owned_locations(cb):
             loc_owner.setdefault(loc, t)
+        if pdx.get(cb, 'type') != 'pop':  # any real country (incl. hordes/warlords), not tribes
+            settled.update(l for k, _, v in cb if isinstance(v, list) and (k.startswith('own_') or k.startswith('control'))
+                           for l in pdx.values(v))
+    settled_only = {prov for prov, d in provinces.items() if scope.settled_only(prov, d)}
     vblock = {t: cb for t, _, cb in vcountries}
+    vanilla_capitals = {old_capital(cb) for _, _, cb in vcountries}
+    loc_rank = {k: pdx.get(v, 'rank') for k, _, v in pdx.get(setup['07_cities_and_buildings.txt'], 'locations', [])
+                if isinstance(v, list)}
 
     # ---- new nations
     tags = load_tags()
@@ -181,10 +188,12 @@ def main():
     for prov, d in provinces.items():
         if scope.classify(prov, d) != 'scope':
             continue
-        land = [l for l in d['locations'] if is_land(l) and pop_mix(l)[2] > 0]
+        ok = (lambda l: is_land(l) and l in settled) if prov in settled_only else is_land
+        land = [l for l in d['locations'] if ok(l) and pop_mix(l)[2] > 0]
         if not land:
             continue
-        cap = d['locations'][0] if d['locations'][0] in land else max(land, key=lambda l: pop_mix(l)[2])
+        # capital: highest town rank, then a vanilla country capital, then most people
+        cap = max(land, key=lambda l: (RANKS.get(loc_rank.get(l), 0), l in vanilla_capitals, pop_mix(l)[2]))
         cul, rel, _ = pop_mix(cap)
         culture, religion = max(cul, key=cul.get), max(rel, key=rel.get)
         if prov not in tags:
@@ -192,26 +201,30 @@ def main():
             used.add(tags[prov])
         tag = tags[prov]
         prov_tag[prov] = tag
-        all_land = [l for l in d['locations'] if is_land(l)]
+        all_land = [l for l in d['locations'] if ok(l)]
         nations.append(dict(prov=prov, tag=tag, capital=cap, culture=culture, religion=religion,
                             locations=all_land, old_owner=loc_owner.get(cap),
                             old_religion=pdx.get(vdefs.get(loc_owner.get(cap), []), 'religion_definition'),
                             coastal=any('natural_harbor_suitability' in [k for k, _, _ in templates.get(l, [])] for l in all_land),
+                            continent=d['continent'], subcontinent=d['subcontinent'],
                             name=prov_names.get(prov, prov.replace('_province', '').replace('_', ' ').title())))
     save_tags({p: t for p, t in tags.items() if p in prov_tag})
 
     # ---- which vanilla countries go, and where their legacy maps to
+    taken = {l: n['tag'] for n in nations for l in n['locations']}
     dropped, remap = set(), {}
     for t, _, cb in vcountries:
         cap = old_capital(cb)
         c = loc_class.get(cap)
+        if c == 'scope' and loc_prov.get(cap) in settled_only and pdx.get(cb, 'type') == 'pop':
+            continue  # tribes etc. on unsettled land stay (they lose any land a nation took)
         if c in ('scope', 'barren'):
             dropped.add(t)
             if c == 'scope' and loc_prov.get(cap) in prov_tag:
                 remap[t] = prov_tag[loc_prov[cap]]
 
     def tag_for_location(loc):
-        return prov_tag.get(loc_prov.get(loc)) if loc_class.get(loc) == 'scope' else None
+        return taken.get(loc)
 
     print(f'{len(nations)} nations, {len(dropped)} vanilla countries removed ({len(remap)} remapped)')
 
@@ -242,7 +255,8 @@ def main():
         cb2 = []
         for k, o, v in cb:
             if isinstance(v, list) and (k.startswith('own_') or k.startswith('control') or k == 'add_pops_from_locations'):
-                v = [e for e in v if not (e[1] is None and loc_class.get(e[0]) in ('scope', 'barren'))]
+                v = [e for e in v if not (e[1] is None and (e[0] in taken or loc_class.get(e[0]) == 'barren'
+                                                            or (loc_class.get(e[0]) == 'scope' and loc_prov.get(e[0]) not in settled_only)))]
                 if not v:
                     continue
             cb2.append((k, o, v))
@@ -376,7 +390,93 @@ def main():
     for f in sorted(changed):
         write(f'{SETUP_OUT}/{f}', header(f'Filtered copy of vanilla {SETUP_DIR}/{f}.') + pdx.dump(setup[f]))
 
+    write_formables(vblock, vdefs, loc_class, templates)
     report(nations, dropped, remap, changed)
+
+
+# ---------------------------------------------------------------- formables
+
+FORMABLES_FILE = os.path.join(MOD, 'tools', 'formables.txt')
+FORMABLES_OUT = 'in_game/common/formable_countries/sw_formables.txt'
+# Share of the nation's 1337 land you must own, scaled by size like vanilla's formables
+# (vanilla averages: <20 locations ~0.8, 20-100 ~0.75, 100-400 ~0.65, 400+ ~0.6).
+def formable_fraction(n):
+    return 0.8 if n < 20 else 0.75 if n < 100 else 0.65 if n < 400 else 0.6
+RANK_LEVEL = {'rank_county': 1, 'rank_duchy': 2, 'rank_kingdom': 3, 'rank_empire': 4}
+GOV_FROM_TEMPLATE = [('republic', 'republic'), ('free_city', 'republic'), ('hansa', 'republic'),
+                     ('bishopric', 'theocracy'), ('military_order', 'theocracy'), ('abbey', 'theocracy'),
+                     ('theocracy', 'theocracy'), ('horde', 'steppe_horde')]
+
+
+def vanilla_government(cb):
+    g = pdx.get(pdx.get(cb, 'government', []), 'type')
+    if g:
+        return g
+    for inc in pdx.get_all(cb, 'include'):
+        for key, gov in GOV_FROM_TEMPLATE:
+            if key in inc:
+                return gov
+    return 'monarchy'
+
+
+def write_formables(vblock, vdefs, loc_class, templates):
+    if not os.path.exists(FORMABLES_FILE):
+        return
+    tags = [l.split('#')[0].strip() for l in open(FORMABLES_FILE, encoding='utf-8')]
+    tags = [t for t in tags if t]
+    out = [header('Formables for 1337 nations that vanilla cannot form. List: tools/formables.txt')]
+    for t in tags:
+        cb = vblock.get(t)
+        if cb is None:
+            print('formable skipped, not in vanilla 1337:', t)
+            continue
+        cap = old_capital(cb)
+        locs = [l for k, _, v in cb if isinstance(v, list)
+                and (k.startswith('own_') or k.startswith('control') or k == 'our_cores_conquered_by_others')
+                for l in pdx.values(v)]
+        locs = [l for l in dict.fromkeys(locs) if loc_class.get(l) != 'barren' and l in templates]
+        gov = vanilla_government(cb)
+        level = max(2, RANK_LEVEL.get(pdx.get(cb, 'country_rank'), 2))
+        color = pdx.get(vdefs.get(t, []), 'color')
+        color_line = f'\tcolor = {color}\n' if isinstance(color, str) else ''
+        effect = ''
+        if gov != 'monarchy':
+            effect = (f'\t\tif = {{\n\t\t\tlimit = {{ NOT = {{ government_type = government_type:{gov} }} }}\n'
+                      f'\t\t\tchange_government_type = government_type:{gov}\n\t\t}}\n')
+        loc_lines = '\n'.join('\t\t' + ' '.join(locs[i:i + 8]) for i in range(0, len(locs), 8))
+        out.append(f'''sw_{t}_f = {{
+\tlevel = {level}
+\trequired_locations_fraction = {formable_fraction(len(locs))}
+\trule = historical
+
+\tpotential = {{
+\t\tNOT = {{ tag = {t} }}
+\t\tNOT = {{ country_exists = c:{t} }}
+\t}}
+
+\t# 1337 capital, held by you or one of your subjects
+\tallow = {{
+\t\tOR = {{
+\t\t\towns = location:{cap}
+\t\t\tany_subject = {{ owns = location:{cap} }}
+\t\t}}
+\t}}
+
+\tname = {t}
+\tflag = {t}
+\tadjective = {t}_ADJ
+\ttag = {t}
+{color_line}
+\t# {t}'s land in 1337
+\tlocations = {{
+{loc_lines}
+\t}}
+
+\tform_effect = {{
+{effect}\t}}
+}}
+''')
+    write(FORMABLES_OUT, '\n'.join(out), bom=True)
 
 
 def build_country(n, vblock):
@@ -395,6 +495,7 @@ def build_country(n, vblock):
     return b
 
 
+RANKS = {'rural_settlement': 1, 'town': 2, 'city': 3, 'megalopolis': 4}
 TEMPLATES = set()  # filled in main() from main_menu/setup/templates
 
 RELIGION_TEMPLATE = {
@@ -418,11 +519,17 @@ def government_template(n, includes):
             base = t
             break
     else:
-        base = RELIGION_TEMPLATE.get(n['religion'], 'eastern_european_monarchy')
+        base = fallback_template(n)
     base = base.replace('_no_coast', '')
     if not n['coastal'] and base + '_no_coast' in TEMPLATES:
         return base + '_no_coast'
-    return base if base in TEMPLATES else RELIGION_TEMPLATE.get(n['religion'], 'eastern_european_monarchy')
+    return base if base in TEMPLATES else fallback_template(n)
+
+
+def fallback_template(n):
+    if n['continent'] == 'africa' and n['subcontinent'] != 'north_africa':
+        return 'subsaharan_muslim_monarchy' if RELIGION_TEMPLATE.get(n['religion']) == 'muslim_monarchy' else 'subsaharan_monarchy'
+    return RELIGION_TEMPLATE.get(n['religion'], 'eastern_european_monarchy')
 
 
 def report(nations, dropped, remap, changed):

@@ -3,14 +3,6 @@
 
 countries = {
 	countries = {
-		ETH = {
-			ai_personality = ai_defensive
-		}
-		MAL = {
-			ai_personality = ai_isolationist
-		}
-		SON = {
-			ai_personality = ai_isolationist
-		}
+
 	}
 }

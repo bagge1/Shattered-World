@@ -847,6 +847,7 @@ work_of_art_manager = {
 		key = yedi_kardes
 	}
 	novel = {
+		artist = jal_al_hariri
 		location = cairo
 		origin = hamadan
 		quality = 50

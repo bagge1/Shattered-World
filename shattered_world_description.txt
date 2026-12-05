@@ -1,0 +1,29 @@
+[h1]Shattered World[/h1]
+
+[b]Every province is a nation![/b]
+
+Every country replaced with nations formed from their provinces. Most of Asia is deleted for performance reasons. Almost [b]1,500 nations[/b] on the map at game start with extra formables.
+
+[h2]Features[/h2]
+[list]
+[*][b]1,489 starting nations[/b], each named after its province.
+[*]Every nation is a [b]monarchy with a randomly generated ruler and dynasty[/b].
+[*]Each nation takes the [b]majority culture and religion of its capital[/b].
+[*][b]All vanilla formable nations[/b] are kept and work in the shattered start.
+[*][b]43 new formable nations[/b] for 1337 powers that vanilla can't form, such as Burgundy, Venice, Lithuania, Novgorod and the Mamluks. Republics switch to their historical government when formed.
+[*]Same-culture opinion is lowered, so neighbours of the same people will still fight each other.
+[*]Only settled land is split.
+[/list]
+
+[h2]Compatibility[/h2]
+[list]
+[*]Not compatible with mods that change the 1337 setup (countries, characters, diplomacy, start-date ownership) or total conversions.
+[*]Mods that only change interface, graphics or game rules should work fine.
+[/list]
+
+[h2]Recommended sub-mod: Thunderdome[/h2]
+Shattered World pairs well with [b]Thunderdome[/b], a separate mod that turns the first century into a conquest frenzy: faster integration and assimilation, plus a cheap conquest casus belli on every neighbour until the Age of Discovery. Each mod works on its own, but they are designed to be played together.
+[url=LINK_TO_THUNDERDOME]Thunderdome on the Workshop[/url]
+
+[h2]Feedback[/h2]
+Found a bug, a misnamed province or a missing formable? Leave a comment below with the nation and what happened. Including your error.log helps a lot.

@@ -47,6 +47,9 @@ Rules the generator applies:
   template of the same religion (subject templates excluded), else by religion; `_no_coast`
   variant for landlocked provinces. Government `monarchy`, `ruler = random`.
 
+- Everywhere: only land held by a real state in 1337 becomes nations; tribal (pop-type) and
+  empty land stays vanilla, and those tribes are kept.
+
 ## Next steps
 
 1. Test in game, fix `error.log` issues.
@@ -60,5 +63,5 @@ Rules the generator applies:
 ## Open questions
 
 - Scope edges: Iraq/Jazira (now barren), Arabia (barren), Caucasus, Urals, Greenland/Iceland
-  (now nations), sub-Saharan Africa (now vanilla).
+  (now nations).
 - Formation threshold: fixed 65% or per nation.

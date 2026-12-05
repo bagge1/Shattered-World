@@ -6,15 +6,19 @@ Order of checks: EXCLUDE > IN_SCOPE > BARREN. Anything matching nothing is left 
 
 # Every province in these becomes an independent nation.
 IN_SCOPE = {
-    'continent': ['europe'],
-    'region': ['egypt_region', 'maghreb_region', 'macaronesia_region', 'anatolia_region'],
+    'continent': ['europe', 'africa'],
+    'region': ['egypt_region', 'maghreb_region', 'macaronesia_region', 'anatolia_region',
+               'arabia_region', 'crescent_region', 'persia_region', 'khorasan_region'],
     'area': ['levant_area'],
 }
+
+# Inside these: only land held by a real state in 1337 is used. Land held by tribes
+# (pop-type countries) or nobody stays as it is, and those tribes are kept.
+SETTLED_ONLY = IN_SCOPE  # August: applies everywhere, not only Africa
 
 # Countries here are removed and the land left empty (barren mechanism: see PLAN.md).
 BARREN = {
     'continent': ['asia'],
-    'region': ['crescent_region'],  # what of the crescent is not Levant (Iraq, Jazira)
 }
 
 # Never touched, even if matched above.
@@ -34,6 +38,10 @@ def _match(rule, d, prov):
     return (d['continent'] in rule.get('continent', ()) or d['subcontinent'] in rule.get('subcontinent', ())
             or d['region'] in rule.get('region', ()) or d['area'] in rule.get('area', ())
             or prov in rule.get('province', ()))
+
+
+def settled_only(prov, d):
+    return _match(SETTLED_ONLY, d, prov)
 
 
 def classify(prov, d):

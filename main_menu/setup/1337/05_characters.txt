@@ -56207,7 +56207,7 @@ character_db = {
 		dip = 45
 		mil = 57
 		spouse = "random"
-		tag = JOL
+		tag = JOO
 	}
 	mal_maghan_konate = {
 		first_name = {
@@ -56220,7 +56220,7 @@ character_db = {
 		birth = dakadjalan
 		death_date = 1218.1.1
 		dynasty = keita_dynasty
-		tag = MAL
+		tag = OLM
 	}
 	mal_sundiata = {
 		first_name = {
@@ -56236,7 +56236,7 @@ character_db = {
 		death_date = 1255.1.1
 		dynasty = keita_dynasty
 		father = mal_maghan_konate
-		tag = MAL
+		tag = OLM
 	}
 	mal_wali = {
 		first_name = {
@@ -56249,7 +56249,7 @@ character_db = {
 		death_date = 1270.1.1
 		father = mal_sundiata
 		dynasty = keita_dynasty
-		tag = MAL
+		tag = OLM
 	}
 	mal_wati = {
 		first_name = {
@@ -56262,7 +56262,7 @@ character_db = {
 		death_date = 1274.1.1
 		father = mal_sundiata
 		dynasty = keita_dynasty
-		tag = MAL
+		tag = OLM
 	}
 	mal_khalifa = {
 		first_name = {
@@ -56275,7 +56275,7 @@ character_db = {
 		death_date = 1275.1.1
 		father = mal_sundiata
 		dynasty = keita_dynasty
-		tag = MAL
+		tag = OLM
 	}
 	mal_sundiata_daughter = {
 		first_name = {
@@ -56289,7 +56289,7 @@ character_db = {
 		death_date = 1295.1.1
 		father = mal_sundiata
 		dynasty = keita_dynasty
-		tag = MAL
+		tag = OLM
 	}
 	mal_bata_abu_bakr = {
 		first_name = {
@@ -56302,7 +56302,7 @@ character_db = {
 		death_date = 1285.1.1
 		mother = mal_sundiata_daughter
 		dynasty = keita_dynasty
-		tag = MAL
+		tag = OLM
 	}
 	mal_sakura = {
 		first_name = {
@@ -56313,7 +56313,7 @@ character_db = {
 		birth_date = 1250.1.1
 		birth = niani
 		death_date = 1300.1.1
-		tag = MAL
+		tag = OLM
 	}
 	mal_qu = {
 		first_name = {
@@ -56326,7 +56326,7 @@ character_db = {
 		death_date = 1305.1.1
 		father = mal_wali
 		dynasty = keita_dynasty
-		tag = MAL
+		tag = OLM
 	}
 	mal_muhammad_qu = {
 		first_name = {
@@ -56339,7 +56339,7 @@ character_db = {
 		death_date = 1312.1.1
 		father = mal_qu
 		dynasty = keita_dynasty
-		tag = MAL
+		tag = OLM
 	}
 	mal_abu_bakr = {
 		first_name = {
@@ -56352,7 +56352,7 @@ character_db = {
 		death_date = 1280.1.1
 		father = mal_maghan_konate
 		dynasty = keita_dynasty
-		tag = MAL
+		tag = OLM
 	}
 	mal_faga_laye_keita = {
 		first_name = {
@@ -56365,7 +56365,7 @@ character_db = {
 		culture = mandinka
 		religion = sunni
 		father = mal_abu_bakr
-		tag = MAL
+		tag = OLM
 	}
 	mal_musa_keita = {
 		first_name = {
@@ -56380,7 +56380,7 @@ character_db = {
 		adm = 83
 		dip = 76
 		mil = 52
-		tag = MAL
+		tag = OLM
 		ruler_trait = midas_touched
 		ruler_trait = pious
 		ruler_trait = righteous
@@ -56398,7 +56398,7 @@ character_db = {
 		adm = 64
 		dip = 25
 		mil = 41
-		tag = MAL
+		tag = OLM
 	}
 	mal_suleyman_keita = {
 		first_name = {
@@ -56413,7 +56413,7 @@ character_db = {
 		adm = 77
 		dip = 83
 		mil = 68
-		tag = MAL
+		tag = OLM
 	}
 	mal_al_sahili = {
 		first_name = {
@@ -56429,7 +56429,7 @@ character_db = {
 		artist = writer
 		artist_skill = 0.75
 		artist_trait = meticulous
-		tag = MAL
+		tag = OLM
 	}
 	kbo_dunama_dabbalemi = {
 		first_name = {
@@ -56444,7 +56444,7 @@ character_db = {
 		birth = njimi
 		death_date = 1248.1.1
 		dynasty = sayfawa_dynasty
-		tag = KBO
+		tag = KNM
 	}
 	kbo_kaday = {
 		first_name = {
@@ -56457,7 +56457,7 @@ character_db = {
 		birth = njimi
 		death_date = 1277.1.1
 		father = kbo_dunama_dabbalemi
-		tag = KBO
+		tag = KNM
 	}
 	kbo_abdullah_ii = {
 		first_name = {
@@ -56470,7 +56470,7 @@ character_db = {
 		death_date = 1335.3.21
 		birth = njimi
 		father = kbo_kaday
-		tag = KBO
+		tag = KNM
 	}
 	kbo_salmama = {
 		first_name = {
@@ -56482,7 +56482,7 @@ character_db = {
 		birth = njimi
 		dynasty = sayfawa_dynasty
 		father = kbo_abdullah_ii
-		tag = KBO
+		tag = KNM
 	}
 	kbo_kuri_i = {
 		first_name = {
@@ -56494,7 +56494,7 @@ character_db = {
 		birth = njimi
 		dynasty = sayfawa_dynasty
 		father = kbo_abdullah_ii
-		tag = KBO
+		tag = KNM
 	}
 	kbo_kuri_ii = {
 		first_name = {
@@ -56506,7 +56506,7 @@ character_db = {
 		birth = njimi
 		dynasty = sayfawa_dynasty
 		father = kbo_abdullah_ii
-		tag = KBO
+		tag = KNM
 	}
 	kbo_muhammad = {
 		first_name = {
@@ -56518,7 +56518,7 @@ character_db = {
 		birth = njimi
 		dynasty = sayfawa_dynasty
 		father = kbo_abdullah_ii
-		tag = KBO
+		tag = KNM
 	}
 	kbo_bir = {
 		first_name = {
@@ -56531,7 +56531,7 @@ character_db = {
 		death_date = 1296.1.1
 		dynasty = sayfawa_dynasty
 		father = kbo_dunama_dabbalemi
-		tag = KBO
+		tag = KNM
 	}
 	kbo_ibrahim = {
 		first_name = {
@@ -56544,7 +56544,7 @@ character_db = {
 		death_date = 1315.1.1
 		dynasty = sayfawa_dynasty
 		father = kbo_bir
-		tag = KBO
+		tag = KNM
 	}
 	kbo_idris = {
 		first_name = {
@@ -56556,7 +56556,7 @@ character_db = {
 		birth = njimi
 		dynasty = sayfawa_dynasty
 		father = kbo_ibrahim
-		tag = KBO
+		tag = KNM
 	}
 	kbo_dawud = {
 		first_name = {
@@ -56568,7 +56568,7 @@ character_db = {
 		birth = njimi
 		dynasty = sayfawa_dynasty
 		father = kbo_ibrahim
-		tag = KBO
+		tag = KNM
 	}
 	eth_yekuno_amlak = {
 		first_name = {
@@ -56583,7 +56583,7 @@ character_db = {
 		adm = 72
 		dip = 62
 		mil = 85
-		tag = ETH
+		tag = AGB
 	}
 	eth_yagbeu_seyon = {
 		first_name = {
@@ -56599,7 +56599,7 @@ character_db = {
 		adm = 51
 		dip = 63
 		mil = 86
-		tag = ETH
+		tag = AGB
 	}
 	eth_senfa_ared_iv = {
 		first_name = {
@@ -56615,7 +56615,7 @@ character_db = {
 		adm = 40
 		dip = 25
 		mil = 37
-		tag = ETH
+		tag = AGB
 	}
 	eth_hezba_asgad = {
 		first_name = {
@@ -56631,7 +56631,7 @@ character_db = {
 		adm = 37
 		dip = 39
 		mil = 30
-		tag = ETH
+		tag = AGB
 	}
 	eth_qedma_asgad = {
 		first_name = {
@@ -56647,7 +56647,7 @@ character_db = {
 		adm = 23
 		dip = 33
 		mil = 36
-		tag = ETH
+		tag = AGB
 	}
 	eth_jin_asgad = {
 		first_name = {
@@ -56663,7 +56663,7 @@ character_db = {
 		adm = 39
 		dip = 28
 		mil = 30
-		tag = ETH
+		tag = AGB
 	}
 	eth_saba_asgad = {
 		first_name = {
@@ -56679,7 +56679,7 @@ character_db = {
 		adm = 23
 		dip = 34
 		mil = 30
-		tag = ETH
+		tag = AGB
 	}
 	eth_wedem_arad = {
 		first_name = {
@@ -56695,7 +56695,7 @@ character_db = {
 		adm = 42
 		dip = 37
 		mil = 68
-		tag = ETH
+		tag = AGB
 	}
 	eth_amedee_i_solomon = {
 		first_name = {
@@ -56710,7 +56710,7 @@ character_db = {
 		dip = 58
 		mil = 76
 		father = eth_wedem_arad
-		tag = ETH
+		tag = AGB
 	}
 	eth_belen_saba = {
 		first_name = {
@@ -56725,7 +56725,7 @@ character_db = {
 		religion = miaphysite
 		female = yes
 		spouse = eth_amedee_i_solomon
-		tag = ETH
+		tag = AGB
 	}
 	eth_bahr_solomon = {
 		first_name = {
@@ -56741,7 +56741,7 @@ character_db = {
 		adm = 32
 		dip = 22
 		mil = 16
-		tag = ETH
+		tag = AGB
 	}
 	eth_saf_solomon = {
 		first_name = {
@@ -56757,7 +56757,7 @@ character_db = {
 		adm = 29
 		dip = 35
 		mil = 47
-		tag = ETH
+		tag = AGB
 	}
 	eth_newaya_i_solomon = {
 		first_name = {
@@ -56776,7 +56776,7 @@ character_db = {
 		adm = 35
 		dip = 56
 		mil = 41
-		tag = ETH
+		tag = AGB
 	}
 	eth_kirillos_solomon = {
 		first_name = {
@@ -56792,7 +56792,7 @@ character_db = {
 		adm = 52
 		dip = 27
 		mil = 54
-		tag = ETH
+		tag = AGB
 	}
 	eth_asay_solomon = {
 		first_name = {
@@ -56808,7 +56808,7 @@ character_db = {
 		adm = 78
 		dip = 29
 		mil = 22
-		tag = ETH
+		tag = AGB
 	}
 	tde_hobanle = {
 		first_name = {
@@ -56820,7 +56820,7 @@ character_db = {
 		death_date = 1320.1.1
 		culture = somali_culture
 		religion = sunni
-		tag = TDE
+		tag = MJE
 	}
 	tde_dirir = {
 		first_name = {
@@ -56832,7 +56832,7 @@ character_db = {
 		birth_date = 1300.1.1
 		culture = somali_culture
 		religion = sunni
-		tag = TDE
+		tag = MJE
 	}
 	ifa_nahwi_mansur_walashma = {
 		first_name = {
@@ -56847,7 +56847,7 @@ character_db = {
 		adm = 42
 		dip = 26
 		mil = 30
-		tag = IFA
+		tag = IFT
 	}
 	ifa_jamal_i_walashma = {
 		first_name = {
@@ -56862,7 +56862,7 @@ character_db = {
 		dip = 18
 		mil = 21
 		father = ifa_nahwi_mansur_walashma
-		tag = IFA
+		tag = IFT
 	}
 	ifa_sabr_i_walashma = {
 		first_name = {
@@ -56877,7 +56877,7 @@ character_db = {
 		dip = 38
 		mil = 24
 		father = ifa_nahwi_mansur_walashma
-		tag = IFA
+		tag = IFT
 	}
 	ada_maat_i = {
 		first_name = {
@@ -56891,7 +56891,7 @@ character_db = {
 		adm = 60
 		dip = 41
 		mil = 39
-		tag = IFA
+		tag = IFT
 	}
 	aju_arliqo_i = {
 		first_name = {
@@ -56905,7 +56905,7 @@ character_db = {
 		adm = 16
 		dip = 13
 		mil = 29
-		tag = AJU
+		tag = BNR
 	}
 	mdi_abu_Bakr_i = {
 		first_name = {
@@ -56919,7 +56919,7 @@ character_db = {
 		adm = 55
 		dip = 79
 		mil = 32
-		tag = MDI
+		tag = BNR
 	}
 	med_bahri_negus = {
 		first_name = {
@@ -56933,7 +56933,7 @@ character_db = {
 		adm = 29
 		dip = 65
 		mil = 40
-		tag = MED
+		tag = SEB
 	}
 	mak_al_amir_abi = {
 		first_name = {
@@ -56948,7 +56948,7 @@ character_db = {
 		dip = 54
 		mil = 32
 		father = bkz_sayf_al_din_abu_abdallah_muhammad
-		tag = MAK
+		tag = MKI
 	}
 	mak_siti = {
 		first_name = {
@@ -56961,7 +56961,7 @@ character_db = {
 		adm = 24
 		dip = 24
 		mil = 70
-		tag = MAK
+		tag = MKI
 	}
 	mak_saba_nol = {
 		first_name = {
@@ -56977,7 +56977,7 @@ character_db = {
 		adm = 58
 		dip = 51
 		mil = 26
-		tag = MAK
+		tag = MKI
 	}
 	hdy_amano = {
 		first_name = {
@@ -56991,7 +56991,7 @@ character_db = {
 		adm = 46
 		dip = 59
 		mil = 30
-		tag = IFA
+		tag = IFT
 	}
 	war_ibrahim = {
 		first_name = {
@@ -57005,7 +57005,7 @@ character_db = {
 		adm = 14
 		dip = 43
 		mil = 12
-		tag = IFA
+		tag = IFT
 	}
 	bqa_fayed_ibn_muqaddam = {
 		first_name = {
@@ -57340,7 +57340,7 @@ character_db = {
 		birth_date = 1295.6.1
 		culture = yemeni_culture
 		religion = sunni
-		tag = PTE
+		tag = LAP
 	}
 	zan_al_hassan_ibn_talut_mahdali = {
 		first_name = {
@@ -57358,7 +57358,7 @@ character_db = {
 		adm = 47
 		dip = 61
 		mil = 87
-		tag = ZAN
+		tag = MBE
 	}
 	zan_suleiman_ibn_hassan_mahdali = {
 		first_name = {
@@ -57377,7 +57377,7 @@ character_db = {
 		adm = 55
 		dip = 42
 		mil = 50
-		tag = ZAN
+		tag = MBE
 	}
 	zan_daud_ibn_suleiman_mahdali = {
 		first_name = {
@@ -57396,7 +57396,7 @@ character_db = {
 		adm = 43
 		dip = 85
 		mil = 67
-		tag = ZAN
+		tag = MBE
 	}
 	zan_abu_al_mawahib_al_hasan_ibn_suleiman = {
 		first_name = {
@@ -57418,7 +57418,7 @@ character_db = {
 		adm = 99
 		dip = 69
 		mil = 62
-		tag = ZAN
+		tag = MBE
 	}
 	zan_daud_mahdali = {
 		first_name = {
@@ -57437,7 +57437,7 @@ character_db = {
 		dip = 70
 		mil = 80
 		ruler_trait = greedy
-		tag = ZAN
+		tag = MBE
 	}
 	zan_sulaiman_mahdali = {
 		first_name = {
@@ -57452,7 +57452,7 @@ character_db = {
 		adm = 77
 		dip = 81
 		mil = 62
-		tag = ZAN
+		tag = MBE
 	}
 	kit_bukuku_bachwezi = {
 		first_name = {
@@ -57466,7 +57466,7 @@ character_db = {
 		birth_date = 1280.1.1
 		culture = rutara_culture
 		religion = bantu_religion
-		tag = KIT
+		tag = KFU
 	}
 	kit_nyinamwiru = {
 		first_name = {
@@ -57479,7 +57479,7 @@ character_db = {
 		father = kit_bukuku_bachwezi
 		culture = rutara_culture
 		religion = bantu_religion
-		tag = KIT
+		tag = KFU
 	}
 	kit_ndahura_bachwezi = {
 		first_name = {
@@ -57497,7 +57497,7 @@ character_db = {
 		adm = 68
 		dip = 58
 		mil = 79
-		tag = KIT
+		tag = KFU
 	}
 	bug_katu_kintu = {
 		first_name = {
@@ -57512,7 +57512,7 @@ character_db = {
 		death_date = 1305.1.1
 		culture = baganda_culture
 		religion = cwezi_religion
-		tag = BUG
+		tag = VIO
 	}
 	bug_nambi_nantuttululu = {
 		first_name = {
@@ -57527,7 +57527,7 @@ character_db = {
 		religion = cwezi_religion
 		female = yes
 		spouse = bug_katu_kintu
-		tag = BUG
+		tag = VIO
 	}
 	bug_chwa_nabakka = {
 		first_name = {
@@ -57543,7 +57543,7 @@ character_db = {
 		religion = cwezi_religion
 		father = bug_katu_kintu
 		mother = bug_nambi_nantuttululu
-		tag = BUG
+		tag = VIO
 	}
 	bug_naabakyaala_nakku = {
 		first_name = {
@@ -57558,7 +57558,7 @@ character_db = {
 		religion = cwezi_religion
 		female = yes
 		spouse = bug_chwa_nabakka
-		tag = BUG
+		tag = VIO
 	}
 	bug_nakiwala = {
 		first_name = {
@@ -57570,7 +57570,7 @@ character_db = {
 		religion = cwezi_religion
 		female = yes
 		spouse = bug_chwa_nabakka
-		tag = BUG
+		tag = VIO
 	}
 	bug_kalemeera = {
 		first_name = {
@@ -57583,7 +57583,7 @@ character_db = {
 		religion = cwezi_religion
 		father = bug_chwa_nabakka
 		mother = bug_nakiwala
-		tag = KIT
+		tag = KFU
 	}
 	bug_gguluddene = {
 		first_name = {
@@ -57597,7 +57597,7 @@ character_db = {
 		religion = cwezi_religion
 		father = bug_katu_kintu
 		mother = bug_nambi_nantuttululu
-		tag = BUG
+		tag = VIO
 	}
 	bug_wakayima = {
 		first_name = {
@@ -57610,7 +57610,7 @@ character_db = {
 		religion = cwezi_religion
 		father = bug_katu_kintu
 		mother = bug_nambi_nantuttululu
-		tag = BUG
+		tag = VIO
 	}
 	aly_yusuf = {
 		first_name = {
@@ -57647,6 +57647,55 @@ character_db = {
 		culture = turkish_culture
 		religion = sunni
 		tag = AAY
+	}
+	atq_ghazi_ii = {
+		first_name = {
+			name = Ghazi
+		}
+		dynasty = artuqids_dynasty
+		birth = mardin
+		birth_date = 1264.1.1
+		death_date = 1312.1.1
+		culture = turkish_culture
+		religion = sunni
+		tag = MRF
+	}
+	atq_ali_alpi_ii = {
+		first_name = {
+			name = Ali_Alpi
+		}
+		father = atq_ghazi_ii
+		dynasty = artuqids_dynasty
+		birth = mardin
+		birth_date = 1282.1.1
+		death_date = 1312.10.1
+		culture = turkish_culture
+		religion = sunni
+		tag = MRF
+	}
+	atq_mahmud = {
+		first_name = {
+			name = name_mahmud
+		}
+		father = atq_ghazi_ii
+		dynasty = artuqids_dynasty
+		birth = mardin
+		birth_date = 1292.1.1
+		culture = turkish_culture
+		religion = sunni
+		tag = MRF
+	}
+	atq_ahmad = {
+		first_name = {
+			name = name_ahmad
+		}
+		father = atq_mahmud
+		dynasty = artuqids_dynasty
+		birth = mardin
+		birth_date = 1317.1.1
+		culture = turkish_culture
+		religion = sunni
+		tag = MRF
 	}
 	ayd_muhammad = {
 		first_name = {
@@ -58187,6 +58236,62 @@ character_db = {
 		religion = sunni
 		tag = KSM
 	}
+	dil_salih = {
+		first_name = {
+			name = name_salih
+		}
+		dynasty = dilmacids_dynasty
+		birth = siirt
+		birth_date = 1230.1.1
+		death_date = 1319.1.1
+		culture = turkish_culture
+		religion = sunni
+		tag = HAK
+	}
+	dil_imadeddin = {
+		first_name = {
+			name = Imadeddin
+		}
+		last_name = {
+			name = Devletshah
+		}
+		father = dil_salih
+		dynasty = dilmacids_dynasty
+		birth = siirt
+		birth_date = 1250.1.1
+		death_date = 1330.1.1
+		culture = turkish_culture
+		religion = sunni
+		tag = HAK
+	}
+	dil_izzeddin = {
+		first_name = {
+			name = Izzeddin
+		}
+		last_name = {
+			name = name_muhammad
+		}
+		father = dil_imadeddin
+		dynasty = dilmacids_dynasty
+		birth = siirt
+		birth_date = 1270.1.1
+		death_date = 1334.1.1
+		culture = turkish_culture
+		religion = sunni
+		tag = HAK
+	}
+	dil_jalaleddin = {
+		first_name = {
+			name = name_jalal.name_al_din
+		}
+		father = dil_izzeddin
+		dynasty = dilmacids_dynasty
+		birth = siirt
+		birth_date = 1290.1.1
+		culture = turkish_culture
+		religion = sunni
+		tag = HAK
+	}
 	dul_karaca = {
 		first_name = {
 			name = Karaca
@@ -58475,6 +58580,35 @@ character_db = {
 		culture = turkish_culture
 		religion = sunni
 		tag = CIK
+	}
+	hsn_adil_shahabeddin = {
+		first_name = {
+			name = Adil_Shahab
+		}
+		nickname = {
+			name = nick_ad_din
+		}
+		dynasty = ayyubids_dynasty
+		birth = hasankeyf
+		birth_date = 1298.1.1
+		culture = kurdish_culture
+		religion = sunni
+		tag = HAK
+	}
+	hsn_salih_ebubekir_khalil = {
+		first_name = {
+			name = name_salih
+		}
+		nickname = {
+			name = nick_abu_bakr_khalil
+		}
+		father = hsn_adil_shahabeddin
+		dynasty = ayyubids_dynasty
+		birth = hasankeyf
+		birth_date = 1319.1.1
+		culture = kurdish_culture
+		religion = sunni
+		tag = HAK
 	}
 	ina_murad_arslan = {
 		first_name = {
@@ -59028,6 +59162,42 @@ character_db = {
 		culture = turkish_culture
 		religion = sunni
 		tag = SAH
+	}
+	sut_sutay = {
+		first_name = {
+			name = Sutay
+		}
+		dynasty = sutayids_dynasty
+		birth = diyarbekir
+		birth_date = 1254.1.1
+		death_date = 1332.1.1
+		culture = mongolian_culture
+		religion = sunni
+		tag = DIY
+	}
+	sut_hajji_taghay = {
+		first_name = {
+			name = Hajji_Taghay
+		}
+		father = sut_sutay
+		dynasty = sutayids_dynasty
+		birth = diyarbekir
+		birth_date = 1288.1.1
+		culture = mongolian_culture
+		religion = sunni
+		tag = DIY
+	}
+	sut_ibrahim_sah = {
+		first_name = {
+			name = Ibrahim_Sah
+		}
+		father = sut_hajji_taghay
+		dynasty = sutayids_dynasty
+		birth = diyarbekir
+		birth_date = 1319.1.1
+		culture = mongolian_culture
+		religion = sunni
+		tag = DIY
 	}
 	tdj_tajeddin = {
 		first_name = {
@@ -60713,7 +60883,126 @@ character_db = {
 		birth_date = 1280.1.1
 		birth = mecca
 		dynasty = qatadid_dynasty
-		tag = SKN
+		father = mec_muhammad_abu_numayy_ibn_abi_sad_al_hasan_ibn_ali_ibn_qatadah_al_hasani
+		tag = SUQ
+	}
+	jal_al_hariri = {
+		first_name = {
+			name = al_hariri
+		}
+		culture = bedouin_culture
+		religion = sunni
+		birth_date = 1054.1.1
+		death_date = 1122.9.10
+		birth = basra
+		artist_skill = 0.85
+		artist = writer
+		artist_trait = adept
+		tag = BGD
+	}
+	jal_amir_husayn = {
+		first_name = {
+			name = name_husayn
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1255.1.1
+		death_date = 1322.1.1
+		birth = yerevan
+		dynasty = jalayirids_dynasty
+		tag = BGD
+	}
+	jal_oljetei_khatun = {
+		first_name = {
+			name = name_oljetei
+		}
+		culture = mongolian_culture
+		religion = sunni
+		female = yes
+		birth_date = 1285.1.1
+		death_date = 1325.1.1
+		birth = yerevan
+		dynasty = borjigin_dynasty
+		spouse = jal_amir_husayn
+		tag = BGD
+	}
+	jal_hasan_buzurg = {
+		first_name = {
+			name = name_hasan
+		}
+		nickname = {
+			name = Buzurg
+		}
+		dynasty = jalayirids_dynasty
+		birth = yerevan
+		birth_date = 1305.1.1
+		culture = mongolian_culture
+		religion = sunni
+		father = jal_amir_husayn
+		mother = jal_oljetei_khatun
+		tag = BGD
+	}
+	jal_dilshad = {
+		first_name = {
+			name = name_delshad
+		}
+		spouse = jal_hasan_buzurg
+		birth = soltaniyeh
+		birth_date = 1316.1.1
+		culture = mongolian_culture
+		religion = sunni
+		female = yes
+		father = chb_demasq_kaja
+		dynasty = chobanid_dynasty
+		tag = BGD
+	}
+	chb_sati_beg = {
+		first_name = {
+			name = name_sati.name_beg
+		}
+		culture = mongolian_culture
+		religion = sunni
+		female = yes
+		birth_date = 1300.1.1
+		birth = soltaniyeh
+		dynasty = borjigin_dynasty
+		spouse = chb_chupan
+		tag = BGD
+	}
+	chb_surgan = {
+		first_name = {
+			name = name_surgan
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1320.1.1
+		birth = soltaniyeh
+		dynasty = chobanid_dynasty
+		father = chb_chupan
+		mother = chb_sati_beg
+		tag = BGD
+	}
+	jal_muhammad_khan = {
+		first_name = {
+			name = name_muhammad.name_khan
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1310.1.1
+		birth = soltaniyeh
+		dynasty = borjigin_dynasty
+		tag = BGD
+	}
+	bht_izz_al_din = {
+		first_name = {
+			name = Izz_al_Din
+		}
+		culture = kurdish_culture
+		religion = yazidism
+		birth_date = 1300.1.1
+		birth = cizre
+		dynasty = bohtan_dynasty
+		tag = NUS
 	}
 	bin_shap = {
 		first_name = {
@@ -60737,6 +61026,28 @@ character_db = {
 		dynasty = ruzagi_dynasty
 		tag = BII
 	}
+	dml_kalti = {
+		first_name = {
+			name = Kalti
+		}
+		culture = kurdish_culture
+		religion = yazidism
+		birth_date = 1300.1.1
+		birth = khoy
+		dynasty = domboli_dynasty
+		tag = KHY
+	}
+	dsn_ala_al_din_kurk_ibn_ibrahim = {
+		first_name = {
+			name = Ala_al_Din
+		}
+		culture = kurdish_culture
+		religion = yazidism
+		birth_date = 1300.1.1
+		birth = duhok
+		dynasty = dasni_dynasty
+		tag = MOJ
+	}
 	egl_isa = {
 		first_name = {
 			name = name_jesus
@@ -60747,6 +61058,28 @@ character_db = {
 		birth = sivrice
 		dynasty = bulduqani_dynasty
 		tag = HRP
+	}
+	hbn_abdallah_ibn_shahab_al_din_zani = {
+		first_name = {
+			name = name_abdullah
+		}
+		culture = kurdish_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = ujan
+		dynasty = hasbani_dynasty
+		tag = TBR
+	}
+	hdr_taj_al_din_hadhur_bin_suleyman = {
+		first_name = {
+			name = name_taj.name_al_din
+		}
+		culture = kurdish_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = sulaymaniyah
+		dynasty = hadhur_dynasty
+		tag = SRZ
 	}
 	hkk_xars_al_din = {
 		first_name = {
@@ -60759,6 +61092,51 @@ character_db = {
 		dynasty = hakkari_dynasty
 		tag = AMY
 	}
+	kri_muhammed = {
+		first_name = {
+			name = name_muhammad
+		}
+		culture = kurdish_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = qasr_shirin
+		dynasty = kurani_dynasty
+		tag = SRZ
+	}
+	ktw_sayf_al_din_abu_bakr = {
+		first_name = {
+			name = name_sayf.name_al_din.Abu_Bakr
+		}
+		culture = kurdish_culture
+		religion = sunni
+		birth_date = 1280.1.1
+		birth = barza
+		dynasty = kartawi_dynasty
+		tag = BZA
+	}
+	ktw_shahab_al_din = {
+		first_name = {
+			name = Shahab.name_al_din
+		}
+		culture = kurdish_culture
+		religion = sunni
+		birth_date = 1310.1.1
+		birth = barza
+		dynasty = kartawi_dynasty
+		father = ktw_sayf_al_din_abu_bakr
+		tag = BZA
+	}
+	mzj_izz_al_din = {
+		first_name = {
+			name = Izz_al_Din
+		}
+		culture = kurdish_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = erbil
+		dynasty = mazenjani_dynasty
+		tag = SAF
+	}
 	mus_shams_al_din = {
 		first_name = {
 			name = Shams_al_Din
@@ -60769,6 +61147,72 @@ character_db = {
 		birth = mus
 		dynasty = mus_dynasty
 		tag = BII
+	}
+	rkl_jamal_al_din_talan = {
+		first_name = {
+			name = name_jamal.name_al_din
+		}
+		culture = kurdish_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = kermanshah
+		dynasty = rankali_dynasty
+		tag = KES
+	}
+	sli_burek_ibn_izz_al_din_resu_ibn_mahmud = {
+		first_name = {
+			name = burek
+		}
+		culture = kurdish_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = mahabad
+		dynasty = sabuli_dynasty
+		tag = URM
+	}
+	soh_husam = {
+		first_name = {
+			name = name_husam
+		}
+		culture = kurdish_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = rawanduz
+		dynasty = sohri_dynasty
+		tag = GAN
+	}
+	syy_shuja_al_din_abu_bakr_ramaki = {
+		first_name = {
+			name = Shuja.name_al_din.Abu_Bakr
+		}
+		culture = kurdish_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = kirkuk
+		dynasty = saqiyya_dynasty
+		tag = SAF
+	}
+	zbr_shahab_al_din_ibn_badr_al_din = {
+		first_name = {
+			name = Shahab.name_al_din
+		}
+		culture = kurdish_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = qaladiza
+		dynasty = zebari_dynasty
+		tag = GAN
+	}
+	zrq_zeyd = {
+		first_name = {
+			name = name_zayd
+		}
+		culture = kurdish_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = mayyafariqin
+		dynasty = zraqi_dynasty
+		tag = HAK
 	}
 	zzr_najm_al_din = {
 		first_name = {
@@ -80647,6 +81091,457 @@ character_db = {
 		dynasty = borjigin_dynasty
 		tag = BLJ
 	}
+	chg_qara_hulegu_borjigin = {
+		first_name = {
+			name = name_qara_hulegu
+		}
+		culture = mongolian_culture
+		religion = tengri
+		birth_date = 1219.1.1
+		birth = khan_khentii
+		death_date = 1252.1.1
+		father = mutukan_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_yesu_mongke_borjigin = {
+		first_name = {
+			name = name_yesu.name_mongke
+		}
+		culture = mongolian_culture
+		religion = tengri
+		birth_date = 1210.1.1
+		birth = khan_khentii
+		death_date = 1252.2.1
+		father = chagatai_khan
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_mubarak_shah_borjigin = {
+		first_name = {
+			name = name_mubarak.name_shah
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1240.1.1
+		birth = almaliq
+		death_date = 1276.1.1
+		father = chg_qara_hulegu_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_baidar_borjigin = {
+		first_name = {
+			name = name_baidar
+		}
+		culture = mongolian_culture
+		religion = tengri
+		birth_date = 1215.1.1
+		birth = khan_khentii
+		death_date = 1250.1.1
+		father = chagatai_khan
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_alghu_borjigin = {
+		first_name = {
+			name = name_alghu
+		}
+		culture = mongolian_culture
+		religion = tengri
+		birth_date = 1235.1.1
+		birth = almaliq
+		death_date = 1266.3.1
+		father = chg_baidar_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_sarban_borjigin = {
+		first_name = {
+			name = name_sarban
+		}
+		culture = mongolian_culture
+		religion = tengri
+		birth_date = 1220.1.1
+		birth = almaliq
+		death_date = 1280.1.1
+		father = chagatai_khan
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_nebubei_borjigin = {
+		first_name = {
+			name = name_negubei
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1240.1.1
+		birth = almaliq
+		death_date = 1272.1.1
+		father = chg_sarban_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_buri_borjigin = {
+		first_name = {
+			name = name_buri
+		}
+		culture = mongolian_culture
+		religion = tengri
+		birth_date = 1218.1.1
+		birth = almaliq
+		death_date = 1252.1.1
+		father = mutukan_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_qadaqchi_borjigin = {
+		first_name = {
+			name = name_qadaqchi
+		}
+		culture = mongolian_culture
+		religion = tengri
+		birth_date = 1235.1.1
+		birth = almaliq
+		death_date = 1280.1.1
+		father = chg_buri_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_buqa_temur_borjigin = {
+		first_name = {
+			name = name_buqa.name_timur
+		}
+		culture = mongolian_culture
+		religion = tengri
+		birth_date = 1252.1.1
+		birth = almaliq
+		death_date = 1282.1.1
+		father = chg_qadaqchi_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_konchek_borjigin = {
+		first_name = {
+			name = name_konchek
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1279.1.1
+		birth = almaliq
+		death_date = 1308.1.1
+		father = duwa_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_taliqu_borjigin = {
+		first_name = {
+			name = name_taliqu
+		}
+		culture = mongolian_culture
+		religion = tengri
+		birth_date = 1255.1.1
+		birth = almaliq
+		death_date = 1309.1.1
+		father = chg_qadaqchi_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_kebek_borjigin = {
+		first_name = {
+			name = name_kebek
+		}
+		culture = mongolian_culture
+		religion = tengri
+		birth_date = 1280.1.1
+		birth = almaliq
+		death_date = 1325.1.1
+		father = duwa_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_esen_buqa_borjigin = {
+		first_name = {
+			name = name_esen.name_buqa
+		}
+		culture = mongolian_culture
+		religion = tengri
+		birth_date = 1281.1.1
+		birth = almaliq
+		death_date = 1318.1.1
+		father = duwa_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_eljigidey_borjigin = {
+		first_name = {
+			name = name_eljigidey
+		}
+		culture = mongolian_culture
+		religion = tengri
+		birth_date = 1282.1.1
+		birth = almaliq
+		death_date = 1329.1.1
+		father = duwa_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_duwa_temur_borjigin = {
+		first_name = {
+			name = name_duwa.name_timur
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1283.1.1
+		birth = almaliq
+		death_date = 1330.1.1
+		father = duwa_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_tamashirin_borjigin = {
+		first_name = {
+			name = name_tamashirin
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1284.1.1
+		birth = almaliq
+		death_date = 1334.1.1
+		father = duwa_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_buzan_borjigin = {
+		first_name = {
+			name = name_buzan
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1305.1.1
+		birth = almaliq
+		death_date = 1335.1.1
+		father = chg_duwa_temur_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_ebugen = {
+		first_name = {
+			name = name_ebugen
+		}
+		dynasty = borjigin_dynasty
+		culture = mongolian_culture
+		religion = tengri
+		birth_date = 1281.1.1
+		birth = almaliq
+		death_date = 1330.1.1
+		father = duwa_borjigin
+		tag = ALQ
+	}
+	chg_changsi = {
+		first_name = {
+			name = name_changshi
+		}
+		dynasty = borjigin_dynasty
+		culture = mongolian_culture
+		religion = nestorianism
+		adm = 41
+		dip = 32
+		mil = 46
+		birth_date = 1300.1.1
+		birth = almaliq
+		father = chg_ebugen
+		tag = ALQ
+	}
+	chg_yesun_temur = {
+		first_name = {
+			name = name_yesun.name_timur
+		}
+		dynasty = borjigin_dynasty
+		culture = mongolian_culture
+		religion = tengri
+		adm = 47
+		dip = 22
+		mil = 34
+		birth_date = 1305.1.1
+		birth = almaliq
+		father = chg_ebugen
+		tag = ALQ
+	}
+	chg_taraghai_noyan_borjigin = {
+		first_name = {
+			name = name_taraghai
+		}
+		culture = khorezmian_culture
+		religion = sunni
+		birth_date = 1290.1.1
+		birth = kish_shahrisabz
+		dynasty = borjigin_dynasty
+		tag = KEF
+	}
+	chg_timur_lame_borjigin = {
+		first_name = {
+			name = name_timur
+		}
+		culture = khorezmian_culture
+		religion = sunni
+		birth_date = 1336.4.8
+		birth = kish_shahrisabz
+		father = chg_taraghai_noyan_borjigin
+		dynasty = borjigin_dynasty
+		child_trait = child_prodigy
+		tag = KEF
+		timed_modifier = {
+			modifier = "is_tim_timur"
+			start_date = 1336.4.8
+			date = 9999.1.1
+			size = 1
+		}
+	}
+	chg_shah_temur_borjigin = {
+		first_name = {
+			name = name_shah.name_timur
+		}
+		culture = khorezmian_culture
+		religion = sunni
+		birth_date = 1330.1.1
+		birth = almaliq
+		father = chg_yesun_temur
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_surguda_borjigin = {
+		first_name = {
+			name = name_surguda
+		}
+		culture = khorezmian_culture
+		religion = sunni
+		birth_date = 1285.1.1
+		birth = almaliq
+		father = duwa_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_bayan_quli_borjigin = {
+		first_name = {
+			name = name_bayan.name_quli
+		}
+		culture = khorezmian_culture
+		religion = sunni
+		birth_date = 1305.1.1
+		birth = almaliq
+		father = chg_surguda_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_tughluq_temur_borjigin = {
+		first_name = {
+			name = name_tughluq.name_timur
+		}
+		culture = khorezmian_culture
+		religion = sunni
+		birth_date = 1312.1.1
+		birth = almaliq
+		father = chg_esen_buqa_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_khabul_shah_borjigin = {
+		first_name = {
+			name = name_khabul.name_shah
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1325.1.1
+		birth = almaliq
+		father = chg_eljigidey_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_orug_temur_borjigin = {
+		first_name = {
+			name = name_orug.name_timur
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1275.1.1
+		birth = almaliq
+		death_date = 1330.1.1
+		father = chg_buqa_temur_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_yasaur_borjigin = {
+		first_name = {
+			name = name_yasaur
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1295.1.1
+		birth = almaliq
+		death_date = 1320.1.1
+		father = chg_orug_temur_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_qazan_borjigin = {
+		first_name = {
+			name = name_qazan
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1315.1.1
+		birth = almaliq
+		father = chg_yasaur_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_pulad_borjigin = {
+		first_name = {
+			name = name_pulad
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1295.1.1
+		birth = almaliq
+		father = chg_konchek_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_muhammad_borjigin = {
+		first_name = {
+			name = name_muhammad
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1315.1.1
+		birth = almaliq
+		father = chg_pulad_borjigin
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_danishmendji_borjigin = {
+		first_name = {
+			name = name_danishmendji
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1295.1.1
+		birth = almaliq
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
+	chg_ali_khalil_borjigin = {
+		first_name = {
+			name = name_ali.name_khalil
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1290.1.1
+		birth = almaliq
+		dynasty = borjigin_dynasty
+		tag = ALQ
+	}
 	itz_kan_ek = {
 		first_name = {
 			name = Kan_Ek
@@ -80702,7 +81597,7 @@ character_db = {
 		birth_date = 1313.1.1
 		birth = bungu_kongo
 		dynasty = nimi_dynasty
-		tag = VUN
+		tag = CEG
 	}
 	nsaku_lau = {
 		first_name = {
@@ -80716,7 +81611,7 @@ character_db = {
 		birth_date = 1301.1.1
 		birth = mbanza_mbata
 		dynasty = nsaku_dynasty
-		tag = MBT
+		tag = KIN
 	}
 	lukeni_luansanze_nsaku = {
 		first_name = {
@@ -80732,7 +81627,7 @@ character_db = {
 		birth_date = 1329.1.1
 		birth = mbanza_mbata
 		dynasty = nsaku_dynasty
-		tag = MBT
+		tag = KIN
 	}
 	npukuan_suku_nsaku = {
 		first_name = {
@@ -80747,7 +81642,35 @@ character_db = {
 		birth_date = 1325.1.1
 		birth = mbanza_mbata
 		dynasty = nsaku_dynasty
-		tag = MBT
+		tag = KIN
+	}
+	mkr_ghiyath_al_din_dinar = {
+		first_name = {
+			name = name_ghiyath.name_al_din
+		}
+		culture = baloch_culture
+		religion = sunni
+		adm = 59
+		dip = 93
+		mil = 73
+		birth_date = 1300.1.1
+		birth = kalmat
+		dynasty = hot_dynasty
+		tag = QAQ
+	}
+	krm_qutb_al_din = {
+		first_name = {
+			name = name_qutb.name_al_din
+		}
+		culture = farsi_culture
+		religion = sunni
+		adm = 49
+		dip = 83
+		mil = 85
+		birth_date = 1300.1.1
+		birth = kerman
+		dynasty = nikruzi_dynasty
+		tag = KEM
 	}
 	chb_hasan_kuchak = {
 		first_name = {
@@ -80777,6 +81700,7 @@ character_db = {
 		birth = diyarbekir
 		death_date = 1327.10.1
 		dynasty = chobanid_dynasty
+		spouse = chb_sati_beg
 		tag = SVS
 	}
 	chb_timurtash = {
@@ -80827,6 +81751,364 @@ character_db = {
 		birth = soltaniyeh
 		dynasty = borjigin_dynasty
 		tag = SVS
+	}
+	mzf_sharaf_al_din_muzaffar = {
+		first_name = {
+			name = name_sharaf.name_al_din
+		}
+		nickname = {
+			name = name_muzaffar
+		}
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1275.1.1
+		death_date = 1314.1.1
+		birth = yazd
+		dynasty = muzaffarid_dynasty
+		tag = YAD
+	}
+	mzf_mubariz_al_din_muhammad = {
+		first_name = {
+			name = name_mubariz.name_al_din
+		}
+		nickname = {
+			name = name_muhammad
+		}
+		culture = farsi_culture
+		religion = sunni
+		adm = 25
+		dip = 52
+		mil = 86
+		birth_date = 1301.1.1
+		birth = yazd
+		father = mzf_sharaf_al_din_muzaffar
+		dynasty = muzaffarid_dynasty
+		tag = YAD
+	}
+	mzf_shah_shoja = {
+		first_name = {
+			name = name_shah.name_shoja
+		}
+		culture = farsi_culture
+		religion = sunni
+		adm = 56
+		dip = 48
+		mil = 63
+		birth_date = 1333.3.10
+		birth = khargerd
+		father = mzf_mubariz_al_din_muhammad
+		dynasty = muzaffarid_dynasty
+		tag = YAD
+	}
+	inj_ghiyas_al_din_kai_khusrau = {
+		first_name = {
+			name = name_ghiyath.name_al_din
+		}
+		nickname = {
+			name = nick_kai_khusrau
+		}
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = soltaniyeh
+		father = inj_sharaf_al_din_mahmud_shah
+		dynasty = injuid_dynasty
+		tag = SHZ
+	}
+	inj_sharaf_al_din_mahmud_shah = {
+		first_name = {
+			name = name_sharaf.name_al_din
+		}
+		nickname = {
+			name = nick_mahmud_shah
+		}
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1280.1.1
+		birth = shiraz
+		dynasty = injuid_dynasty
+		death_date = 1336.1.1
+		tag = SHZ
+	}
+	inj_jalal_al_din_mas_ud_shah = {
+		first_name = {
+			name = name_jalal.name_al_din
+		}
+		nickname = {
+			name = nick_mas_ud_shah
+		}
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1302.1.1
+		birth = soltaniyeh
+		father = inj_sharaf_al_din_mahmud_shah
+		dynasty = injuid_dynasty
+		tag = SHZ
+	}
+	inj_jamal_al_din_abu_ishaq = {
+		first_name = {
+			name = name_jamal.name_al_din
+		}
+		nickname = {
+			name = nick_abu_ishaq
+		}
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1304.1.1
+		birth = soltaniyeh
+		father = inj_sharaf_al_din_mahmud_shah
+		dynasty = injuid_dynasty
+		tag = SHZ
+	}
+	krt_mu_izz_uddin_husayn_ibn_ghiyath_uddin = {
+		first_name = {
+			name = name_muizz.name_al_din
+		}
+		nickname = {
+			name = nick_husayn_ibn_ghiyath_uddin
+		}
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = herat
+		dynasty = kart_dynasty
+		spouse = "random"
+		tag = HEA
+	}
+	srb_abd_al_razzaq_ibn_fazlullah = {
+		first_name = {
+			name = name_abd_al_razzaq
+		}
+		nickname = {
+			name = nick_ibn_fazlullah
+		}
+		culture = farsi_culture
+		religion = shia
+		estate = clergy_estate
+		birth_date = 1300.1.1
+		birth = sabzevar
+		spouse = "random"
+		tag = SBV
+	}
+	grg_togha_temur = {
+		first_name = {
+			name = name_togha.name_timur
+		}
+		culture = mongolian_culture
+		religion = sunni
+		adm = 35
+		dip = 40
+		mil = 65
+		birth_date = 1300.1.1
+		birth = gorgan
+		dynasty = borjigin_dynasty
+		spouse = "random"
+		tag = GOG
+	}
+	hdn_mahmud_qutlugh = {
+		first_name = {
+			name = name_mahmud
+		}
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1280.1.1
+		birth = hamadan
+		dynasty = qutlugh_dynasty
+		spouse = "random"
+		tag = HMA
+	}
+	qom_tal_al_din_ali = {
+		first_name = {
+			name = name_ali
+		}
+		nickname = {
+			name = name_tal_al_din
+		}
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = qom
+		dynasty = asil_dynasty
+		spouse = "random"
+		tag = QOA
+	}
+	ksa_latif_allah = {
+		first_name = {
+			name = name_latif_allah
+		}
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = kashan
+		dynasty = kashi_dynasty
+		spouse = "random"
+		tag = QOA
+	}
+	asr_shaikh_ali = {
+		first_name = {
+			name = name_shaikh.name_ali
+		}
+		culture = mazanderani_culture
+		religion = shia
+		birth_date = 1300.1.1
+		birth = astarabad
+		dynasty = hindu_dynasty
+		spouse = "random"
+		tag = GOG
+	}
+	jkr_arghun_shah = {
+		first_name = {
+			name = name_arghun.name_shah
+		}
+		culture = oirat_culture
+		religion = sunni
+		birth_date = 1280.1.1
+		birth = nishapur
+		dynasty = arghunid_dynasty
+		spouse = "random"
+		tag = NIP
+	}
+	jkr_muhammad_beg = {
+		first_name = {
+			name = name_muhammad.name_beg
+		}
+		culture = oirat_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = nishapur
+		dynasty = arghunid_dynasty
+		father = jkr_arghun_shah
+		spouse = "random"
+		tag = NIP
+	}
+	sfr_shaikh_ali_qushji = {
+		first_name = {
+			name = name_shaikh.name_ali
+		}
+		culture = khorasani_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = esfarayen
+		dynasty = qushji_dynasty
+		spouse = "random"
+		tag = ESF
+	}
+	sbz_ala_ad_din_muhammad = {
+		first_name = {
+			name = name_ala.name_al_din.name_muhammad
+		}
+		culture = khorasani_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = farumad
+		dynasty = farumadi_dynasty
+		spouse = "random"
+		tag = SBV
+	}
+	kht_abd_allah = {
+		first_name = {
+			name = name_abdullah
+		}
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = qaen
+		dynasty = mulai_dynasty
+		spouse = "random"
+		tag = QAE
+	}
+	hlg_taraghai = {
+		first_name = {
+			name = name_taraghai
+		}
+		culture = mongolian_culture
+		religion = tengri
+		birth_date = 1237.1.1
+		birth = khan_khentii
+		death_date = 1260.1.1
+		dynasty = borjigin_dynasty
+		tag = BSB
+	}
+	hlg_baydu = {
+		first_name = {
+			name = name_baydu
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1255.1.1
+		birth = khan_khentii
+		death_date = 1295.10.4
+		father = hlg_taraghai
+		dynasty = borjigin_dynasty
+		tag = BSB
+	}
+	hlg_ali = {
+		first_name = {
+			name = name_ali
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1275.1.1
+		birth = khan_khentii
+		death_date = 1330.1.1
+		father = hlg_baydu
+		dynasty = borjigin_dynasty
+		tag = BSB
+	}
+	hlg_musa_khan = {
+		first_name = {
+			name = name_moses
+		}
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = soltaniyeh
+		father = hlg_ali
+		dynasty = borjigin_dynasty
+		spouse = "random"
+		tag = BSB
+	}
+	hll_ahmad_rumaythah = {
+		first_name = {
+			name = name_ahmad
+		}
+		culture = hijazi_culture
+		religion = shia
+		birth_date = 1310.1.1
+		birth = mecca
+		dynasty = qatadid_dynasty
+		father = mec_rumaythah
+		spouse = "random"
+		tag = KUF
+	}
+	mih_qutb_al_din_muhammad = {
+		first_name = {
+			name = name_qutb.name_al_din
+		}
+		nickname = {
+			name = name_muhammad
+		}
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = zaranj
+		dynasty = mihrabanid_dynasty
+		tag = ZAJ
+	}
+	mih_taj_al_din_ibn_qutb_al_din = {
+		first_name = {
+			name = name_taj.name_al_din
+		}
+		nickname = {
+			name = nick_ibn_qutb_al_din
+		}
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1320.1.1
+		birth = zaranj
+		father = mih_qutb_al_din_muhammad
+		dynasty = mihrabanid_dynasty
+		tag = ZAJ
 	}
 	geo_bagrat_iii = {
 		first_name = {
@@ -81361,6 +82643,149 @@ character_db = {
 		dynasty = bagrationi_dynasty
 		tag = KAT
 	}
+	shb_ardashir = {
+		first_name = {
+			name = name_artaxerxes
+		}
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1285.1.1
+		birth = ij_iran
+		dynasty = fadlawayhid_dynasty
+		tag = JAH
+	}
+	hzp_nusrat_al_din_ahmad = {
+		first_name = {
+			name = name_nusrat.name_al_din
+		}
+		nickname = {
+			name = name_ahmad
+		}
+		culture = lur_culture
+		religion = sunni
+		birth_date = 1245.1.1
+		death_date = 1330.1.1
+		birth = izeh
+		dynasty = hazaraspid_dynasty
+		tag = IZE
+	}
+	hzp_rukn_al_din_yusuf_shah = {
+		first_name = {
+			name = name_rukn.name_al_din
+		}
+		nickname = {
+			name = nick_yusuf_shah
+		}
+		culture = lur_culture
+		religion = sunni
+		birth_date = 1270.1.1
+		birth = izeh
+		father = hzp_nusrat_al_din_ahmad
+		dynasty = hazaraspid_dynasty
+		tag = IZE
+	}
+	hzp_muzaffar_al_din_afrasiab = {
+		first_name = {
+			name = name_muzaffar.name_al_din
+		}
+		nickname = {
+			name = nick_afrasiab
+		}
+		culture = lur_culture
+		religion = sunni
+		birth_date = 1285.1.1
+		birth = izeh
+		father = hzp_rukn_al_din_yusuf_shah
+		dynasty = hazaraspid_dynasty
+		tag = IZE
+	}
+	orm_izz_al_din_kurdanshah = {
+		first_name = {
+			name = Izz_al_Din
+		}
+		dynasty = deramku_dynasty
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1255.1.1
+		death_date = 1317.1.1
+		birth = hormuz
+		tag = GMR
+	}
+	orm_kut_al_din_tahamtan = {
+		first_name = {
+			name = name_qutb.name_al_din
+		}
+		nickname = {
+			name = nick_tahamtan
+		}
+		dynasty = deramku_dynasty
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1280.1.1
+		birth = hormuz
+		father = orm_izz_al_din_kurdanshah
+		tag = GMR
+	}
+	orm_turan_shah = {
+		first_name = {
+			name = Turan.name_shah
+		}
+		dynasty = deramku_dynasty
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1305.1.1
+		birth = hormuz
+		father = orm_kut_al_din_tahamtan
+		tag = GMR
+	}
+	orm_nizam_ad_din_kaiqubad = {
+		first_name = {
+			name = name_nizam.name_al_din
+		}
+		dynasty = deramku_dynasty
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1283.1.1
+		birth = hormuz
+		father = orm_izz_al_din_kurdanshah
+		tag = GMR
+	}
+	orm_shadi_bin_kaiqubad = {
+		first_name = {
+			name = name_shadi
+		}
+		dynasty = deramku_dynasty
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1305.1.1
+		birth = hormuz
+		father = orm_nizam_ad_din_kaiqubad
+		tag = GMR
+	}
+	orm_fulan_bin_shadi = {
+		first_name = {
+			name = "random"
+		}
+		dynasty = deramku_dynasty
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1330.1.1
+		birth = hormuz
+		father = orm_shadi_bin_kaiqubad
+		tag = GMR
+	}
+	orm_shanba_bin_kaiqubad = {
+		first_name = {
+			name = name_shanba
+		}
+		dynasty = deramku_dynasty
+		culture = farsi_culture
+		religion = sunni
+		birth_date = 1308.1.1
+		birth = hormuz
+		father = orm_nizam_ad_din_kaiqubad
+		tag = GMR
+	}
 	srv_farrukhzad_ii = {
 		first_name = {
 			name = Farrukhzad
@@ -81572,6 +82997,91 @@ character_db = {
 		birth = ani
 		estate = clergy_estate
 		tag = YER
+	}
+	mzn_hasan = {
+		first_name = {
+			name = name_hasan
+		}
+		culture = mazanderani_culture
+		religion = shia
+		birth_date = 1280.1.1
+		birth = amol
+		dynasty = bavand_dynasty
+		spouse = "random"
+		tag = RUS
+	}
+	bds_jalal_al_dawla_iskandar = {
+		first_name = {
+			name = name_jalal
+		}
+		nickname = {
+			name = nick_al_dawla_iskandar
+		}
+		culture = mazanderani_culture
+		religion = shia
+		birth_date = 1290.1.1
+		birth = kojur
+		father = bds_taj_al_dawla_ziyar
+		dynasty = baduspanid_dynasty
+		spouse = "random"
+		tag = RUS
+	}
+	bds_taj_al_dawla_ziyar = {
+		first_name = {
+			name = name_taj
+		}
+		nickname = {
+			name = nick_al_dawla_ziyar
+		}
+		culture = mazanderani_culture
+		religion = shia
+		birth_date = 1270.1.1
+		birth = kojur
+		death_date = 1333.1.1
+		dynasty = baduspanid_dynasty
+		tag = RUS
+	}
+	bds_fakhr_al_dawla_shah_ghazi = {
+		first_name = {
+			name = name_fakhr
+		}
+		nickname = {
+			name = nick_al_dawla_shah_ghazi
+		}
+		culture = mazanderani_culture
+		religion = shia
+		birth_date = 1310.1.1
+		birth = kojur
+		father = bds_taj_al_dawla_ziyar
+		dynasty = baduspanid_dynasty
+		spouse = "random"
+		tag = RUS
+	}
+	lck_soja_al_din_muhammad = {
+		first_name = {
+			name = name_shoja.name_al_din
+		}
+		nickname = {
+			name = name_muhammad
+		}
+		culture = lur_culture
+		religion = shia
+		birth_date = 1300.1.1
+		birth = khorramabad
+		dynasty = khorshidi_dynasty
+		tag = KOA
+	}
+	lck_ezz_al_din = {
+		first_name = {
+			name = name_ezz.name_al_din
+		}
+		culture = lur_culture
+		religion = shia
+		birth_date = 1330.1.1
+		birth = khorramabad
+		father = lck_soja_al_din_muhammad
+		dynasty = khorshidi_dynasty
+		tag = KOA
 	}
 	kcn_ivane_ii = {
 		first_name = {
@@ -81860,6 +83370,273 @@ character_db = {
 		birth = pisaq
 		dynasty = ayarmaca_dynasty
 		tag = AYA
+	}
+	yem_al_mansur_umar = {
+		first_name = {
+			name = name_omar
+		}
+		culture = yemeni_culture
+		religion = sunni
+		birth_date = 1200.1.1
+		death_date = 1249.1.1
+		birth = zabid
+		dynasty = rasulid_dynasty
+		tag = ZAD
+	}
+	yem_al_muzaffar_yusuf_i = {
+		first_name = {
+			name = name_joseph
+		}
+		culture = yemeni_culture
+		religion = sunni
+		birth_date = 1221.1.1
+		death_date = 1295.1.1
+		birth = mecca
+		father = yem_al_mansur_umar
+		dynasty = rasulid_dynasty
+		tag = ZAD
+	}
+	yem_al_ashraf_umar_ii = {
+		first_name = {
+			name = name_omar
+		}
+		culture = yemeni_culture
+		religion = sunni
+		birth_date = 1242.1.1
+		death_date = 1296.11.26
+		birth = zabid
+		father = yem_al_muzaffar_yusuf_i
+		dynasty = rasulid_dynasty
+		tag = ZAD
+	}
+	yem_al_muayyad_dawid_iv = {
+		first_name = {
+			name = name_david
+		}
+		culture = yemeni_culture
+		religion = sunni
+		birth_date = 1245.1.1
+		death_date = 1322.1.1
+		birth = zabid
+		father = yem_al_muzaffar_yusuf_i
+		dynasty = rasulid_dynasty
+		tag = ZAD
+	}
+	yem_al_mujahid_ali = {
+		first_name = {
+			name = name_ali
+		}
+		culture = yemeni_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = zabid
+		father = yem_al_muayyad_dawid_iv
+		dynasty = rasulid_dynasty
+		tag = ZAD
+	}
+	yem_al_afdal_al_abbas = {
+		first_name = {
+			name = Al_Afdal
+		}
+		nickname = {
+			name = Al_Abbas
+		}
+		culture = yemeni_culture
+		religion = sunni
+		birth_date = 1323.1.1
+		birth = zabid
+		father = yem_al_mujahid_ali
+		dynasty = rasulid_dynasty
+		tag = ZAD
+	}
+	dhf_al_wathiq_ibrahim = {
+		first_name = {
+			name = name_abraham
+		}
+		culture = yemeni_culture
+		religion = sunni
+		birth_date = 1250.1.1
+		death_date = 1311.1.1
+		birth = zabid
+		father = yem_al_muzaffar_yusuf_i
+		dynasty = rasulid_dynasty
+		tag = MHR
+	}
+	dhf_al_faiz = {
+		first_name = {
+			name = name_abraham
+		}
+		culture = yemeni_culture
+		religion = sunni
+		birth_date = 1274.1.1
+		death_date = 1329.1.1
+		birth = zabid
+		father = dhf_al_wathiq_ibrahim
+		dynasty = rasulid_dynasty
+		tag = MHR
+	}
+	dhf_al_mughith = {
+		first_name = {
+			name = Al_Mughith
+		}
+		culture = yemeni_culture
+		religion = sunni
+		birth_date = 1300.1.1
+		birth = zabid
+		father = dhf_al_faiz
+		dynasty = rasulid_dynasty
+		tag = MHR
+	}
+	mda_wudayy_bin_jammaz = {
+		first_name = {
+			name = name_wudayy
+		}
+		culture = hijazi_culture
+		religion = shia
+		adm = 36
+		dip = 21
+		mil = 58
+		birth_date = 1261.1.1
+		birth = medina
+		dynasty = muhannid_dynasty
+		tag = MEF
+	}
+	mec_muhammad_abu_numayy_ibn_abi_sad_al_hasan_ibn_ali_ibn_qatadah_al_hasani = {
+		first_name = {
+			name = name_muhammad
+		}
+		culture = hijazi_culture
+		religion = shia
+		adm = 35
+		dip = 19
+		mil = 58
+		birth_date = 1232.1.1
+		death_date = 1301.10.8
+		birth = mecca
+		dynasty = qatadid_dynasty
+		tag = MEB
+	}
+	mec_rumaythah = {
+		first_name = {
+			name = Asad_al_Din
+		}
+		nickname = {
+			name = nick_rumaythah
+		}
+		culture = hijazi_culture
+		religion = shia
+		adm = 35
+		dip = 26
+		mil = 56
+		birth_date = 1275.1.1
+		birth = mecca
+		dynasty = qatadid_dynasty
+		father = mec_muhammad_abu_numayy_ibn_abi_sad_al_hasan_ibn_ali_ibn_qatadah_al_hasani
+		tag = MEB
+	}
+	mec_ajlan = {
+		first_name = {
+			name = Izz_al_Din
+		}
+		nickname = {
+			name = nick_abu_sari_ajlan
+		}
+		culture = hijazi_culture
+		religion = shia
+		adm = 14
+		dip = 35
+		mil = 44
+		birth_date = 1307.1.1
+		birth = mecca
+		dynasty = qatadid_dynasty
+		father = mec_rumaythah
+		tag = MEB
+	}
+	jrw_jarwan = {
+		first_name = {
+			name = Jarwan
+		}
+		dynasty = jarwanid_dynasty
+		culture = bahrani_culture
+		religion = shia
+		birth_date = 1300.1.1
+		birth = al_qatif
+		tag = ALH
+	}
+	oma_abu_muhammad = {
+		first_name = {
+			name = Abu_Muhammad
+		}
+		dynasty = nabhani_dynasty
+		culture = omani_culture
+		religion = ibadi
+		birth_date = 1300.1.1
+		birth = nizwa
+		tag = NIW
+	}
+	chagatai_khan = {
+		first_name = {
+			name = Chagatai
+		}
+		dynasty = borjigin_dynasty
+		culture = mongolian_culture
+		religion = tengri
+		birth_date = 1183.12.22
+		birth = khan_khentii
+		death_date = 1242.7.1
+		tag = ALQ
+	}
+	mutukan_borjigin = {
+		first_name = {
+			name = Mutukan
+		}
+		dynasty = borjigin_dynasty
+		culture = mongolian_culture
+		religion = tengri
+		birth_date = 1200.1.1
+		birth = khan_khentii
+		death_date = 1221.1.1
+		father = chagatai_khan
+		tag = ALQ
+	}
+	yesunto_a_borjigin = {
+		first_name = {
+			name = Yesunto_a
+		}
+		dynasty = borjigin_dynasty
+		culture = mongolian_culture
+		religion = tengri
+		birth_date = 1220.1.1
+		birth = khan_khentii
+		death_date = 1250.1.1
+		father = mutukan_borjigin
+		tag = ALQ
+	}
+	baraq_borjigin = {
+		first_name = {
+			name = Baraq
+		}
+		dynasty = borjigin_dynasty
+		culture = mongolian_culture
+		religion = sunni
+		birth_date = 1240.1.1
+		birth = dadu
+		death_date = 1271.1.1
+		father = yesunto_a_borjigin
+		tag = ALQ
+	}
+	duwa_borjigin = {
+		first_name = {
+			name = name_duwa
+		}
+		dynasty = borjigin_dynasty
+		culture = mongolian_culture
+		religion = tengri
+		birth_date = 1260.1.1
+		birth = almaliq
+		death_date = 1307.1.1
+		father = baraq_borjigin
+		tag = ALQ
 	}
 	nogai_khan = {
 		first_name = {
@@ -82583,6 +84360,21 @@ character_db = {
 		birth = kaimana
 		dynasty = kaimana_dynasty
 		tag = KAM
+	}
+	lhj_naservand_ruler = {
+		first_name = {
+			name = name_ali
+		}
+		culture = gilak_culture
+		religion = sunni
+		estate = nobles_estate
+		adm = 40
+		dip = 60
+		mil = 35
+		birth_date = 1295.1.1
+		birth = lahijan
+		dynasty = naservand_dynasty
+		tag = GIA
 	}
 	cas_juan_nunez_de_prado = {
 		first_name = {

@@ -4414,10 +4414,125 @@ building_manager = {
 		level = 1
 		location = sarayjuk
 	}
+	kurultai = {
+		tag = ALQ
+		level = 1
+		location = almaliq
+	}
+	kurultai = {
+		tag = ALK
+		level = 1
+		location = almaty
+	}
+	kurultai = {
+		tag = CUB
+		level = 1
+		location = balasagun
+	}
+	kurultai = {
+		tag = GOG
+		level = 1
+		location = gorgan
+	}
+	kurultai = {
+		tag = NIP
+		level = 1
+		location = nishapur
+	}
+	kurultai = {
+		tag = BSB
+		level = 1
+		location = basra
+	}
+	kurultai = {
+		tag = SRR
+		level = 1
+		location = samarra
+	}
+	kurultai = {
+		tag = TBR
+		level = 1
+		location = tabriz
+	}
+	kurultai = {
+		tag = BGD
+		level = 1
+		location = baghdad
+	}
+	kurultai = {
+		tag = DAB
+		level = 1
+		location = darab
+	}
+	kurultai = {
+		tag = SIJ
+		level = 1
+		location = qatruyeh
+	}
+	kurultai = {
+		tag = GHZ
+		level = 1
+		location = ghazni
+	}
+	kurultai = {
+		tag = KBL
+		level = 1
+		location = kabul
+	}
+	kurultai = {
+		tag = BOT
+		level = 1
+		location = deh_kundi
+	}
+	kurultai = {
+		tag = MMN
+		level = 1
+		location = maymana
+	}
+	kurultai = {
+		tag = MMN
+		level = 1
+		location = andkhoy
+	}
+	kurultai = {
+		tag = BLF
+		level = 1
+		location = balkh
+	}
+	kurultai = {
+		tag = KEF
+		level = 1
+		location = akhsisek
+	}
+	kurultai = {
+		tag = SRK
+		level = 1
+		location = samarkand
+	}
+	kurultai = {
+		tag = KUL
+		level = 1
+		location = vakhs
+	}
+	kurultai = {
+		tag = KUJ
+		level = 1
+		location = khujand
+	}
 	caravanserai = {
 		tag = BLJ
 		level = 1
 		location = sarai_al_jadid
+	}
+	caravanserai = {
+		tag = ALQ
+		level = 1
+		location = almaliq
+	}
+	caravanserai = {
+		tag = GOG
+		level = 1
+		location = gorgan
 	}
 	dock = {
 		tag = LUE
@@ -6790,6 +6905,16 @@ building_manager = {
 		location = granada
 	}
 	trade_office = {
+		tag = OLM
+		level = 4
+		location = niani
+	}
+	trade_office = {
+		tag = TIU
+		level = 4
+		location = timbuktu
+	}
+	trade_office = {
 		tag = TFI
 		level = 4
 		location = sijilmasa
@@ -8330,112 +8455,127 @@ building_manager = {
 		location = ellwangen
 	}
 	madrasa = {
-		tag = MAL
+		tag = TIU
 		level = 1
 		location = timbuktu
 	}
 	miaphysite_monastery = {
-		tag = ETH
+		tag = SEB
 		level = 1
 		location = senafe
 	}
 	miaphysite_monastery = {
-		tag = ETH
+		tag = WEG
 		level = 1
 		location = debre_libanos
 	}
 	miaphysite_monastery = {
-		tag = ETH
+		tag = TIG
 		level = 1
 		location = shire
 	}
 	miaphysite_monastery = {
-		tag = ETH
+		tag = SEB
 		level = 1
 		location = yeha
 	}
 	miaphysite_monastery = {
-		tag = ETH
+		tag = AHA
 		level = 1
 		location = kubar
 	}
 	miaphysite_monastery = {
-		tag = DBE
+		tag = DBA
 		level = 1
 		location = hayq
 	}
 	miaphysite_monastery = {
-		tag = MED
+		tag = HAE
 		level = 1
 		location = keren
 	}
 	cawa_barracks = {
-		tag = ETH
+		tag = AGB
 		level = 1
 		location = ankober
 	}
 	castle = {
-		tag = ETH
+		tag = AGB
 		level = 1
 		location = ankober
 	}
 	castle = {
-		tag = ETH
+		tag = BGE
 		level = 1
 		location = gonder
 	}
 	castle = {
-		tag = ETH
+		tag = AHA
 		level = 1
 		location = kubar
 	}
+	mason = {
+		tag = MSQ
+		level = 1
+		location = masqat
+	}
+	market_village = {
+		tag = MSQ
+		level = 1
+		location = masqat
+	}
+	mason = {
+		tag = MSQ
+		level = 1
+		location = masqat
+	}
 	stone_quarry = {
-		tag = ZMW
+		tag = UER
 		level = 1
 		location = mabveni
 	}
 	stone_quarry = {
-		tag = ZMW
+		tag = UER
 		level = 1
 		location = naletale
 	}
 	mason = {
-		tag = ZMW
+		tag = UER
 		level = 1
 		location = mabveni
 	}
 	mason = {
-		tag = ZMW
+		tag = UER
 		level = 1
 		location = majiri
 	}
 	market_village = {
-		tag = ZMW
+		tag = MZI
 		level = 1
 		location = mtanye
 	}
 	market_village = {
-		tag = ZMW
+		tag = RUE
 		level = 1
 		location = mtoko
 	}
 	market_village = {
-		tag = ZMW
+		tag = UPV
 		level = 2
 		location = muchuchu
 	}
 	great_enclosure = {
-		tag = ZMW
+		tag = UER
 		level = 1
 		location = great_zimbabwe
 	}
 	great_hill_complex = {
-		tag = ZMW
+		tag = UER
 		level = 1
 		location = great_zimbabwe
 	}
 	great_valley_complex = {
-		tag = ZMW
+		tag = UER
 		level = 1
 		location = great_zimbabwe
 	}
@@ -8955,6 +9095,21 @@ building_manager = {
 		location = sivas
 	}
 	tar_kiln = {
+		tag = NUS
+		level = 4
+		location = sirnak
+	}
+	tar_kiln = {
+		tag = IZE
+		level = 3
+		location = izeh
+	}
+	tar_kiln = {
+		tag = TLI
+		level = 4
+		location = dulab
+	}
+	tar_kiln = {
 		tag = LEB
 		level = 4
 		location = deir_qamar
@@ -9350,7 +9505,7 @@ building_manager = {
 		location = ghent
 	}
 	city_walls = {
-		tag = KAN
+		tag = KNC
 		level = 1
 		location = kano
 	}
@@ -9365,6 +9520,11 @@ building_manager = {
 		location = florence
 	}
 	city_walls = {
+		tag = SRK
+		level = 1
+		location = samarkand
+	}
+	city_walls = {
 		tag = KON
 		level = 1
 		location = cologne
@@ -9373,6 +9533,11 @@ building_manager = {
 		tag = BOO
 		level = 1
 		location = bologna
+	}
+	city_walls = {
+		tag = TBR
+		level = 1
+		location = tabriz
 	}
 	city_walls = {
 		tag = PIB
@@ -9398,6 +9563,11 @@ building_manager = {
 		tag = ANW
 		level = 1
 		location = antwerp
+	}
+	city_walls = {
+		tag = HEA
+		level = 1
+		location = herat
 	}
 	city_walls = {
 		tag = PAY
@@ -9445,6 +9615,11 @@ building_manager = {
 		location = rodos
 	}
 	city_walls = {
+		tag = YAD
+		level = 1
+		location = yazd
+	}
+	city_walls = {
 		tag = GOT
 		level = 1
 		location = visby
@@ -9468,6 +9643,11 @@ building_manager = {
 		tag = TNV
 		level = 1
 		location = tarnovo
+	}
+	city_walls = {
+		tag = GMR
+		level = 1
+		location = hormuz
 	}
 	city_walls = {
 		tag = WAE
@@ -9860,419 +10040,429 @@ building_manager = {
 		location = orhei
 	}
 	stockade = {
-		tag = JOL
+		tag = JOO
 		level = 1
 		location = linguere
 	}
 	stockade = {
-		tag = JOL
+		tag = WAO
 		level = 1
 		location = ndar
 	}
 	stockade = {
-		tag = JOL
+		tag = CAJ
 		level = 1
 		location = ndiaganiao
 	}
 	stockade = {
-		tag = JOL
+		tag = BOJ
 		level = 1
 		location = diourbel
 	}
 	stockade = {
-		tag = JOL
+		tag = SNE
 		level = 1
 		location = diakhao
 	}
 	stockade = {
-		tag = JOL
+		tag = SAQ
 		level = 1
 		location = sorokogne
 	}
 	stockade = {
-		tag = MPR
+		tag = MMP
 		level = 1
 		location = tirekka
 	}
 	stockade = {
-		tag = DGB
+		tag = DAG
 		level = 1
 		location = yendi
 	}
 	stockade = {
-		tag = KNG
+		tag = KOH
 		level = 1
 		location = kong
 	}
 	stockade = {
-		tag = BON
+		tag = BNO
 		level = 1
 		location = bono_manso
 	}
 	stockade = {
-		tag = BON
+		tag = ASE
 		level = 1
 		location = fomena
 	}
 	stockade = {
-		tag = ZZZ
+		tag = SOZ
 		level = 1
 		location = zuba
 	}
 	stockade = {
-		tag = NUP
+		tag = SOZ
 		level = 1
 		location = lapai
 	}
 	stockade = {
-		tag = BEN
+		tag = NRN
 		level = 1
 		location = ewu
 	}
 	stockade = {
-		tag = BEN
+		tag = ENU
 		level = 1
 		location = idah
 	}
 	stockade = {
-		tag = BEN
+		tag = WSI
 		level = 1
 		location = ozoro
 	}
 	stockade = {
-		tag = OYO
+		tag = OYA
 		level = 1
 		location = oyo_ile
 	}
 	stockade = {
-		tag = OYO
+		tag = IFB
 		level = 1
 		location = ede
 	}
 	stockade = {
-		tag = OYO
+		tag = BGU
 		level = 1
 		location = agbonle
 	}
 	stockade = {
-		tag = OYO
+		tag = IGB
 		level = 1
 		location = ilorin
 	}
 	stockade = {
-		tag = IFE
+		tag = IFB
 		level = 1
 		location = ife
 	}
 	stockade = {
-		tag = ISO
+		tag = IGB
 		level = 1
 		location = offa
 	}
 	stockade = {
-		tag = OKE
+		tag = IGB
 		level = 1
 		location = oke_ila
 	}
 	stockade = {
-		tag = AWO
+		tag = IEB
 		level = 1
 		location = eko
 	}
 	stockade = {
-		tag = KET
+		tag = FON
 		level = 1
 		location = ketu
 	}
 	stockade = {
-		tag = NRI
+		tag = WSI
 		level = 1
 		location = nnewi
 	}
 	stockade = {
-		tag = NRI
+		tag = EAG
 		level = 1
 		location = awka_etiti
 	}
 	stockade = {
-		tag = NRI
+		tag = ENU
 		level = 1
 		location = enugu
 	}
 	stockade = {
-		tag = IJB
+		tag = IEB
 		level = 1
 		location = ijebu_ode
 	}
 	stockade = {
-		tag = KAB
+		tag = CSC
 		level = 1
 		location = tankular
 	}
 	stockade = {
-		tag = BMR
+		tag = DJN
 		level = 1
 		location = djenne
 	}
 	stockade = {
-		tag = BMR
+		tag = HYR
 		level = 1
 		location = douentza
 	}
 	stockade = {
-		tag = BMR
+		tag = TNR
 		level = 1
 		location = koutiala
 	}
 	stockade = {
-		tag = BBK
+		tag = KNR
 		level = 1
 		location = kerbatch
 	}
 	stockade = {
-		tag = MAL
+		tag = TNR
 		level = 1
 		location = garalo
 	}
 	stockade = {
-		tag = SGH
+		tag = AGI
 		level = 1
 		location = awlil
 	}
 	stockade = {
-		tag = TKR
+		tag = TAQ
 		level = 1
 		location = silla
 	}
 	stockade = {
-		tag = TKR
+		tag = GAC
 		level = 1
 		location = kaedi
 	}
 	stockade = {
-		tag = TMK
+		tag = GAE
 		level = 1
 		location = tadmekka
 	}
 	stockade = {
-		tag = SON
+		tag = HOM
 		level = 1
 		location = hombori
 	}
 	stockade = {
-		tag = SON
+		tag = KSS
 		level = 1
 		location = deou
 	}
 	stockade = {
-		tag = BOR
+		tag = BGU
 		level = 1
 		location = nikki
 	}
 	stockade = {
-		tag = BOR
+		tag = KDI
 		level = 1
 		location = babana
 	}
 	stockade = {
-		tag = OUA
+		tag = OUD
 		level = 1
 		location = ouagadougou
 	}
 	stockade = {
-		tag = OUA
+		tag = MHO
 		level = 1
 		location = faramana
 	}
 	stockade = {
-		tag = OUA
+		tag = WAB
 		level = 1
 		location = diebougou
 	}
 	stockade = {
-		tag = YAT
+		tag = YAG
 		level = 1
 		location = yatenga
 	}
 	stockade = {
-		tag = TEN
+		tag = TED
 		level = 1
 		location = tenkodogo
 	}
 	stockade = {
-		tag = BSM
+		tag = BOM
 		level = 1
 		location = boussouma
 	}
 	stockade = {
-		tag = GWI
+		tag = GWK
 		level = 1
 		location = sya
 	}
 	stockade = {
-		tag = GUR
+		tag = NUN
 		level = 1
 		location = nungu
 	}
 	stockade = {
-		tag = ZAM
+		tag = KEI
 		level = 1
 		location = birnin_kebbi
 	}
 	stockade = {
-		tag = ZAM
+		tag = YAI
 		level = 1
 		location = kotonkoro
 	}
 	stockade = {
-		tag = GOB
+		tag = GBI
 		level = 1
 		location = alkalawa
 	}
 	stockade = {
-		tag = GOB
+		tag = ADE
 		level = 1
 		location = deoule
 	}
 	stockade = {
-		tag = ETH
+		tag = SEB
 		level = 1
 		location = yeha
 	}
 	stockade = {
-		tag = ETH
+		tag = SEA
 		level = 1
 		location = debarq
 	}
 	stockade = {
-		tag = ETH
+		tag = ENE
 		level = 1
 		location = adigrat
 	}
 	stockade = {
-		tag = MED
+		tag = AKL
 		level = 1
 		location = debre_bizen
 	}
 	stockade = {
-		tag = MED
+		tag = HAE
 		level = 1
 		location = asmara
 	}
 	stockade = {
-		tag = MED
+		tag = SEB
 		level = 1
 		location = debarwa
 	}
 	stockade = {
-		tag = AFA
+		tag = DEK
 		level = 1
 		location = edd
 	}
 	stockade = {
-		tag = DHK
+		tag = BLW
 		level = 1
 		location = dahlak
 	}
 	stockade = {
-		tag = IFA
+		tag = ADL
 		level = 1
 		location = dakkar
 	}
 	stockade = {
-		tag = HRL
+		tag = ADL
 		level = 1
 		location = harar
 	}
 	stockade = {
-		tag = DAW
+		tag = BAQ
 		level = 1
 		location = sheikh_hussein
 	}
 	stockade = {
-		tag = ALO
+		tag = ABI
 		level = 1
 		location = atbara
 	}
 	stockade = {
-		tag = ALO
+		tag = KOF
 		level = 1
 		location = kosa
 	}
 	stockade = {
-		tag = ALO
+		tag = UPN
 		level = 1
 		location = el_gadarif
 	}
 	stockade = {
-		tag = BQL
+		tag = ABI
 		level = 1
 		location = khawr_baraka
 	}
 	stockade = {
-		tag = BQL
+		tag = HAE
 		level = 1
 		location = agordat
 	}
 	stockade = {
-		tag = BZN
+		tag = BZI
 		level = 1
 		location = tesenei
 	}
 	stockade = {
-		tag = JRN
+		tag = BLW
 		level = 1
 		location = massawa
 	}
 	stockade = {
-		tag = JRN
+		tag = SUQ
 		level = 1
 		location = badi
 	}
 	stockade = {
-		tag = MAK
+		tag = KOF
 		level = 1
 		location = wadi_el_melik
 	}
 	stockade = {
-		tag = MAK
+		tag = NBA
 		level = 1
 		location = qasr_ibrim
 	}
 	stockade = {
-		tag = NQS
+		tag = ABI
 		level = 1
 		location = khawr_nubt
 	}
 	stockade = {
-		tag = QTA
+		tag = AKL
 		level = 1
 		location = zula
 	}
 	stockade = {
-		tag = QTA
+		tag = DEK
 		level = 1
 		location = buri
 	}
 	stockade = {
-		tag = DAJ
+		tag = NRA
 		level = 1
 		location = uri
 	}
 	stockade = {
-		tag = DAJ
+		tag = STF
 		level = 1
 		location = nyala
 	}
 	stockade = {
-		tag = DAJ
+		tag = WDA
 		level = 1
 		location = abesehir
 	}
 	stockade = {
-		tag = DAJ
+		tag = KOF
 		level = 1
 		location = barah
+	}
+	stockade = {
+		tag = QUR
+		level = 1
+		location = al_ula
+	}
+	stockade = {
+		tag = TBU
+		level = 1
+		location = tabuk_arabia
 	}
 	stockade = {
 		tag = QUS
@@ -10280,9 +10470,19 @@ building_manager = {
 		location = aswan
 	}
 	stockade = {
-		tag = SKN
+		tag = SUQ
+		level = 1
+		location = deraheib
+	}
+	stockade = {
+		tag = SUQ
 		level = 1
 		location = suakin
+	}
+	stockade = {
+		tag = HAK
+		level = 1
+		location = kozluk
 	}
 	stockade = {
 		tag = MLY
@@ -10300,6 +10500,16 @@ building_manager = {
 		location = sebinkarahisar
 	}
 	stockade = {
+		tag = DIY
+		level = 1
+		location = savur
+	}
+	stockade = {
+		tag = HAK
+		level = 1
+		location = hasankeyf
+	}
+	stockade = {
 		tag = HRP
 		level = 1
 		location = palu
@@ -10308,6 +10518,21 @@ building_manager = {
 		tag = VAD
 		level = 1
 		location = bargiri
+	}
+	stockade = {
+		tag = DIY
+		level = 1
+		location = diyarbekir
+	}
+	stockade = {
+		tag = MOJ
+		level = 1
+		location = mosul
+	}
+	stockade = {
+		tag = NUS
+		level = 1
+		location = cizre
 	}
 	stockade = {
 		tag = HRP
@@ -10330,9 +10555,24 @@ building_manager = {
 		location = cemisgezek
 	}
 	stockade = {
+		tag = GAN
+		level = 1
+		location = akre
+	}
+	stockade = {
+		tag = MOJ
+		level = 1
+		location = duhok
+	}
+	stockade = {
 		tag = HRP
 		level = 1
 		location = sivrice
+	}
+	stockade = {
+		tag = DIY
+		level = 1
+		location = egil
 	}
 	stockade = {
 		tag = AMY
@@ -10343,6 +10583,16 @@ building_manager = {
 		tag = BII
 		level = 1
 		location = hizan
+	}
+	stockade = {
+		tag = DIY
+		level = 1
+		location = hazro
+	}
+	stockade = {
+		tag = HAK
+		level = 1
+		location = kulp
 	}
 	stockade = {
 		tag = VAD
@@ -10360,9 +10610,24 @@ building_manager = {
 		location = baskale
 	}
 	stockade = {
+		tag = SAF
+		level = 1
+		location = erbil
+	}
+	stockade = {
 		tag = BII
 		level = 1
 		location = mus
+	}
+	stockade = {
+		tag = GAN
+		level = 1
+		location = rawanduz
+	}
+	stockade = {
+		tag = HAK
+		level = 1
+		location = mayyafariqin
 	}
 	stockade = {
 		tag = AMY
@@ -10375,9 +10640,154 @@ building_manager = {
 		location = taman
 	}
 	stockade = {
+		tag = KHY
+		level = 1
+		location = maku
+	}
+	stockade = {
 		tag = YER
 		level = 1
 		location = khor_virap
+	}
+	stockade = {
+		tag = KUF
+		level = 1
+		location = hillah
+	}
+	stockade = {
+		tag = ADB
+		level = 1
+		location = ardabil
+	}
+	stockade = {
+		tag = MYN
+		level = 1
+		location = khalkhal
+	}
+	stockade = {
+		tag = TLI
+		level = 1
+		location = astara
+	}
+	stockade = {
+		tag = SRZ
+		level = 1
+		location = sanandaj
+	}
+	stockade = {
+		tag = KHY
+		level = 1
+		location = khoy
+	}
+	stockade = {
+		tag = MYN
+		level = 1
+		location = hashtrud
+	}
+	stockade = {
+		tag = BZA
+		level = 1
+		location = malekan
+	}
+	stockade = {
+		tag = TBR
+		level = 1
+		location = ujan
+	}
+	stockade = {
+		tag = SRZ
+		level = 1
+		location = sulaymaniyah
+	}
+	stockade = {
+		tag = SRZ
+		level = 1
+		location = sahrazur
+	}
+	stockade = {
+		tag = HUW
+		level = 1
+		location = gilan_gharb
+	}
+	stockade = {
+		tag = KES
+		level = 1
+		location = harunabad
+	}
+	stockade = {
+		tag = BZA
+		level = 1
+		location = barza
+	}
+	stockade = {
+		tag = GAN
+		level = 1
+		location = sardasht
+	}
+	stockade = {
+		tag = KES
+		level = 1
+		location = kamyaran
+	}
+	stockade = {
+		tag = SRZ
+		level = 1
+		location = muchesh
+	}
+	stockade = {
+		tag = NAH
+		level = 1
+		location = nahavand
+	}
+	stockade = {
+		tag = SRZ
+		level = 1
+		location = qasr_shirin
+	}
+	stockade = {
+		tag = URM
+		level = 1
+		location = osnavieh
+	}
+	stockade = {
+		tag = NAH
+		level = 1
+		location = bisotun
+	}
+	stockade = {
+		tag = URM
+		level = 1
+		location = mahabad
+	}
+	stockade = {
+		tag = GAN
+		level = 1
+		location = piranshahr
+	}
+	stockade = {
+		tag = GAN
+		level = 1
+		location = qaladiza
+	}
+	stockade = {
+		tag = JAF
+		level = 1
+		location = sakaka
+	}
+	stockade = {
+		tag = SRH
+		level = 1
+		location = kaf
+	}
+	stockade = {
+		tag = ZUA
+		level = 1
+		location = al_thulayma
+	}
+	stockade = {
+		tag = SRR
+		level = 1
+		location = al_anbar
 	}
 	stockade = {
 		tag = EAP
@@ -10423,6 +10833,351 @@ building_manager = {
 		tag = KAV
 		level = 1
 		location = kolomak
+	}
+	stockade = {
+		tag = HRT
+		level = 1
+		location = harat
+	}
+	stockade = {
+		tag = KAJ
+		level = 1
+		location = mardehek
+	}
+	stockade = {
+		tag = HRT
+		level = 1
+		location = khatunabad
+	}
+	stockade = {
+		tag = SIJ
+		level = 1
+		location = sirjan
+	}
+	stockade = {
+		tag = BMC
+		level = 1
+		location = rigan
+	}
+	stockade = {
+		tag = MIP
+		level = 1
+		location = golashkerd
+	}
+	stockade = {
+		tag = FIR
+		level = 1
+		location = firuzabad
+	}
+	stockade = {
+		tag = KRY
+		level = 1
+		location = khunj
+	}
+	stockade = {
+		tag = SIF
+		level = 1
+		location = ahel
+	}
+	stockade = {
+		tag = HEA
+		level = 1
+		location = herat
+	}
+	stockade = {
+		tag = GOD
+		level = 1
+		location = zaveh
+	}
+	stockade = {
+		tag = TUY
+		level = 1
+		location = turaythith
+	}
+	stockade = {
+		tag = BDH
+		level = 1
+		location = qasr_ahnaf
+	}
+	stockade = {
+		tag = TOB
+		level = 1
+		location = torbat_e_jam
+	}
+	stockade = {
+		tag = SBV
+		level = 1
+		location = haresabad
+	}
+	stockade = {
+		tag = GRI
+		level = 1
+		location = maiwand
+	}
+	stockade = {
+		tag = BOT
+		level = 1
+		location = musa_qala
+	}
+	stockade = {
+		tag = ZAJ
+		level = 1
+		location = zaranj
+	}
+	stockade = {
+		tag = ZBO
+		level = 1
+		location = nehbandan
+	}
+	stockade = {
+		tag = QUT
+		level = 1
+		location = mastung
+	}
+	stockade = {
+		tag = KHC
+		level = 1
+		location = kharan
+	}
+	stockade = {
+		tag = KHH
+		level = 1
+		location = khash
+	}
+	stockade = {
+		tag = BMC
+		level = 1
+		location = sepeh
+	}
+	stockade = {
+		tag = ZBO
+		level = 1
+		location = dowzdab
+	}
+	stockade = {
+		tag = JAH
+		level = 1
+		location = ij_iran
+	}
+	stockade = {
+		tag = DAB
+		level = 1
+		location = hajjiabad_zarrindasht
+	}
+	stockade = {
+		tag = SHZ
+		level = 1
+		location = neyriz
+	}
+	stockade = {
+		tag = DEZ
+		level = 1
+		location = shush
+	}
+	stockade = {
+		tag = BHB
+		level = 1
+		location = behbahan
+	}
+	stockade = {
+		tag = RAM
+		level = 1
+		location = ramhormoz
+	}
+	stockade = {
+		tag = MIP
+		level = 1
+		location = shaqrud
+	}
+	stockade = {
+		tag = RAM
+		level = 1
+		location = machul
+	}
+	stockade = {
+		tag = JUF
+		level = 1
+		location = abu_dhabi
+	}
+	stockade = {
+		tag = SIF
+		level = 1
+		location = siraf
+	}
+	stockade = {
+		tag = TII
+		level = 1
+		location = bandar_e_jask
+	}
+	stockade = {
+		tag = GIA
+		level = 1
+		location = fuman
+	}
+	stockade = {
+		tag = GIA
+		level = 1
+		location = lahijan
+	}
+	stockade = {
+		tag = GIA
+		level = 1
+		location = langarud
+	}
+	stockade = {
+		tag = GIA
+		level = 1
+		location = rasht
+	}
+	stockade = {
+		tag = TLI
+		level = 1
+		location = bandar_e_anzali
+	}
+	stockade = {
+		tag = RUS
+		level = 1
+		location = amol
+	}
+	stockade = {
+		tag = TBI
+		level = 1
+		location = ashraf
+	}
+	stockade = {
+		tag = REY
+		level = 1
+		location = rey
+	}
+	stockade = {
+		tag = QAZ
+		level = 1
+		location = savojbolagh
+	}
+	stockade = {
+		tag = QAQ
+		level = 1
+		location = kalmat
+	}
+	stockade = {
+		tag = GWD
+		level = 1
+		location = turbat
+	}
+	stockade = {
+		tag = BEP
+		level = 1
+		location = hinglaj
+	}
+	stockade = {
+		tag = TII
+		level = 1
+		location = al_tiz
+	}
+	stockade = {
+		tag = BMU
+		level = 1
+		location = bampur
+	}
+	stockade = {
+		tag = KAJ
+		level = 1
+		location = qaleh_ganj
+	}
+	stockade = {
+		tag = TII
+		level = 1
+		location = bashagard
+	}
+	stockade = {
+		tag = BNJ
+		level = 1
+		location = bannajbur
+	}
+	stockade = {
+		tag = GWD
+		level = 1
+		location = buleda
+	}
+	stockade = {
+		tag = GWD
+		level = 1
+		location = zik
+	}
+	stockade = {
+		tag = QUD
+		level = 1
+		location = awaran
+	}
+	stockade = {
+		tag = BEP
+		level = 1
+		location = sonamiani
+	}
+	stockade = {
+		tag = QUD
+		level = 1
+		location = khuzdar
+	}
+	stockade = {
+		tag = QUD
+		level = 1
+		location = surab
+	}
+	stockade = {
+		tag = QUT
+		level = 1
+		location = kalat
+	}
+	stockade = {
+		tag = KOA
+		level = 1
+		location = khorramabad
+	}
+	stockade = {
+		tag = BUJ
+		level = 1
+		location = borujerd
+	}
+	stockade = {
+		tag = LAD
+		level = 1
+		location = lar
+	}
+	stockade = {
+		tag = KRY
+		level = 1
+		location = kariyan
+	}
+	stockade = {
+		tag = QOA
+		level = 1
+		location = qom
+	}
+	stockade = {
+		tag = GOG
+		level = 1
+		location = astarabad
+	}
+	stockade = {
+		tag = ESF
+		level = 1
+		location = esfarayen
+	}
+	stockade = {
+		tag = SBV
+		level = 1
+		location = meyami
+	}
+	stockade = {
+		tag = SBV
+		level = 1
+		location = sabzevar
+	}
+	stockade = {
+		tag = ESF
+		level = 1
+		location = agh_qala
 	}
 	stockade = {
 		tag = KAT
@@ -10609,6 +11364,296 @@ building_manager = {
 		level = 1
 		location = khuchni
 	}
+	stockade = {
+		tag = HID
+		level = 1
+		location = al_hirda
+	}
+	stockade = {
+		tag = JAZ
+		level = 1
+		location = jazan
+	}
+	stockade = {
+		tag = MRG
+		level = 1
+		location = dhamar
+	}
+	stockade = {
+		tag = SNA
+		level = 1
+		location = sana_yemen
+	}
+	stockade = {
+		tag = BTB
+		level = 1
+		location = qurain
+	}
+	stockade = {
+		tag = NIA
+		level = 1
+		location = al_suman
+	}
+	stockade = {
+		tag = QAT
+		level = 1
+		location = al_udayd
+	}
+	stockade = {
+		tag = YBR
+		level = 1
+		location = harad_al_ahsa
+	}
+	stockade = {
+		tag = HLI
+		level = 1
+		location = al_qunfudhah
+	}
+	stockade = {
+		tag = KHL
+		level = 1
+		location = asfan
+	}
+	stockade = {
+		tag = HIL
+		level = 1
+		location = hail
+	}
+	stockade = {
+		tag = NAD
+		level = 1
+		location = jubbah
+	}
+	stockade = {
+		tag = KHA
+		level = 1
+		location = khaybar
+	}
+	stockade = {
+		tag = FAD
+		level = 1
+		location = fadak
+	}
+	stockade = {
+		tag = NAD
+		level = 1
+		location = tayma
+	}
+	stockade = {
+		tag = SRH
+		level = 1
+		location = bir_fajr
+	}
+	stockade = {
+		tag = MEF
+		level = 1
+		location = khalis_medina
+	}
+	stockade = {
+		tag = KHL
+		level = 1
+		location = ar_rayyan
+	}
+	stockade = {
+		tag = TIF
+		level = 1
+		location = as_suwayriqiyah
+	}
+	stockade = {
+		tag = HIN
+		level = 1
+		location = an_nakhil
+	}
+	stockade = {
+		tag = AHS
+		level = 1
+		location = al_aythamah
+	}
+	stockade = {
+		tag = FAD
+		level = 1
+		location = al_ghazalah
+	}
+	stockade = {
+		tag = TIF
+		level = 1
+		location = taif
+	}
+	stockade = {
+		tag = TBH
+		level = 1
+		location = barahrah
+	}
+	stockade = {
+		tag = RAY
+		level = 1
+		location = raghdan
+	}
+	stockade = {
+		tag = DWA
+		level = 1
+		location = aqiq_banu_uqayi
+	}
+	stockade = {
+		tag = LIA
+		level = 1
+		location = laila
+	}
+	stockade = {
+		tag = YMA
+		level = 1
+		location = al_majazah
+	}
+	stockade = {
+		tag = ABH
+		level = 1
+		location = samakh
+	}
+	stockade = {
+		tag = TTH
+		level = 1
+		location = tathlith
+	}
+	stockade = {
+		tag = SNA
+		level = 1
+		location = al_husayniyah
+	}
+	stockade = {
+		tag = ARJ
+		level = 1
+		location = muzahmiyah
+	}
+	stockade = {
+		tag = WAH
+		level = 1
+		location = saqra
+	}
+	stockade = {
+		tag = YMA
+		level = 1
+		location = ad_dilam
+	}
+	stockade = {
+		tag = ARF
+		level = 1
+		location = al_quway
+	}
+	stockade = {
+		tag = ABH
+		level = 1
+		location = tabalah
+	}
+	stockade = {
+		tag = RAY
+		level = 1
+		location = qalat_bishah
+	}
+	stockade = {
+		tag = TBH
+		level = 1
+		location = turbah
+	}
+	stockade = {
+		tag = DHA
+		level = 1
+		location = muwayh
+	}
+	stockade = {
+		tag = YBR
+		level = 1
+		location = yabrin
+	}
+	stockade = {
+		tag = SNA
+		level = 1
+		location = najran
+	}
+	stockade = {
+		tag = JUF
+		level = 1
+		location = liwa
+	}
+	stockade = {
+		tag = QAT
+		level = 1
+		location = sir_bani_yas
+	}
+	stockade = {
+		tag = YNB
+		level = 1
+		location = yanbu
+	}
+	stockade = {
+		tag = KHA
+		level = 1
+		location = al_thamad
+	}
+	stockade = {
+		tag = ARJ
+		level = 1
+		location = al_hajr
+	}
+	stockade = {
+		tag = YMA
+		level = 1
+		location = al_yamamah
+	}
+	stockade = {
+		tag = EAQ
+		level = 1
+		location = tanumah
+	}
+	stockade = {
+		tag = EAQ
+		level = 1
+		location = unaizah
+	}
+	stockade = {
+		tag = WET
+		level = 1
+		location = ar_rass
+	}
+	stockade = {
+		tag = AFI
+		level = 1
+		location = ramah
+	}
+	stockade = {
+		tag = UDA
+		level = 1
+		location = udakh
+	}
+	stockade = {
+		tag = WAH
+		level = 1
+		location = al_maghib
+	}
+	stockade = {
+		tag = HIL
+		level = 1
+		location = al_ajfar
+	}
+	stockade = {
+		tag = HIN
+		level = 1
+		location = ar_rabadha
+	}
+	stockade = {
+		tag = MEF
+		level = 1
+		location = as_suwaydirah
+	}
+	stockade = {
+		tag = HIN
+		level = 1
+		location = madin_bani_sulaym
+	}
+	stockade = {
+		tag = AFI
+		level = 1
+		location = al_ghrabah
+	}
 	aqueduct_system = {
 		tag = COS
 		level = 1
@@ -10655,7 +11700,7 @@ building_manager = {
 		location = lisbon
 	}
 	itinerant_court_seat = {
-		tag = ETH
+		tag = AGB
 		level = 1
 		location = ankober
 	}
