@@ -1,0 +1,7 @@
+﻿# Shattered World start choice (event sw.1, option a): +3 ducats a month for 50 years.
+sw_founding_revenue = {
+	game_data = {
+		category = country
+	}
+	monthly_gold_income = 3
+}

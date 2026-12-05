@@ -1,0 +1,19 @@
+﻿namespace = sw
+
+# Start of the game, every nation: steady income or a lump sum (August).
+sw.1 = {
+	type = country_event
+	title = sw.1.title
+	desc = sw.1.desc
+
+	option = {
+		name = sw.1.a
+		add_country_modifier = { modifier = sw_founding_revenue years = 50 }
+		ai_chance = 2
+	}
+	option = {
+		name = sw.1.b
+		add_gold = 600
+		ai_chance = 1
+	}
+}

@@ -1,0 +1,11 @@
+﻿l_english:
+ sw.1.title: "How did we get here?"
+ sw.1.desc: "The world has shattered into thousands of pieces and [ROOT.GetCountry.Custom('SwGodBlessing')] left you with a dilemma"
+ sw.1.a: "Steady income (+3 ducats a month for 50 years)"
+ sw.1.b: "Fill my greedy pockets with money now! (600 ducats)"
+ sw_god_god: "God has blessed the world with economic aid, but He has"
+ sw_god_allah: "Allāh has blessed the world with economic aid, but He has"
+ sw_god_tengri: "Tengri has blessed the world with economic aid, but He has"
+ sw_god_sikh: "Ik Onkar has blessed the world with economic aid, but He has"
+ sw_god_mazda: "Ahura Mazda has blessed the world with economic aid, but He has"
+ sw_god_gods: "the gods have blessed the world with economic aid, but They have"

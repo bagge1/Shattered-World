@@ -26,7 +26,9 @@ Generated files are committed, so the mod works without running the tools.
 1. Copy these folders from `<Steam>/steamapps/common/Europa Universalis V/game/` into
    `vanilla/` (inside this folder, git-ignored, or next to it in `mod/`), keeping the paths:
    `in_game/map_data`, `in_game/setup`, `in_game/localization/english`, `main_menu/setup`.
-2. Run `python tools/generate.py` (Python 3, no extra packages).
+2. Run `python tools/generate.py` (Python 3, no extra packages), then
+   `python tools/generate.py --variant europe` and `--variant asia` for the submods
+   (written to `../Shattered World - Europe` and `../Shattered World - Asia`).
 3. Check `docs/GENERATED.md` and the game's `error.log`, then commit.
 
 Scope (which regions become nations / go barren) is set in `tools/scope.py`.

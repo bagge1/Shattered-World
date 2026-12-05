@@ -1,0 +1,12 @@
+﻿# Shattered World: start-of-game choice for every nation (appended to vanilla, no override)
+on_game_started_after_lobby = {
+	on_actions = { sw_start_choice }
+}
+
+sw_start_choice = {
+	effect = {
+		every_country = {
+			trigger_event_non_silently = { id = sw.1 }
+		}
+	}
+}

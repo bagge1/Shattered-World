@@ -1,8 +1,11 @@
 ﻿# Shattered World: the Pope is a one-province nation among ~1400, so the tithe (2% of all
 # Catholic estate income) would make him far too strong early. Nobody pays tithe until the
-# Age of Discovery (1437); then vanilla tithe resumes.
+# Age of Discovery (1437); then vanilla tithe resumes. Also covers both popes during the
+# Western Schism (country_can_pay_tithe checks excluded_from_paying_tithe in every case).
+# Hidden from the player (August).
 sw_no_tithe = {
 	category = country
+	hide_effects = yes
 
 	potential_trigger = {
 		religion = religion:catholic

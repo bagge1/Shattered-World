@@ -406,13 +406,15 @@ sw_MLO_f = {
 }
 
 sw_NAP_f = {
-	level = 3
+	level = 2
 	required_locations_fraction = 0.75
 	rule = historical
 
 	potential = {
 		NOT = { tag = NAP }
 		NOT = { country_exists = c:NAP }
+		NOT = { tag = TWS }
+		NOT = { country_exists = c:TWS }
 	}
 
 	# 1337 capital, held by you or one of your subjects
@@ -1045,34 +1047,49 @@ sw_GLH_f = {
 		chatyun kutarka sernur morki urzhum lusta soldaia zainsk
 		syun verkhneyarkeyevo menzelinsk lower_aktanyshbash chalninsky_pochinok chekmagush chishmy ulukulevo
 		davlekanovo bizhbulyak turkmenevo sterlibashevo sterlitamak bavly bugulma abdulino
-		aznakayevo sadak ufa askino baltas alkhan_kala nazran dzhulat
-		tatartup promsa alatyr batyrevo atrat altyshevo bolshoye_boldino shatki
-		arzamas sarov lukoyanov krasnoslobodsk ruzayevka insar temnikov tarbeevka
-		zubova_polyana mokhcha nizhny_lomov zemetchino bondari sergach chamzinka saransk
-		lunino pokrovskoye simbirsk cherdakly staraya_mayna melekess tetyushi sviyazhsk
-		atishchevo tsivilsk sharanga uren tonshayevo bolshoye_murashkino kurmysh lyskovo
-		perevoz sechenovo spasskoye_lyskovo cheboksary kozmodemyansk alikovo vasilsursk pavlovo
-		vetluga semyonov khakhaly kovernino krasnye_baki raznezhye voskresenskoye varnavino
-		kadom ardatov ushkan koskuduk manysai shagan zhaksy_karasay ketik_kala
-		kabakty karatobe_mangyshlak kyzylkala masat_ata beket_ata beki kenderli_kayasan koshkar_ata
-		temir_baba beleuli kyushe sam shuruk sisem_ata uchkuduk pulzhai
-		qonirat shimbay xojeli khurgancha vezir urgench kazan laish
-		calli mamadysh bogatye_saby oli_baraza dobyaz yaransk kiknur kabachischi
-		yoshkar_ola bolghar cukataw bilyar almetyevsk tabynsky ishimbay beloretsk
-		buguruslan sergiyevsk koshki kamyshla bolshoy_cheremshan staryi_amanak samara shigony
-		morkvash krasnaya_gorka belekes ismail tula_russia bogoroditsk arkhangelskoye kurkino
-		donkov yelets talitsa_yelets gogol teshevka voronezh ukek lipetsk
-		usman mordovo zherdevka uvarovo kirsanov rasskazovo izberdey tambov
-		ust_stanovykh_ryas kozlov ust_livny terbuny kastornoye chernyanka alexeyevka opalkova
-		rovenki valuyki korocha belgorod rakitnoye muzhech sudzha oboyan
-		staroyuryevo morsha sasovo nikolskoye bazarny_syzgan karsun mokshan chembar
-		serdobinskaya malaya_serdoba shemysheyka penza gorodishche russky_kameshkir staraya_kulatka solovtsovo
-		troitskoye_kuroedovo kasimov azeevo meleuz kapova_pesera khvorostyanka stavropol_na_volge kondurcha
-		pestravka poganovka sorochinskaya buzuluk grachevka bol_shoy_uran malyy_uran s_ezzaja
-		bogatoye bolshoy_ik ust_katav mesyagutovo zlatoust burayevo bratslav balta
-		bershad drahushiv karabul savran torhovytsia teplyk tsybuliv uman
-		zavallia vinnytsia buzhskyi pohrebyshche sokilets armavir kursk fatezh
-		kosozhichi olgov manturovo_kursk oskol troitskoye_na_shchigrakh
+		aznakayevo sadak gorkovskoye okoneshnikovo qashliq siberia_abalak turtas yukonda
+		tara znamenskoye ust_ishim omsk kamyshnoye cherlak tyukalinsk kolosovka
+		siletiteniz zhalauly tuzdysor imakia zhelezin lebyazhye chastoozerye polovinnoye
+		armizonskoye berdyuzhye korkina_sloboda tarankol kyzylzhar presnowka staroye stanitsa_kokchetavskaya
+		shish muromtsevo ufa askino baltas sartlan taskayevo kargat
+		kainsky_pas kyshtovka bursol kuchukskoye volchikha butyrskoe krivoshchekovo kamen
+		dovolnoye kozhevnikovo bolotnye suzun berdsk chesnokovka kalmanka barnaul
+		verkhotomsk kolchugino mayma biysk kuznetsk salair kytmanovo ust_kabyrza
+		askiz abakasnk beya shushenskoye tomsk melnikovo molchanovo kargasok
+		vasyugan kolpashevo surgut bolshoy_balyk irtysh megion bolshoy_yugan upper_ob
+		alkhan_kala nazran dzhulat tatartup promsa alatyr batyrevo atrat
+		altyshevo bolshoye_boldino shatki arzamas sarov lukoyanov krasnoslobodsk ruzayevka
+		insar temnikov tarbeevka zubova_polyana mokhcha nizhny_lomov zemetchino bondari
+		sergach chamzinka saransk lunino pokrovskoye simbirsk cherdakly staraya_mayna
+		melekess tetyushi sviyazhsk atishchevo tsivilsk sharanga uren tonshayevo
+		bolshoye_murashkino kurmysh lyskovo perevoz sechenovo spasskoye_lyskovo cheboksary kozmodemyansk
+		alikovo vasilsursk pavlovo vetluga semyonov khakhaly kovernino krasnye_baki
+		raznezhye voskresenskoye varnavino kadom ardatov ushkan koskuduk manysai
+		shagan zhaksy_karasay ketik_kala kabakty karatobe_mangyshlak kyzylkala masat_ata beket_ata
+		beki kenderli_kayasan koshkar_ata temir_baba beleuli kyushe sam shuruk
+		sisem_ata uchkuduk pulzhai qonirat shimbay xojeli khurgancha vezir
+		urgench kazan laish calli mamadysh bogatye_saby oli_baraza dobyaz
+		yaransk kiknur kabachischi yoshkar_ola bolghar cukataw bilyar almetyevsk
+		tabynsky ishimbay beloretsk buguruslan sergiyevsk koshki kamyshla bolshoy_cheremshan
+		staryi_amanak samara shigony morkvash chebarkul miass krasnaya_gorka belekes
+		ismail tula_russia bogoroditsk arkhangelskoye kurkino donkov yelets talitsa_yelets
+		gogol teshevka voronezh ukek lipetsk usman mordovo zherdevka
+		uvarovo kirsanov rasskazovo izberdey tambov ust_stanovykh_ryas kozlov ust_livny
+		terbuny kastornoye chernyanka alexeyevka opalkova rovenki valuyki korocha
+		belgorod rakitnoye muzhech sudzha oboyan staroyuryevo morsha sasovo
+		nikolskoye bazarny_syzgan karsun mokshan chembar serdobinskaya malaya_serdoba shemysheyka
+		penza gorodishche russky_kameshkir staraya_kulatka solovtsovo troitskoye_kuroedovo kasimov azeevo
+		meleuz kapova_pesera khvorostyanka stavropol_na_volge kondurcha pestravka poganovka sorochinskaya
+		buzuluk grachevka bol_shoy_uran malyy_uran s_ezzaja bogatoye tobolsk vagay
+		tavdinsky_sloboda yurginskoye vikulovo bayanaul shybyndy bozok_astana akkol karasor
+		karkaraly takhir arykbalyk kak kokshetau shoindykol atbasar kulykol
+		zhetykol shoptikol siberia_tenteksor konildi zharkol sasykkol kartaly alakol
+		almenevo safkul shchuchye kargapolye kurtamysh yetkul troitsk uyskoye
+		bolshoy_ik ust_katav mesyagutovo zlatoust chimgi_tura tugulym yalutorovsk shadrinsk
+		tsaryovo_gorodishche burayevo zhanaarka balyktykol kaynar_atbai bratslav balta bershad
+		drahushiv karabul savran torhovytsia teplyk tsybuliv uman zavallia
+		vinnytsia buzhskyi pohrebyshche sokilets armavir kursk fatezh kosozhichi
+		olgov manturovo_kursk oskol troitskoye_na_shchigrakh
 	}
 
 	form_effect = {
@@ -1680,6 +1697,526 @@ sw_ZMW_f = {
 		great_zimbabwe matendere majiri chipagwe chomuruvuti naletale muchuchu zvipadze
 		charumani mabveni inyanga mtanye nkankezi pamuuyu chibvumani mtoko
 		chipukuswi mwenezi chumnungwa jahunda makutamazan impakwe
+	}
+
+	form_effect = {
+	}
+}
+
+sw_KOR_f = {
+	level = 3
+	required_locations_fraction = 0.65
+	rule = historical
+
+	potential = {
+		NOT = { tag = KOR }
+		NOT = { country_exists = c:KOR }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:kaesong
+			any_subject = { owns = location:kaesong }
+		}
+	}
+
+	name = KOR
+	flag = KOR
+	adjective = KOR_ADJ
+	tag = KOR
+	color = map_KOR
+
+	# KOR's land in 1337
+	locations = {
+		haenam jindo yeonggam naju muan boseong heungyang jangheung
+		hwasun jeonju gimje jeongeup musong yeonggwang namwon imsil
+		jinan mupung suncheon gokseong andong yeongyang yeongdeok bonghwa
+		uiseong boseongbu sangju mungyeong yeongcheon taegu miryang yeongju
+		seongju seonsan yeongdong gaeryeong jinju hadong namhae sacheon
+		geoje geochang hapcheon uian dongnae ulju gyeongju yeongil
+		chungju eumseong icheon goeju wonju jecheon danyang_korea yeongwol
+		pyeongchang gongju yeonsan jinjam cheonan cheongju hongju boryeong
+		hansan aju seosan namgyeong yangju gwangju papyeong jipyeong
+		pocheon inju suwon chunju hongcheon inje hoengcheon nangcheon
+		yanggu pyeonggang hoeyang geumseong ichon gapyeong dongju haeju
+		ongjin jangyeon baekcheon cheongsong anak pungcheon jaeryeong hwangju
+		bongju suan gokju kaesong tosan pyeongju uiju seonju
+		sakju gwiju jeongju_jeongju seogyeong jeungsan samhwa junghwa gaeju
+		sukju sunju deokju yeongwon huicheon unju seongcheon myeongju
+		uljin samcheok jeongseon goseong tongcheon ingnyeong deungju munju
+		goju hwaju north_jeongju yangam tamna seongwi
+	}
+
+	form_effect = {
+	}
+}
+
+sw_DAI_f = {
+	level = 3
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = DAI }
+		NOT = { country_exists = c:DAI }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:thang_long
+			any_subject = { owns = location:thang_long }
+		}
+	}
+
+	name = DAI
+	flag = DAI
+	adjective = DAI_ADJ
+	tag = DAI
+	color = map_DAI
+
+	# DAI's land in 1337
+	locations = {
+		thang_long anbang quang_yen van_don bac_thai_nguyen bao_lac binh_lam binh_nguyen
+		bo_hai_khau cam_hoa chi_la co_dang da_giang dai_man dien_chau hoan_chau
+		hong_chau khet_theu khoai_chau ky_son lang_giang lang_son loc_chau mat_chau
+		muang_sam_tai muong nam_sach nga_lac nghe_ann nhat_nam quan_da_chau quang_uyen
+		quy_chau quynh_lam tam_dai thai_binh thai_nguyen thanh_hoa that_nguyen thien_quan
+		thien_truong tho_hoang thu_vat trang_an tuyen_hoa tuyen_quang van_kiep vo_nhai
+		vu_ninh phon_nha vrddha_ratnapura visnupura amarendrapura
+	}
+
+	form_effect = {
+	}
+}
+
+sw_KHM_f = {
+	level = 4
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = KHM }
+		NOT = { country_exists = c:KHM }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:angkor
+			any_subject = { owns = location:angkor }
+		}
+	}
+
+	name = KHM
+	flag = KHM
+	adjective = KHM_ADJ
+	tag = KHM
+	color = map_khmer
+
+	# KHM's land in 1337
+	locations = {
+		angkor angkor_borei angkor_knong apui ban_don ban_phone banlung banon
+		banteay_chhmar battambang beng_mealea buriram champasak chhmuoh_thmei damrey_trom doh_kromum
+		idkabue indrapura_khmer ishanapura kampong_saom koh_ker koh_kong khorat kracheh
+		longvek lumphat kampong_roessei kon_tum khukhan kramuon_sa mahaxay muang_mang
+		muang_phalan muang_phin muang_ta_oi muang_tam mueng_thung_yai nokor_reach_seyma nong_bok or_keo
+		peam phanom_rung phimai phnom_penh phnom_santuk phnom_srok phsar_dek phutthaisong
+		pouthi_loeu prathai_saman preah_ko prasat_andet prasat_don_an prasat_don_kau prasat_pram_lovet prasat_thong_lang
+		preah_khan_kompong_svay preah_vihear prey_nokor pursat rattanaburi rong_damrel sampheak_borak samxay
+		sandan sangkha savannakhet sdok_kok_thom sepon song_be srey_sarchhor srok_khleang
+		stung_treng suwannaphum tboung_khmum thuan_binh toek_khmau tonle_kong tuol_ta_mouk thung_samrit
+		vat_phou vyadhapura
+	}
+
+	form_effect = {
+	}
+}
+
+sw_VIJ_f = {
+	level = 3
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = VIJ }
+		NOT = { country_exists = c:VIJ }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:vijayanagar
+			any_subject = { owns = location:vijayanagar }
+		}
+	}
+
+	name = VIJ
+	flag = VIJ
+	adjective = VIJ_ADJ
+	tag = VIJ
+	color = map_vijayanagar
+
+	# VIJ's land in 1337
+	locations = {
+		uchangidurga chitradurga pavagada basavapattana vijayanagar bellari rayadurga haveri
+		anegandi koppal hubli darwar raichur mudgal adoni bankapura
+		ikkeri gutti gandikota ahobalam udayagiri nandyal kurnool srisailam
+		karwar anantapur porumamilla vempalle dhone puvina_padangile hanagal aimangala
+		devadurga kundgol sonda_karnataka gadag
+	}
+
+	form_effect = {
+	}
+}
+
+sw_MAJ_f = {
+	level = 3
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = MAJ }
+		NOT = { country_exists = c:MAJ }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:trowulan
+			any_subject = { owns = location:trowulan }
+		}
+	}
+
+	name = MAJ
+	flag = MAJ
+	adjective = MAJ_ADJ
+	tag = MAJ
+	color = map_MAJ
+
+	# MAJ's land in 1337
+	locations = {
+		trowulan bajrajinaparamitapura balambangan lumajang malang pakembangan sadeng surabaya
+		bangkalan bawean gresik kangean sugeneb tuban_java pajang daha
+		jagaraga matahun tulungagung wengker mataram bagaluhan borobudur dieng
+		pacitan purwalingga demak jepara pandansalas pati pekalongan semarang
+	}
+
+	form_effect = {
+	}
+}
+
+sw_HSL_f = {
+	level = 3
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = HSL }
+		NOT = { country_exists = c:HSL }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:tiruvannamalai
+			any_subject = { owns = location:tiruvannamalai }
+		}
+	}
+
+	name = HSL
+	flag = HSL
+	adjective = HSL_ADJ
+	tag = HSL
+	color = map_hoysala
+
+	# HSL's land in 1337
+	locations = {
+		mysore shravanabelagola seringapatam tiruvannamalai ummatur belur dvarasamudra haleri
+		bangalore kolar manyapura nandagiri magadi sira sringeri bednur
+		penukonda kadiri karur erode coimbatore satyamanagalam dharapuram krishnagiri
+		dharmapuri salem sendamangalam palani tiruppur bhavani jagadevipalayam denkanikottai
+		pennagaram palasamudram dharmavaram hassan_karnataka kadur tumkur narsipur nanjanagud
+		shimoga devanahalli hoskote srigangapatna mankunda sathyagala ballalapura
+	}
+
+	form_effect = {
+	}
+}
+
+sw_ORI_f = {
+	level = 3
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = ORI }
+		NOT = { country_exists = c:ORI }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:kataka
+			any_subject = { owns = location:kataka }
+		}
+	}
+
+	name = ORI
+	flag = ORI
+	adjective = ORI_ADJ
+	tag = ORI
+	color = map_orissa
+
+	# ORI's land in 1337
+	locations = {
+		asika ganjam kalingapattanam kalinganagara parlakimidi khurda dhenkanal jajnagar
+		puri kataka harishpur balasore jalesar bhuban bhadrak angul
+		ratnagiri brahmapur kulada nayagarh kanthi
+	}
+
+	form_effect = {
+	}
+}
+
+sw_SUK_f = {
+	level = 3
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = SUK }
+		NOT = { country_exists = c:SUK }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:sukhothai
+			any_subject = { owns = location:sukhothai }
+		}
+	}
+
+	name = SUK
+	flag = SUK
+	adjective = SUK_ADJ
+	tag = SUK
+	color = map_SUK
+
+	# SUK's land in 1337
+	locations = {
+		sukhothai ban_pa_la_ta chai_nat chakangrao mae_sot mueng_bang_yom mueng_rat nakhon_chum
+		nakhon_sawan nakhon_thai phayuhakhiri phrae phraek phuenchapura song_khwae sra_luang
+		sri_satchanalai sri_thep tak thung_yang
+	}
+
+	form_effect = {
+	}
+}
+
+sw_PEG_f = {
+	level = 2
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = PEG }
+		NOT = { country_exists = c:PEG }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:martaban
+			any_subject = { owns = location:martaban }
+		}
+	}
+
+	name = PEG
+	flag = PEG
+	adjective = PEG_ADJ
+	tag = PEG
+	color = map_PEG
+
+	# PEG's land in 1337
+	locations = {
+		martaban dagon dala danubyu donwun haungtharaw hinthada hmawbi
+		hpa_an ingapu kawliya kyainseikgyi kyaukkyi maubin mawlamyine myanaung
+		myaungmya naungyo ngaputaw papun pathein pegu phyu sittaung
+		thanlyin thaton twante ye
+	}
+
+	form_effect = {
+	}
+}
+
+sw_CHA_f = {
+	level = 3
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = CHA }
+		NOT = { country_exists = c:CHA }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:vijaya
+			any_subject = { owns = location:vijaya }
+		}
+	}
+
+	name = CHA
+	flag = CHA
+	adjective = CHA_ADJ
+	tag = CHA
+	color = map_CHA
+
+	# CHA's land in 1337
+	locations = {
+		vijaya amaravati aryaru bal_cattinon bong_son camp_po_thit cat_tien chan_bo
+		dak_lak di_dinh dien_ban ha_va_nguon indrapura kampong_sraka_trey kauthara panduranga
+		samriddhipuri simhapura kon_klor ia bang_keng
+	}
+
+	form_effect = {
+	}
+}
+
+sw_TNK_f = {
+	level = 2
+	required_locations_fraction = 0.8
+	rule = historical
+
+	potential = {
+		NOT = { tag = TNK }
+		NOT = { country_exists = c:TNK }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:tenkasi
+			any_subject = { owns = location:tenkasi }
+		}
+	}
+
+	name = TNK
+	flag = TNK
+	adjective = TNK_ADJ
+	tag = TNK
+	color = map_pandya
+
+	# TNK's land in 1337
+	locations = {
+		tenkasi tirunelveli kayal thoothukudi kayattar sankaranayinarkoil madurai vembar
+		ramesvaram nagapattinam puddokothai tiruccirapalli thanjavur srirangam pennadam jayankondam
+		karaikal
+	}
+
+	form_effect = {
+	}
+}
+
+sw_SUN_f = {
+	level = 2
+	required_locations_fraction = 0.8
+	rule = historical
+
+	potential = {
+		NOT = { tag = SUN }
+		NOT = { country_exists = c:SUN }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:kawali
+			any_subject = { owns = location:kawali }
+		}
+	}
+
+	name = SUN
+	flag = SUN
+	adjective = SUN_ADJ
+	tag = SUN
+	color = map_SUN
+
+	# SUN's land in 1337
+	locations = {
+		kawali cibadak kandangwesi pangandaran banten cianjur pakuan pangguyangan
+		pulasari sunda_kelapa cirebon cibuaya cimanuk sindangkasih sumedang tegal
+		wangung
+	}
+
+	form_effect = {
+	}
+}
+
+sw_AHO_f = {
+	level = 2
+	required_locations_fraction = 0.8
+	rule = historical
+
+	potential = {
+		NOT = { tag = AHO }
+		NOT = { country_exists = c:AHO }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:charaideo
+			any_subject = { owns = location:charaideo }
+		}
+	}
+
+	name = AHO
+	flag = AHO
+	adjective = AHO_ADJ
+	tag = AHO
+	color = map_ahom
+
+	# AHO's land in 1337
+	locations = {
+		charaideo charagua namrup noadihang konwargaon lakhimpur itanagar nakshaparvat
+		morangi dergaon
+	}
+
+	form_effect = {
+	}
+}
+
+sw_MLB_f = {
+	level = 2
+	required_locations_fraction = 0.8
+	rule = historical
+
+	potential = {
+		NOT = { tag = MLB }
+		NOT = { country_exists = c:MLB }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:imphal
+			any_subject = { owns = location:imphal }
+		}
+	}
+
+	name = MLB
+	flag = MLB
+	adjective = MLB_ADJ
+	tag = MLB
+	color = map_meitei
+
+	# MLB's land in 1337
+	locations = {
+		imphal thoubal
 	}
 
 	form_effect = {

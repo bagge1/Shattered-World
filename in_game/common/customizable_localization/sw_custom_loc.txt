@@ -1,0 +1,37 @@
+﻿# Shattered World: who blessed the world in event sw.1, by the country's religion.
+SwGodBlessing = {
+	type = country
+	text = {
+		localization_key = sw_god_allah
+		trigger = { religion.group = religion_group:muslim }
+	}
+	text = {
+		localization_key = sw_god_tengri
+		trigger = { religion = religion:tengri }
+	}
+	text = {
+		localization_key = sw_god_sikh
+		trigger = { religion = religion:sikhism }
+	}
+	text = {
+		localization_key = sw_god_mazda
+		trigger = { religion.group = religion_group:zoroastrian_group }
+	}
+	text = {
+		localization_key = sw_god_god
+		trigger = {
+			OR = {
+				religion.group = religion_group:christian
+				religion.group = religion_group:israelite_group
+				religion.group = religion_group:druze_group
+				religion.group = religion_group:yazidi_group
+				religion.group = religion_group:mandean_group
+				religion.group = religion_group:manichaean_group
+			}
+		}
+	}
+	text = {
+		localization_key = sw_god_gods
+		fallback = yes
+	}
+}
