@@ -35,8 +35,10 @@ PROVINCE_NAMES = 'in_game/localization/english/province_names_l_english.yml'
 COUNTRY_DEFS_DIR = 'in_game/setup/countries'
 
 # International organisations kept (members remapped); others are removed if they involve a removed country.
-KEEP_IO_TYPES = {'hre', 'catholic_church', 'autocephalous_patriarchate', 'sect', 'hindu_branch', 'shinto',
+KEEP_IO_TYPES = {'catholic_church', 'autocephalous_patriarchate', 'sect', 'hindu_branch', 'shinto',
                  'guelphs_io', 'ghibellines_io'}  # Guelphs & Ghibellines situation needs both
+# Removed outright (August: no HRE in Shattered World).
+REMOVED_IO_TYPES = {'hre'}
 # Members = every new nation whose capital lies in the IO's regions/areas/provinces/locations.
 LAND_MEMBERSHIP_IO_TYPES = {'hre'}
 
@@ -45,8 +47,14 @@ TAG_KEYS_DROP = {'first', 'second', 'country', 'tag', 'attacker', 'defender', 'c
 
 # ---------------------------------------------------------------- helpers
 
+OUT = MOD  # mod folder being written (base mod or a submod)
+SUBMOD_DIRS = {'europe': 'Shattered World - Europe', 'asia': 'Shattered World - Asia'}
+WASTELAND = {'flatland': 'flatland_wasteland', 'hills': 'hills_wasteland', 'mountains': 'mountain_wasteland',
+             'plateau': 'plateau_wasteland', 'wetlands': 'wetlands_wasteland', 'atoll': 'flatland_wasteland'}
+
+
 def write(rel, text, bom=False):
-    path = os.path.join(MOD, rel)
+    path = os.path.join(OUT, rel)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, 'w', encoding='utf-8-sig' if bom else 'utf-8', newline='\n') as f:
         f.write(text)
@@ -113,6 +121,22 @@ def make_tag(prov, used):
     raise RuntimeError('out of tags for ' + prov)
 
 
+def reserved_tags(vanilla):
+    """Every tag-like name vanilla uses anywhere: localization keys, formables, scripts, events."""
+    out = set()
+    pat_loc = re.compile(r'^\s*([A-Z][A-Z0-9]{2})(?:_ADJ)?:', re.M)
+    pat_script = re.compile(r'(?:\btag|\bc:|has_or_had_tag|name|flag|country) ?=? ?([A-Z][A-Z0-9]{2})\b')
+    for sub, pat in (('in_game/localization', pat_loc), ('main_menu/localization', pat_loc),
+                     ('in_game/common', pat_script), ('in_game/events', pat_script)):
+        for root, _, files in os.walk(os.path.join(vanilla, sub)):
+            for f in files:
+                if f.endswith(('.txt', '.yml')):
+                    with open(os.path.join(root, f), encoding='utf-8-sig', errors='ignore') as fh:
+                        out.update(pat.findall(fh.read()))
+    out.update(re.findall(r'c:([A-Z][A-Z0-9]{2})\b', ''))
+    return out
+
+
 def save_tags(tags):
     with open(TAGS_FILE, 'w', encoding='utf-8', newline='\n') as f:
         f.write('# province -> tag. Kept stable between runs; delete a line to re-roll a tag.\n')
@@ -127,10 +151,20 @@ def main():
     default = next((p for p in (os.path.join(MOD, 'vanilla'), os.path.join(os.path.dirname(MOD), 'vanilla'))
                     if os.path.isdir(p)), os.path.join(MOD, 'vanilla'))
     ap.add_argument('--vanilla', default=default, help='copy of the game folder (in_game/, main_menu/)')
+    ap.add_argument('--variant', default='base', choices=sorted(scope.VARIANTS),
+                    help='base = this mod; others write a submod folder next to it')
+    ap.add_argument('--out', help='output mod folder (default: this mod, or the sibling submod folder)')
     args = ap.parse_args()
+    global OUT
+    base = args.variant == 'base'
+    OUT = args.out or (MOD if base else os.path.join(os.path.dirname(MOD), SUBMOD_DIRS[args.variant]))
+    scope.set_variant(args.variant)
+    print('variant', args.variant, '->', OUT)
     V = lambda p: os.path.join(args.vanilla, p)  # noqa: E731
 
     TEMPLATES.update(f[:-4] for f in os.listdir(V('main_menu/setup/templates')) if f.endswith('.txt'))
+    TEMPLATE_BLOCKS.update({f[:-4]: pdx.read(os.path.join(V('main_menu/setup/templates'), f))
+                            for f in os.listdir(V('main_menu/setup/templates')) if f.endswith('.txt')})
     provinces = geo.load(V(DEFINITIONS))
     templates = {k: v for k, _, v in pdx.read(V(LOCATION_TEMPLATES)) if isinstance(v, list)}
     setup = {f: pdx.read(os.path.join(V(SETUP_DIR), f)) for f in sorted(os.listdir(V(SETUP_DIR))) if f.endswith('.txt')}
@@ -183,7 +217,11 @@ def main():
 
     # ---- new nations
     tags = load_tags()
-    used = set(vanilla_tags) | set(tags.values())
+    reserved = reserved_tags(args.vanilla) | set(vanilla_tags)
+    for prov in [p for p, t in tags.items() if t in reserved]:  # re-roll tags that clash with vanilla
+        print('re-rolling clashing tag', tags[prov], 'for', prov)
+        del tags[prov]
+    used = reserved | set(tags.values())
     nations = []  # dicts
     prov_tag = {}
     for prov, d in provinces.items():
@@ -198,6 +236,8 @@ def main():
         cul, rel, _ = pop_mix(cap)
         culture, religion = max(cul, key=cul.get), max(rel, key=rel.get)
         if prov not in tags:
+            if not base:
+                print('WARNING: no tag for', prov, '- run --variant base first')
             tags[prov] = make_tag(prov, used)
             used.add(tags[prov])
         tag = tags[prov]
@@ -209,7 +249,9 @@ def main():
                             coastal=any('natural_harbor_suitability' in [k for k, _, _ in templates.get(l, [])] for l in all_land),
                             continent=d['continent'], subcontinent=d['subcontinent'],
                             name=prov_names.get(prov, prov.replace('_province', '').replace('_', ' ').title())))
-    save_tags({p: t for p, t in tags.items() if p in prov_tag})
+    if base:
+        save_tags({p: t for p, t in tags.items() if p in prov_tag})
+    barren = {l for l, c in loc_class.items() if c == 'barren'}
 
     # ---- which vanilla countries go, and where their legacy maps to
     taken = {l: n['tag'] for n in nations for l in n['locations']}
@@ -229,7 +271,7 @@ def main():
 
     print(f'{len(nations)} nations, {len(dropped)} vanilla countries removed ({len(remap)} remapped)')
 
-    # ---- country definitions (additive)
+    # ---- country definitions + names (additive, base mod only: submod nations are a subset)
     out = [header('Country definitions for Shattered World nations.')]
     for n in nations:
         h = int(hashlib.md5(n['prov'].encode()).hexdigest(), 16)
@@ -239,14 +281,16 @@ def main():
                    f"\tcolor2 = rgb {{ {255 - r} {255 - g} {255 - b} }}\n"
                    f"\tculture_definition = {n['culture']}\n\treligion_definition = {n['religion']}\n"
                    f"\tdifficulty = 3\n}}\n")
-    write(COUNTRY_DEFS_OUT, '\n'.join(out), bom=True)
+    if base:
+        write(COUNTRY_DEFS_OUT, '\n'.join(out), bom=True)
 
     # ---- localization (additive)
     loc = ['l_english:']
     for n in nations:
         name = n['name'].replace('"', '')
         loc += [f' {n["tag"]}: "{name}"', f' {n["tag"]}_ADJ: "{name}"']
-    write(LOC_OUT, '\n'.join(loc) + '\n', bom=True)
+    if base:
+        write(LOC_OUT, '\n'.join(loc) + '\n', bom=True)
 
     # ---- 10_countries: vanilla minus removed, minus in-scope/barren land, plus nations
     new_vc = []
@@ -306,8 +350,12 @@ def main():
 
     def process(k, v):
         """New value for entry k = v, or None to drop it."""
+        if k in barren or (isinstance(v, str) and v in barren):  # markets, roads, town rights, ...
+            return None
         if not isinstance(v, list):
             return None if v in removed_chars else v
+        if any(kk in ('location', 'capital') and vv in barren for kk, _, vv in v):
+            return None
         if k in dropped:  # countries = { countries = { TAG = {...} } } style files
             return None
         loc = pdx.get(v, 'location')
@@ -322,7 +370,7 @@ def main():
             return [(kk, o, remap.get(vv, vv) if kk == 'country' else vv) for kk, o, vv in v]
         if k == 'add_international_organization':
             io_type = pdx.get(v, 'type')
-            if io_type not in KEEP_IO_TYPES and refs(v) & dropped:
+            if io_type in REMOVED_IO_TYPES or (io_type not in KEEP_IO_TYPES and refs(v) & dropped):
                 return None
             land = io_land(v) if io_type in LAND_MEMBERSHIP_IO_TYPES else set()
             out = []
@@ -331,6 +379,10 @@ def main():
                     ms = [remap.get(m, m) for m in pdx.values(vv) if m not in dropped or m in remap]
                     ms += [n['tag'] for n in nations if n['capital'] in land]
                     vv = [(m, None, None) for m in dict.fromkeys(ms)]
+                elif isinstance(vv, list) and pdx.values(vv) and len(pdx.values(vv)) == len(vv) \
+                        and all(re.fullmatch(r'[A-Z][A-Z0-9]{2}', m) for m in pdx.values(vv)):  # emperor, electors, ...
+                    ms = [remap.get(m, m) for m in pdx.values(vv) if m not in dropped or m in remap]
+                    vv = [(m, None, None) for m in dict.fromkeys(ms)]
                 elif kk == 'leader' and vv in dropped:
                     if vv not in remap:
                         continue
@@ -338,6 +390,12 @@ def main():
                 elif isinstance(vv, list):
                     vv = walk(vv)
                 out.append((kk, o, vv))
+            if io_type in KEEP_IO_TYPES and not pdx.get(out, 'leader') and pdx.get(v, 'leader'):
+                ms = pdx.values(pdx.get(out, 'members', []))
+                if not ms:
+                    return None  # nobody left (e.g. Catholic Church with Europe barren)
+                out.append(('leader', '=', ms[0]))
+                print(f'{io_type}: leader removed, first member {ms[0]} leads instead')
             return out
         if refs(v) & dropped:
             if k in ('countries', 'locations') or k.endswith('_manager'):
@@ -378,7 +436,7 @@ def main():
 
     changed = {'10_countries.txt'}
     for f, b in setup.items():
-        if f in ('10_countries.txt', '06_pops.txt'):
+        if f == '10_countries.txt' or (f == '06_pops.txt' and not barren):
             continue
         nb = drop_char_blocks(walk(b))
         sieges = {k for mk, _, mv in nb if mk == 'siege_manager' for k, _, _ in mv}
@@ -388,11 +446,58 @@ def main():
             setup[f] = nb
             changed.add(f)
 
+    if not base:  # a submod must also override every setup file the base mod overrides
+        changed |= {f for f in os.listdir(os.path.join(MOD, SETUP_OUT)) if f in setup}
     for f in sorted(changed):
-        write(f'{SETUP_OUT}/{f}', header(f'Filtered copy of vanilla {SETUP_DIR}/{f}.') + pdx.dump(setup[f]))
+        write(f'{SETUP_OUT}/{f}', header(f'Filtered copy of vanilla {SETUP_DIR}/{f} ({args.variant}).') + pdx.dump(setup[f]))
 
-    write_formables(vblock, vdefs, loc_class, templates)
-    report(nations, dropped, remap, changed)
+    if base:
+        write_formables(vblock, vdefs, loc_class, templates)
+    else:
+        write_barren_map(V(LOCATION_TEMPLATES), barren)
+        write_submod_metadata(args.variant)
+    report(nations, dropped, remap, changed, args.variant)
+
+
+def write_barren_map(path, barren):
+    """Override location_templates.txt: barren land becomes wasteland (no pops, uncolonisable)."""
+    with open(path, encoding='utf-8-sig') as f:
+        text = f.read()
+    n = 0
+
+    def sub(m):
+        nonlocal n
+        loc, body = m.group(1), m.group(2)
+        if loc not in barren:
+            return m.group(0)
+        t = re.search(r'topography\s*=\s*(\w+)', body)
+        if not t or t.group(1) not in WASTELAND:
+            return m.group(0)
+        n += 1
+        return m.group(0).replace(t.group(0), f'topography = {WASTELAND[t.group(1)]}', 1)
+    text = re.sub(r'^(\w+)\s*=\s*\{([^{}]*(?:\{[^{}]*\}[^{}]*)*)\}', sub, text, flags=re.M)
+    write(LOCATION_TEMPLATES, text, bom=open(path, 'rb').read(3) == b'\xef\xbb\xbf')
+    print(n, 'barren locations turned into wasteland')
+
+
+def write_submod_metadata(variant):
+    import json
+    with open(os.path.join(MOD, '.metadata', 'metadata.json'), encoding='utf-8-sig') as f:
+        base_meta = json.load(f)
+    path = os.path.join(OUT, '.metadata', 'metadata.json')
+    if os.path.exists(path):
+        return  # keep hand-edited name/description
+    meta = {
+        'name': SUBMOD_DIRS[variant],  # placeholder, player-visible text needs August's approval
+        'id': f'shattered_world_{variant}',
+        'version': base_meta.get('version', '0.1.0'),
+        'supported_game_version': base_meta.get('supported_game_version', '1.*'),
+        'short_description': '',
+        'tags': base_meta.get('tags', []),
+        'relationships': [{'rel_type': 'dependency', 'id': base_meta['id'], 'display_name': base_meta['name'],
+                           'resource_type': 'mod', 'version': base_meta.get('version', '0.1.0').split('.')[0] + '.*'}],
+    }
+    write('.metadata/metadata.json', json.dumps(meta, indent=2) + '\n')
 
 
 # ---------------------------------------------------------------- formables
@@ -404,6 +509,10 @@ FORMABLES_LOC_OUT = 'in_game/localization/english/sw_formables_l_english.yml'
 # (vanilla averages: <20 locations ~0.8, 20-100 ~0.75, 100-400 ~0.65, 400+ ~0.6).
 def formable_fraction(n):
     return 0.8 if n < 20 else 0.75 if n < 100 else 0.65 if n < 400 else 0.6
+# Per-formable tweaks (August). exclude: not formable by / while these exist.
+FORMABLE_TWEAKS = {
+    'NAP': dict(level=2, exclude=['TWS']),  # Naples is the duchy-tier step; Two Sicilies is the kingdom
+}
 RANK_LEVEL = {'rank_county': 1, 'rank_duchy': 2, 'rank_kingdom': 3, 'rank_empire': 4}
 GOV_FROM_TEMPLATE = [('republic', 'republic'), ('free_city', 'republic'), ('hansa', 'republic'),
                      ('bishopric', 'theocracy'), ('military_order', 'theocracy'), ('abbey', 'theocracy'),
@@ -439,6 +548,9 @@ def write_formables(vblock, vdefs, loc_class, templates):
         locs = [l for l in dict.fromkeys(locs) if loc_class.get(l) != 'barren' and l in templates]
         gov = vanilla_government(cb)
         level = max(2, RANK_LEVEL.get(pdx.get(cb, 'country_rank'), 2))
+        tweak = FORMABLE_TWEAKS.get(t, {})
+        level = tweak.get('level', level)
+        excl = ''.join(f'\t\tNOT = {{ tag = {x} }}\n\t\tNOT = {{ country_exists = c:{x} }}\n' for x in tweak.get('exclude', ()))
         color = pdx.get(vdefs.get(t, []), 'color')
         color_line = f'\tcolor = {color}\n' if isinstance(color, str) else ''
         effect = ''
@@ -454,7 +566,7 @@ def write_formables(vblock, vdefs, loc_class, templates):
 \tpotential = {{
 \t\tNOT = {{ tag = {t} }}
 \t\tNOT = {{ country_exists = c:{t} }}
-\t}}
+{excl}\t}}
 
 \t# 1337 capital, held by you or one of your subjects
 \tallow = {{
@@ -491,6 +603,23 @@ def write_formables(vblock, vdefs, loc_class, templates):
     write(FORMABLES_LOC_OUT, '\n'.join(loc) + '\n', bom=True)
 
 
+TEMPLATE_BLOCKS = {}  # filled in main() from main_menu/setup/templates
+
+
+def tech_level(block, depth=0):
+    """Effective starting_technology_level of a country block, following its includes."""
+    v = pdx.get(block, 'starting_technology_level')
+    if v is not None or depth > 5:
+        return v if v is not None else '3'
+    for i in pdx.get_all(block, 'include'):
+        t = TEMPLATE_BLOCKS.get(pdx.strip_quotes(i))
+        if t is not None:
+            lv = tech_level(t, depth + 1)
+            if lv is not None and (pdx.get(t, 'starting_technology_level') is not None or pdx.get_all(t, 'include')):
+                return lv
+    return '3' if depth == 0 else None
+
+
 def build_country(n, vblock):
     old = vblock.get(n['old_owner'], [])
     includes = [pdx.strip_quotes(v) for v in pdx.get_all(old, 'include')]
@@ -503,8 +632,27 @@ def build_country(n, vblock):
     b += [('include', '=', f'"{t}"') for t in expl[:1] + [gov]]
     if pdx.get(old, 'religion', n['religion']) == n['religion'] and pdx.get(old, 'religious_school'):
         b.append(('religious_school', '=', pdx.get(old, 'religious_school')))
-    b.append(('government', '=', [('type', '=', 'monarchy'), ('ruler', '=', 'random')]))
+    # inherit the old owner's starting advances (age 1 advances above this level start unresearched)
+    b.append(('starting_technology_level', '=', tech_level(old)))
+    # inherit the old owner's societal values (from its templates, then its own government block)
+    values = list(societal_values(old).items())
+    b.append(('government', '=', [('type', '=', 'monarchy'), ('ruler', '=', 'random')] + [(k, '=', v) for k, v in values]))
     return b
+
+
+def societal_values(block, depth=0):
+    """Effective X_vs_Y societal values of a country block or template, following includes."""
+    out = {}
+    if depth > 5:
+        return out
+    for i in pdx.get_all(block, 'include'):
+        t = TEMPLATE_BLOCKS.get(pdx.strip_quotes(i))
+        if t is not None:
+            out.update(societal_values(t, depth + 1))
+    for k, _, v in pdx.get(block, 'government', []) or []:
+        if k and '_vs_' in k and not isinstance(v, list):
+            out[k] = v
+    return out
 
 
 RANKS = {'rural_settlement': 1, 'town': 2, 'city': 3, 'megalopolis': 4}
@@ -544,14 +692,17 @@ def fallback_template(n):
     return RELIGION_TEMPLATE.get(n['religion'], 'eastern_european_monarchy')
 
 
-def report(nations, dropped, remap, changed):
+def report(nations, dropped, remap, changed, variant='base'):
     lines = ['# Generation report', '', f'- Nations: {len(nations)}',
              f'- Vanilla countries removed: {len(dropped)} (legacy remapped for {len(remap)})',
              f'- Setup files overridden: {", ".join(sorted(changed))}', '',
              '| Tag | Province | Capital | Culture | Religion | Locations |', '|---|---|---|---|---|---|']
     for n in nations:
         lines.append(f"| {n['tag']} | {n['name']} | {n['capital']} | {n['culture']} | {n['religion']} | {len(n['locations'])} |")
-    write('docs/GENERATED.md', '\n'.join(lines) + '\n')
+    global OUT
+    out, OUT = OUT, MOD  # reports live in the base mod's docs/
+    write('docs/GENERATED.md' if variant == 'base' else f'docs/GENERATED_{variant}.md', '\n'.join(lines) + '\n')
+    OUT = out
 
 
 if __name__ == '__main__':
