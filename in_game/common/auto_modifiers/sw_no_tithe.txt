@@ -1,0 +1,13 @@
+﻿# Shattered World: the Pope is a one-province nation among ~1400, so the tithe (2% of all
+# Catholic estate income) would make him far too strong early. Nobody pays tithe until the
+# Age of Discovery (1437); then vanilla tithe resumes.
+sw_no_tithe = {
+	category = country
+
+	potential_trigger = {
+		religion = religion:catholic
+		NOT = { current_age_or_later = { age = age_3_discovery } }
+	}
+
+	excluded_from_paying_tithe = yes
+}

@@ -1,0 +1,26 @@
+﻿# Shattered World: no automatic Papal State.
+# Vanilla event flavor_pap.9000 ("Papal State") asks Rome's owner to release Rome to the Pope
+# whenever PAP does not exist. It is skipped for countries with var:no_support, so every
+# country gets that variable at start and whenever a country is released or formed.
+# (flavor_pap.9001 is blocked in scripted_triggers/sw_no_papal_state.txt.)
+
+on_game_start = {
+	on_actions = { sw_no_papal_state }
+}
+
+on_released_country = {
+	on_actions = { sw_no_papal_state }
+}
+
+on_new_country_formed = {
+	on_actions = { sw_no_papal_state }
+}
+
+sw_no_papal_state = {
+	effect = {
+		every_country = {
+			limit = { NOT = { var:no_support ?= yes } }
+			set_variable = { name = no_support value = yes }
+		}
+	}
+}

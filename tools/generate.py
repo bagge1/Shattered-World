@@ -35,7 +35,8 @@ PROVINCE_NAMES = 'in_game/localization/english/province_names_l_english.yml'
 COUNTRY_DEFS_DIR = 'in_game/setup/countries'
 
 # International organisations kept (members remapped); others are removed if they involve a removed country.
-KEEP_IO_TYPES = {'hre', 'catholic_church', 'autocephalous_patriarchate', 'sect', 'hindu_branch', 'shinto'}
+KEEP_IO_TYPES = {'hre', 'catholic_church', 'autocephalous_patriarchate', 'sect', 'hindu_branch', 'shinto',
+                 'guelphs_io', 'ghibellines_io'}  # Guelphs & Ghibellines situation needs both
 # Members = every new nation whose capital lies in the IO's regions/areas/provinces/locations.
 LAND_MEMBERSHIP_IO_TYPES = {'hre'}
 
@@ -398,6 +399,7 @@ def main():
 
 FORMABLES_FILE = os.path.join(MOD, 'tools', 'formables.txt')
 FORMABLES_OUT = 'in_game/common/formable_countries/sw_formables.txt'
+FORMABLES_LOC_OUT = 'in_game/localization/english/sw_formables_l_english.yml'
 # Share of the nation's 1337 land you must own, scaled by size like vanilla's formables
 # (vanilla averages: <20 locations ~0.8, 20-100 ~0.75, 100-400 ~0.65, 400+ ~0.6).
 def formable_fraction(n):
@@ -477,6 +479,16 @@ def write_formables(vblock, vdefs, loc_class, templates):
 }}
 ''')
     write(FORMABLES_OUT, '\n'.join(out), bom=True)
+
+    # names shown in the Formables list
+    names = {'PAP': 'Papal States'}
+    loc = ['l_english:']
+    for t in tags:
+        if t in vblock:
+            loc.append(f' sw_{t}_f: "{names.get(t, "$" + t + "$")}"')
+            loc.append(f' sw_{t}_f_desc: "Once, $' + t + '$ ruled these lands. If we hold its old capital and '
+                       f'enough of its old territory, we can restore it."')
+    write(FORMABLES_LOC_OUT, '\n'.join(loc) + '\n', bom=True)
 
 
 def build_country(n, vblock):

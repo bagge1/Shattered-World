@@ -857,6 +857,18 @@ international_organization_manager = {
 		}
 	}
 	add_international_organization = {
+		type = guelphs_io
+		creation_date = 1125.5.23
+		members = { LAO AVI BOO PEU FLR ALD FEA TIN SLU MOV RMA MCH ARE GRO SIN URN MOF }
+		leader = LAO
+	}
+	add_international_organization = {
+		type = ghibellines_io
+		creation_date = 1125.5.23
+		members = { MIA PIB PVI VEO URN LEV MOF SLU PMA LUA RMA MUB MTU MCH TIC PUN PAU }
+		leader = MIA
+	}
+	add_international_organization = {
 		type = autocephalous_patriarchate
 		creation_date = 330.1.1
 		members = {

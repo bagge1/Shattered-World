@@ -1,0 +1,4 @@
+﻿# Shattered World: nobody gives land to the Pope to create the Papal State (event flavor_pap.9001).
+REPLACE:can_give_land_to_pope_trigger = {
+	always = no
+}
