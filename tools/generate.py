@@ -42,6 +42,7 @@ REMOVED_IO_TYPES = {'hre'}
 # Members = every new nation whose capital lies in the IO's regions/areas/provinces/locations.
 LAND_MEMBERSHIP_IO_TYPES = {'hre'}
 
+RELATION_FILES = {'12_diplomacy.txt', '16_wars.txt', '18_opinions.txt', '20_rivals.txt', '23_colonies.txt', '27_armies.txt'}
 TAG_KEYS_DROP = {'first', 'second', 'country', 'tag', 'attacker', 'defender', 'caller', 'leader'}
 
 
@@ -163,9 +164,17 @@ def main():
     V = lambda p: os.path.join(args.vanilla, p)  # noqa: E731
 
     TEMPLATES.update(f[:-4] for f in os.listdir(V('main_menu/setup/templates')) if f.endswith('.txt'))
+    for f in os.listdir(V('in_game/common/religions')):
+        if f.endswith('.txt'):
+            for k, _, v in pdx.read(os.path.join(V('in_game/common/religions'), f)):
+                if isinstance(v, list):
+                    RELIGION_GROUP[k] = pdx.get(v, 'group')
+                    if pdx.get(v, 'religious_schools_for_characters_only') != 'yes':
+                        RELIGION_SCHOOLS[k] = set(pdx.get_all(v, 'religious_school'))
     TEMPLATE_BLOCKS.update({f[:-4]: pdx.read(os.path.join(V('main_menu/setup/templates'), f))
                             for f in os.listdir(V('main_menu/setup/templates')) if f.endswith('.txt')})
     provinces = geo.load(V(DEFINITIONS))
+    PROVINCES.update(provinces)
     templates = {k: v for k, _, v in pdx.read(V(LOCATION_TEMPLATES)) if isinstance(v, list)}
     setup = {f: pdx.read(os.path.join(V(SETUP_DIR), f)) for f in sorted(os.listdir(V(SETUP_DIR))) if f.endswith('.txt')}
     pops = {k: v for k, _, v in pdx.get(setup['06_pops.txt'], 'locations') if isinstance(v, list)}
@@ -251,7 +260,37 @@ def main():
                             name=prov_names.get(prov, prov.replace('_province', '').replace('_', ' ').title())))
     if base:
         save_tags({p: t for p, t in tags.items() if p in prov_tag})
+    assign_schools(nations, vcountries, vdefs, {l: d['subcontinent'] for d in provinces.values() for l in d['locations']})
     barren = {l for l, c in loc_class.items() if c == 'barren'}
+
+    # ---- August: a nation that could already form a vanilla 1337 country at start plays as that tag
+    # (owns its 1337 capital + the formable share of its 1337 land, same rule as sw_formables)
+    by_prov = {n['prov']: n for n in nations}
+    for n in nations:
+        n['gen_tag'] = n['tag']  # generated tag: country definition + name are always written for it
+    best = {}
+    for t, _, cb in vcountries:
+        cap = old_capital(cb)
+        n = by_prov.get(loc_prov.get(cap))
+        if n is None or pdx.get(cb, 'type') == 'pop' or cap not in n['locations']:
+            continue
+        land = [l for l in dict.fromkeys(owned_locations(cb)) if l not in barren and is_land(l)]
+        held = len(set(land) & set(n['locations']))
+        if land and held >= formable_fraction(len(land)) * len(land):
+            key = (held, len(land))
+            if n['prov'] not in best or key > best[n['prov']][0]:
+                best[n['prov']] = (key, t)
+    for prov, (_, t) in best.items():
+        by_prov[prov]['tag'] = prov_tag[prov] = t
+    # August: Kyoto is the imperial court (YMT), so it keeps the Japanese Imperial Family reform
+    # (allowed with has_or_had_tag = YMT) after the Yamato ruler dies, also after forming Japan
+    for prov, t in START_TAG_OVERRIDES.items():
+        if prov in by_prov and t in vblock and loc_class.get(by_prov[prov]['capital']) == 'scope':
+            by_prov[prov]['tag'] = prov_tag[prov] = t
+            by_prov[prov]['old_owner'] = t  # template, advances, values, map from the court, not the clan
+            best[prov] = ((0, 0), t)
+    reused = {t for _, t in best.values()}  # vanilla tags that start again (as one-province nations)
+    print(len(best), 'nations start as the vanilla country they can already form')
 
     # ---- which vanilla countries go, and where their legacy maps to
     taken = {l: n['tag'] for n in nations for l in n['locations']}
@@ -277,7 +316,7 @@ def main():
         h = int(hashlib.md5(n['prov'].encode()).hexdigest(), 16)
         hue, sat, val = h % 360, 35 + (h >> 9) % 50, 45 + (h >> 17) % 45
         r, g, b = (int(x * 255) for x in colorsys.hsv_to_rgb(hue / 360, sat / 100, val / 100))
-        out.append(f"{n['tag']} = {{ # {n['prov']}\n\tcolor = rgb {{ {r} {g} {b} }}\n"
+        out.append(f"{n['gen_tag']} = {{ # {n['prov']}\n\tcolor = rgb {{ {r} {g} {b} }}\n"
                    f"\tcolor2 = rgb {{ {255 - r} {255 - g} {255 - b} }}\n"
                    f"\tculture_definition = {n['culture']}\n\treligion_definition = {n['religion']}\n"
                    f"\tdifficulty = 3\n}}\n")
@@ -288,7 +327,7 @@ def main():
     loc = ['l_english:']
     for n in nations:
         name = n['name'].replace('"', '')
-        loc += [f' {n["tag"]}: "{name}"', f' {n["tag"]}_ADJ: "{name}"']
+        loc += [f' {n["gen_tag"]}: "{name}"', f' {n["gen_tag"]}_ADJ: "{name}"']
     if base:
         write(LOC_OUT, '\n'.join(loc) + '\n', bom=True)
 
@@ -356,7 +395,7 @@ def main():
             return None if v in removed_chars else v
         if any(kk in ('location', 'capital') and vv in barren for kk, _, vv in v):
             return None
-        if k in dropped:  # countries = { countries = { TAG = {...} } } style files
+        if k in gone[0]:  # countries = { countries = { TAG = {...} } } style files
             return None
         loc = pdx.get(v, 'location')
         t = pdx.get(v, 'tag')
@@ -397,8 +436,8 @@ def main():
                 out.append(('leader', '=', ms[0]))
                 print(f'{io_type}: leader removed, first member {ms[0]} leads instead')
             return out
-        if refs(v) & dropped:
-            if k in ('countries', 'locations') or k.endswith('_manager'):
+        if refs(v) & gone[0]:
+            if k in ('countries', 'locations') or k.endswith('_manager') or pdx.get(v, 'saint') is not None:
                 return walk(v)
             # a relation, war, army, siege... involving a removed country
             return None
@@ -435,7 +474,11 @@ def main():
         return out
 
     changed = {'10_countries.txt'}
+    # Relations, wars, armies and colony claims of reused tags go too (every nation starts independent and
+    # at peace); elsewhere (characters, area preferences, ...) a reused tag's entries are kept.
+    gone = [dropped]
     for f, b in setup.items():
+        gone[0] = dropped if f in RELATION_FILES else dropped - reused
         if f == '10_countries.txt' or (f == '06_pops.txt' and not barren):
             continue
         nb = drop_char_blocks(walk(b))
@@ -453,13 +496,57 @@ def main():
 
     if base:
         write_formables(vblock, vdefs, loc_class, templates)
+        write_japan_reform(args.vanilla)
+        write_disabled_situations(args.vanilla)
     else:
-        write_barren_map(V(LOCATION_TEMPLATES), barren)
+        # August 2026-12-06: barren land is left empty (no pops, no owner) instead of wasteland, and a
+        # start event lets the player choose: closed until the Age of Discovery / closed forever / open.
+        write_barren_rules(args.variant)
         write_submod_metadata(args.variant)
     report(nations, dropped, remap, changed, args.variant)
 
 
-def write_barren_map(path, barren):
+def write_barren_rules(variant):
+    """Scripted trigger for barren locations + game rule + monthly charter check."""
+    rule = scope.VARIANTS[variant]
+    barren_parts = [f'continent = continent:{c}' for c in rule['BARREN'].get('continent', [])]
+    keep = ([f'region = region:{r}' for r in rule['IN_SCOPE'].get('region', [])]
+            + [f'area = area:{a}' for a in rule['IN_SCOPE'].get('area', [])])
+    trig = '\n\t\t'.join(barren_parts)
+    keep_txt = ('\n\tNOT = {\n\t\tOR = {\n\t\t\t' + '\n\t\t\t'.join(keep) + '\n\t\t}\n\t}') if keep else ''
+    write('in_game/common/scripted_triggers/sw_barren.txt', header(f'Barren land of the {variant} submod (location scope).') +
+          f'sw_is_barren_location = {{\n\tOR = {{\n\t\t{trig}\n\t}}{keep_txt}\n}}\n\n'
+          '# Closed per the game rule sw_barren_colonisation (chosen by the host in the game setup)\n'
+          'sw_barren_closed = {\n\tOR = {\n\t\thas_game_rule = sw_barren_closed_forever\n'
+          '\t\tAND = {\n\t\t\thas_game_rule = sw_barren_until_discovery\n'
+          '\t\t\tNOT = { current_age_or_later = { age = age_3_discovery } }\n\t\t}\n\t}\n}\n', bom=True)
+    write('main_menu/common/game_rules/sw_game_rules.txt', header('Game rule: when may the barren half of the world be colonised?') +
+          'sw_barren_colonisation = {\n\tdefault = sw_barren_until_discovery\n'
+          + ''.join(f'\t{s} = {{\n\t\tflag = flavour_rule\n\t}}\n'
+                    for s in ('sw_barren_until_discovery', 'sw_barren_closed_forever', 'sw_barren_open'))
+          + '}\n', bom=True)
+    write('in_game/common/on_action/sw_barren.txt', header('Barren land: colonial charters there are cancelled while closed.') +
+          '# root = country, scope:target = colonial_charter\n'
+          'colonial_charter_monthly_pulse = {\n\ton_actions = { sw_barren_charter_check }\n}\n\n'
+          'sw_barren_charter_check = {\n\teffect = {\n\t\tif = {\n\t\t\tlimit = {\n'
+          '\t\t\t\tsw_barren_closed = yes\n\t\t\t\tscope:target.province_definition = {\n'
+          '\t\t\t\t\tany_location_in_province_definition = { sw_is_barren_location = yes }\n'
+          '\t\t\t\t}\n\t\t\t}\n\t\t\tdestroy_colonial_charter = scope:target\n\t\t}\n\t}\n}\n', bom=True)
+    write('in_game/localization/english/sw_barren_l_english.yml', 'l_english:\n'
+          ' rule_sw_barren_colonisation: "The Empty Half of the World"\n'
+          ' setting_sw_barren_until_discovery: "Closed until the Age of Discovery"\n'
+          ' setting_sw_barren_until_discovery_desc: "One half was lost in the snap. The empty land can be colonised once the [ShowAgeName(\'age_3_discovery\')] begins in 1437."\n'
+          ' setting_sw_barren_closed_forever: "Closed forever"\n'
+          ' setting_sw_barren_closed_forever_desc: "One half was lost in the snap. The empty land can never be colonised."\n'
+          ' setting_sw_barren_open: "Open to colonists from the start"\n'
+          ' setting_sw_barren_open_desc: "One half was lost in the snap. The empty land can be colonised from the start."\n', bom=True)
+    for old in ('in_game/events/sw_barren_events.txt',):  # replaced by the game rule
+        if os.path.exists(os.path.join(OUT, old)):
+            os.remove(os.path.join(OUT, old))
+            print('removed', old)
+
+
+def write_barren_map(path, barren):  # old method (wasteland), kept for reference
     """Override location_templates.txt: barren land becomes wasteland (no pops, uncolonisable)."""
     with open(path, encoding='utf-8-sig') as f:
         text = f.read()
@@ -485,8 +572,13 @@ def write_submod_metadata(variant):
     with open(os.path.join(MOD, '.metadata', 'metadata.json'), encoding='utf-8-sig') as f:
         base_meta = json.load(f)
     path = os.path.join(OUT, '.metadata', 'metadata.json')
-    if os.path.exists(path):
-        return  # keep hand-edited name/description
+    if os.path.exists(path):  # keep hand-edited name/description, only add required keys
+        with open(path, encoding='utf-8-sig') as f:
+            meta = json.load(f)
+        if 'game_custom_data' not in meta:
+            meta['game_custom_data'] = {'replace_paths': []}
+            write('.metadata/metadata.json', json.dumps(meta, indent=2, ensure_ascii=False) + '\n')
+        return
     meta = {
         'name': SUBMOD_DIRS[variant],  # placeholder, player-visible text needs August's approval
         'id': f'shattered_world_{variant}',
@@ -496,6 +588,7 @@ def write_submod_metadata(variant):
         'tags': base_meta.get('tags', []),
         'relationships': [{'rel_type': 'dependency', 'id': base_meta['id'], 'display_name': base_meta['name'],
                            'resource_type': 'mod', 'version': base_meta.get('version', '0.1.0').split('.')[0] + '.*'}],
+        'game_custom_data': {'replace_paths': []},  # the launcher rejects metadata without it
     }
     write('.metadata/metadata.json', json.dumps(meta, indent=2) + '\n')
 
@@ -509,9 +602,61 @@ FORMABLES_LOC_OUT = 'in_game/localization/english/sw_formables_l_english.yml'
 # (vanilla averages: <20 locations ~0.8, 20-100 ~0.75, 100-400 ~0.65, 400+ ~0.6).
 def formable_fraction(n):
     return 0.8 if n < 20 else 0.75 if n < 100 else 0.65 if n < 400 else 0.6
+# August: whoever forms Japan gets the Japanese Imperial Family reform (allowed via has_or_had_tag = JAP,
+# see write_japan_reform)
+JAPAN_FORM_EFFECT = '''\t\tif = {
+\t\t\tlimit = { culture = { has_culture_group = culture_group:japanese_group } }
+\t\t\tif = { limit = { has_reform = government_reform:japanese_clan } remove_reform = government_reform:japanese_clan }
+\t\t\tif = { limit = { has_reform = government_reform:daimyo } remove_reform = government_reform:daimyo }
+\t\t\tif = { limit = { has_reform = government_reform:shogunate } remove_reform = government_reform:shogunate }
+\t\t\tif = {
+\t\t\t\tlimit = { NOT = { has_reform = government_reform:japanese_imperial_family } }
+\t\t\t\tadd_reform = government_reform:japanese_imperial_family
+\t\t\t}
+\t\t}
+'''
+JAPAN_REFORM_OUT = 'in_game/common/government_reforms/sw_japan.txt'
+
+
+# Situations that misfire in the shattered start (August). Same-name copy of the vanilla file with
+# can_start = { always = no }, so they never start; everything else in the file stays vanilla.
+DISABLED_SITUATIONS = ['red_turban_rebellions',  # fired on any player who formed China
+                       'hundred_years_war']  # fired if anyone formed both France and England
+
+
+def write_disabled_situations(vanilla_dir):
+    for name in DISABLED_SITUATIONS:
+        rel = f'in_game/common/situations/{name}.txt'
+        text = open(os.path.join(vanilla_dir, rel), encoding='utf-8-sig').read()
+        m = re.search(r'^\tcan_start = \{', text, flags=re.M)
+        assert m, name
+        i, depth = m.end(), 1
+        while depth:
+            depth += {'{': 1, '}': -1}.get(text[i], 0)
+            i += 1
+        text = text[:m.start()] + '\tcan_start = { always = no } # Shattered World: disabled' + text[i:]
+        write(rel, header(f'Copy of vanilla {rel}, disabled for Shattered World.') + text, bom=True)
+
+
+def write_japan_reform(vanilla_dir):
+    """REPLACE: vanilla japanese_imperial_family, also allowed for whoever formed Japan."""
+    path = os.path.join(vanilla_dir, 'in_game/common/government_reforms/country_specific.txt')
+    text = open(path, encoding='utf-8-sig').read()
+    m = re.search(r'^japanese_imperial_family = \{.*?^\}', text, flags=re.M | re.S)
+    block = m.group(0)
+    assert block.count('has_or_had_tag = YMT') == 1
+    block = block.replace('has_or_had_tag = YMT', 'has_or_had_tag = YMT\n\t\t\thas_or_had_tag = JAP # Shattered World: Japan formers', 1)
+    write(JAPAN_REFORM_OUT, header('Copy of vanilla japanese_imperial_family (government_reforms/country_specific.txt), '
+                                   'also allowed for countries that are or were JAP.') + 'REPLACE:' + block + '\n', bom=True)
+
+
 # Per-formable tweaks (August). exclude: not formable by / while these exist.
 FORMABLE_TWEAKS = {
     'NAP': dict(level=2, exclude=['TWS']),  # Naples is the duchy-tier step; Two Sicilies is the kingdom
+    # vanilla can only form these by event / HRE elector status, which the shattered start never gives
+    'JAP': dict(level=4, effect=JAPAN_FORM_EFFECT),
+    'SAX': dict(level=2, capital='wittenberg', areas=['lower_saxony_area', 'upper_saxony_area'],
+                provinces=['flaming_province']),  # not a 1337 country: land = vanilla SAX formable's
 }
 RANK_LEVEL = {'rank_county': 1, 'rank_duchy': 2, 'rank_kingdom': 3, 'rank_empire': 4}
 GOV_FROM_TEMPLATE = [('republic', 'republic'), ('free_city', 'republic'), ('hansa', 'republic'),
@@ -530,6 +675,9 @@ def vanilla_government(cb):
     return 'monarchy'
 
 
+PROVINCES = {}  # filled in main()
+
+
 def write_formables(vblock, vdefs, loc_class, templates):
     if not os.path.exists(FORMABLES_FILE):
         return
@@ -537,18 +685,25 @@ def write_formables(vblock, vdefs, loc_class, templates):
     tags = [t for t in tags if t]
     out = [header('Formables for 1337 nations that vanilla cannot form. List: tools/formables.txt')]
     for t in tags:
+        tweak = FORMABLE_TWEAKS.get(t, {})
         cb = vblock.get(t)
-        if cb is None:
+        if cb is None and 'capital' in tweak:
+            cb = []
+            cap = tweak['capital']
+            locs = [l for p, d in PROVINCES.items()
+                    if d['area'] in tweak.get('areas', ()) or d['region'] in tweak.get('regions', ())
+                    or p in tweak.get('provinces', ()) for l in d['locations']]
+        elif cb is None:
             print('formable skipped, not in vanilla 1337:', t)
             continue
-        cap = old_capital(cb)
-        locs = [l for k, _, v in cb if isinstance(v, list)
-                and (k.startswith('own_') or k.startswith('control') or k == 'our_cores_conquered_by_others')
-                for l in pdx.values(v)]
+        else:
+            cap = old_capital(cb)
+            locs = [l for k, _, v in cb if isinstance(v, list)
+                    and (k.startswith('own_') or k.startswith('control') or k == 'our_cores_conquered_by_others')
+                    for l in pdx.values(v)]
         locs = [l for l in dict.fromkeys(locs) if loc_class.get(l) != 'barren' and l in templates]
         gov = vanilla_government(cb)
         level = max(2, RANK_LEVEL.get(pdx.get(cb, 'country_rank'), 2))
-        tweak = FORMABLE_TWEAKS.get(t, {})
         level = tweak.get('level', level)
         excl = ''.join(f'\t\tNOT = {{ tag = {x} }}\n\t\tNOT = {{ country_exists = c:{x} }}\n' for x in tweak.get('exclude', ()))
         color = pdx.get(vdefs.get(t, []), 'color')
@@ -557,6 +712,7 @@ def write_formables(vblock, vdefs, loc_class, templates):
         if gov != 'monarchy':
             effect = (f'\t\tif = {{\n\t\t\tlimit = {{ NOT = {{ government_type = government_type:{gov} }} }}\n'
                       f'\t\t\tchange_government_type = government_type:{gov}\n\t\t}}\n')
+        effect += tweak.get('effect', '')
         loc_lines = '\n'.join('\t\t' + ' '.join(locs[i:i + 8]) for i in range(0, len(locs), 8))
         out.append(f'''sw_{t}_f = {{
 \tlevel = {level}
@@ -596,7 +752,7 @@ def write_formables(vblock, vdefs, loc_class, templates):
     names = {'PAP': 'Papal States'}
     loc = ['l_english:']
     for t in tags:
-        if t in vblock:
+        if t in vblock or 'capital' in FORMABLE_TWEAKS.get(t, {}):
             loc.append(f' sw_{t}_f: "{names.get(t, "$" + t + "$")}"')
             loc.append(f' sw_{t}_f_desc: "Once, $' + t + '$ ruled these lands. If we hold its old capital and '
                        f'enough of its old territory, we can restore it."')
@@ -604,6 +760,25 @@ def write_formables(vblock, vdefs, loc_class, templates):
 
 
 TEMPLATE_BLOCKS = {}  # filled in main() from main_menu/setup/templates
+
+
+DISCOVERY_KEYS = ('discovered_regions', 'discovered_areas', 'discovered_provinces', 'discovered_locations')
+
+
+def discovered(block, depth=0, out=None):
+    """All discovered_* entries of a country block, following its includes."""
+    out = {k: {} for k in DISCOVERY_KEYS} if out is None else out
+    if depth > 5:
+        return out
+    for k in DISCOVERY_KEYS:
+        for v in pdx.get_all(block, k):
+            if isinstance(v, list):
+                out[k].update(dict.fromkeys(pdx.values(v)))
+    for i in pdx.get_all(block, 'include'):
+        t = TEMPLATE_BLOCKS.get(pdx.strip_quotes(i))
+        if t is not None:
+            discovered(t, depth + 1, out)
+    return {k: list(v) for k, v in out.items() if v} if depth == 0 else out
 
 
 def tech_level(block, depth=0):
@@ -620,6 +795,37 @@ def tech_level(block, depth=0):
     return '3' if depth == 0 else None
 
 
+RELIGION_SCHOOLS = {}  # religion -> schools a country of it may have (filled in main)
+
+
+def assign_schools(nations, vcountries, vdefs, loc_sub):
+    """Religious school per nation: the old owner's if it had the same religion, else the most common
+    school among vanilla countries of that religion in the same subcontinent (then anywhere)."""
+    from collections import Counter
+    by_sub, by_rel, vschool = defaultdict(Counter), defaultdict(Counter), {}
+    for t, _, cb in vcountries:
+        s = pdx.get(cb, 'religious_school')
+        rel = pdx.get(cb, 'religion') or pdx.get(vdefs.get(t, []), 'religion_definition')
+        vschool[t] = (rel, s)
+        if s:
+            by_sub[(rel, loc_sub.get(old_capital(cb)))][s] += 1
+            by_rel[rel][s] += 1
+    for n in nations:
+        rel, valid = n['religion'], RELIGION_SCHOOLS.get(n['religion'], set())
+        old_rel, old_s = vschool.get(n['old_owner'], (None, None))
+        if old_rel == rel and old_s in valid:
+            n['school'] = old_s
+            continue
+        for c in (by_sub.get((rel, n['subcontinent'])), by_rel.get(rel)):
+            if c:
+                n['school'] = c.most_common(1)[0][0]
+                break
+
+
+START_TAG_OVERRIDES = {'yamashiro_province': 'YMT'}  # province -> vanilla tag it starts as
+START_REFORMS = {'YMT': ['japanese_imperial_family']}  # reforms a nation starts with (August)
+
+
 def build_country(n, vblock):
     old = vblock.get(n['old_owner'], [])
     includes = [pdx.strip_quotes(v) for v in pdx.get_all(old, 'include')]
@@ -630,13 +836,19 @@ def build_country(n, vblock):
          ('religion', '=', n['religion']),
          ('own_control_core', '=', [(l, None, None) for l in n['locations']])]
     b += [('include', '=', f'"{t}"') for t in expl[:1] + [gov]]
-    if pdx.get(old, 'religion', n['religion']) == n['religion'] and pdx.get(old, 'religious_school'):
-        b.append(('religious_school', '=', pdx.get(old, 'religious_school')))
+    if n.get('school'):
+        b.append(('religious_school', '=', n['school']))
+    # inherit the old owner's whole explored map (its own lists + every template it includes)
+    for k, items in discovered(old).items():
+        b.append((k, '=', [(x, None, None) for x in items]))
     # inherit the old owner's starting advances (age 1 advances above this level start unresearched)
     b.append(('starting_technology_level', '=', tech_level(old)))
     # inherit the old owner's societal values (from its templates, then its own government block)
     values = list(societal_values(old).items())
-    b.append(('government', '=', [('type', '=', 'monarchy'), ('ruler', '=', 'random')] + [(k, '=', v) for k, v in values]))
+    gov_block = [('type', '=', 'monarchy'), ('ruler', '=', 'random')] + [(k, '=', v) for k, v in values]
+    if START_REFORMS.get(n['tag']):
+        gov_block.append(('reforms', '=', [(r, None, None) for r in START_REFORMS[n['tag']]]))
+    b.append(('government', '=', gov_block))
     return b
 
 
@@ -672,24 +884,58 @@ MONARCHY_TEMPLATE = re.compile(r'(monarchy|principality|beylik|hafsid_state)')
 SUBJECT_TEMPLATE = re.compile(r'(lordship|earldom|marcher|not_present)')
 
 
+def is_monarchy_template(t):
+    b = TEMPLATE_BLOCKS.get(t)
+    return (b is not None and pdx.get(pdx.get(b, 'government', []) or [], 'type') == 'monarchy'
+            and not SUBJECT_TEMPLATE.search(t))
+
+
 def government_template(n, includes):
     same_religion = n['old_religion'] == n['religion']
+    base = None
     for t in includes if same_religion else []:
-        if not t.startswith('expl_') and MONARCHY_TEMPLATE.search(t) and not SUBJECT_TEMPLATE.search(t):
-            base = t
+        if t.startswith('expl_'):
+            continue
+        for cand in (t, t.replace('_not_present', '')):  # Yuan, Hungary... use the independent version
+            if MONARCHY_TEMPLATE.search(cand) and not SUBJECT_TEMPLATE.search(cand) and cand in TEMPLATES \
+                    or is_monarchy_template(cand):
+                base = cand
+                break
+        if base:
             break
-    else:
-        base = fallback_template(n)
+    base = base or fallback_template(n)
     base = base.replace('_no_coast', '')
     if not n['coastal'] and base + '_no_coast' in TEMPLATES:
         return base + '_no_coast'
     return base if base in TEMPLATES else fallback_template(n)
 
 
+RELIGION_GROUP = {}  # filled in main() from in_game/common/religions
+
+
 def fallback_template(n):
-    if n['continent'] == 'africa' and n['subcontinent'] != 'north_africa':
-        return 'subsaharan_muslim_monarchy' if RELIGION_TEMPLATE.get(n['religion']) == 'muslim_monarchy' else 'subsaharan_monarchy'
-    return RELIGION_TEMPLATE.get(n['religion'], 'eastern_european_monarchy')
+    group = RELIGION_GROUP.get(n['religion'])
+    muslim = group == 'muslim'
+    sub = n['subcontinent']
+    if n['continent'] == 'africa' and sub != 'north_africa':
+        return 'subsaharan_muslim_monarchy' if muslim else 'subsaharan_monarchy'
+    if n['religion'] in RELIGION_TEMPLATE:
+        return RELIGION_TEMPLATE[n['religion']]
+    if sub == 'south_asia':
+        return 'indian_muslim_monarchy' if muslim else 'indian_hindu_monarchy' if group == 'dharmic' else 'india_limited_monarchy'
+    if sub == 'south_east_asia':
+        return 'indonesia_muslim_monarchy_no_mandala' if muslim else 'south_east_asia_monarchy'
+    if sub in ('east_asia', 'central_asia', 'north_asia'):
+        return 'muslim_monarchy' if muslim else 'east_asia_monarchy'
+    if sub == 'north_america':
+        return 'amerindian_advanced_monarchy_not_nahuatl'
+    if sub == 'south_america':
+        return 'andean_monarchy'
+    if sub == 'pacific_islands':
+        return 'polynesian_monarchy'
+    if muslim:
+        return 'muslim_monarchy'
+    return 'eastern_european_monarchy'
 
 
 def report(nations, dropped, remap, changed, variant='base'):

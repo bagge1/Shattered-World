@@ -50,6 +50,35 @@ Rules the generator applies:
 - Everywhere: only land held by a real state in 1337 becomes nations; tribal (pop-type) and
   empty land stays vanilla, and those tribes are kept.
 
+## Variants (built 2026-12-05)
+
+Base mod = whole settled world shattered. Two submods sit next to it in `mod/` and have a
+`dependency` on `shattered_world` in their metadata.json (plus Workshop "Required items"; all
+three go in a Workshop collection). Scopes are `VARIANTS` in `tools/scope.py`.
+
+| Mod | Folder | Nations | Barren |
+|---|---|---|---|
+| Base | Shattered World | 2599 | none |
+| Europe | Shattered World - Europe | 1611 | Asia continent except Anatolia, Levant, Arabia, Crescent, Persia, Khorasan |
+| Asia | Shattered World - Asia | 1661 | Europe continent except the Caucasus (border Urals, Bosporus, Gibraltar) |
+
+- Run `generate.py` (base) first, then `--variant europe` and `--variant asia`. Tags come from
+  the base run (`tools/tags.txt`), so submods add no country definitions or names.
+- Each submod holds only generated files: every setup/1337 file the base overrides (same names,
+  so they replace the base's) plus `in_game/map_data/location_templates.txt`.
+- Barren: land topography becomes the matching `*_wasteland`, and all start data on those
+  locations (pops, buildings, markets, roads, town rights, institutions...) is removed.
+  Wasteland is permanent; a player setting for later colonisation is not possible with this
+  method (colonising is a country modifier, it can't be limited to regions).
+- IOs that lose their leader get their first remaining member as leader, or are removed when
+  empty. Asia mode has no Catholic country in 1337 (Cyprus is in EU5's Europe), so the Catholic
+  Church IO is removed there.
+- New nations inherit their old owner's starting technology level (first-era advances) and
+  societal values, resolved through its setup templates.
+- Formables (57, incl. 14 Asian; Naples is duchy tier and excluded by Two Sicilies), papal
+  state, hidden tithe block, start event sw.1 (+3 ducats/month for 50 years or 600 ducats) and
+  names live in the base only.
+
 ## Next steps
 
 1. Test in game, fix `error.log` issues.

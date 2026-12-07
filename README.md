@@ -5,7 +5,10 @@ starts as an independent monarchy named after the province. The major nations of
 can be reforged through formation decisions.
 
 The repo root is the mod root. Clone it into
-`Documents/Paradox Interactive/Europa Universalis V/mod/Shattered World`.
+`Documents/Paradox Interactive/Europa Universalis V/mod/_dev/Shattered World`, then run
+`mod/_dev/sync.py` (or `sync.bat`), which copies only the game files (`.metadata`, `in_game`,
+`main_menu`) to `mod/Shattered World`, the clean folder the launcher loads and uploads.
+Run it again after every change.
 
 ## Layout
 
@@ -29,7 +32,7 @@ Generated files are committed, so the mod works without running the tools.
 2. Run `python tools/generate.py` (Python 3, no extra packages), then
    `python tools/generate.py --variant europe` and `--variant asia` for the submods
    (written to `../Shattered World - Europe` and `../Shattered World - Asia`).
-3. Check `docs/GENERATED.md` and the game's `error.log`, then commit.
+3. Run `../sync.py`, check `docs/GENERATED.md` and the game's `error.log`, then commit.
 
 Scope (which regions become nations / go barren) is set in `tools/scope.py`.
 Tags are kept stable in `tools/tags.txt`.

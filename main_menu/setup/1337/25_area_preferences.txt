@@ -3,8 +3,257 @@
 
 countries = {
 	countries = {
+		AHI = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		ALY = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		BFR = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		CYP = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		HCI = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		INA = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		SRU = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		TVS = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		ARD = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		ASR = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		BSD = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		DML = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		FAL = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		FMN = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		IHB = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		JSK = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		JUR = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		KHU = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		MKW = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		QOM = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		DMI = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		FMB = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		GRS = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		KAS = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		KZK = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		MOG = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		MRM = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		NZH = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		PRK = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		RZH = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		SKY = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		TPS = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		TRS = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		TVE = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		UGL = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		VLR = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		YAR = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		YRV = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		ZUB = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		MRE = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		AID = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		ASU = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		EJI = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		HIJ = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		HUI = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		IMN = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		LAL = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		MUH = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		NEM = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		NRO = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		SMN = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		TOX = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		WUY = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		BSM = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		DAA = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		GUR = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		GWI = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		KBR = {
+			area_preferences = { generic_conquer_home_region }
+		}
 		LIP = {
 			area_preferences = { generic_conquer_home_region }
+		}
+		SGH = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		TEN = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		TFK = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		TMK = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		YAT = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		ANN = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		BFN = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		CLR = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		CNN = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		DCI = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		FMA = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		GLS = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		IMA = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		IVG = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		KEE = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		KID = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		MCM = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		MYO = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		OIL = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		ORD = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		OSS = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		THO = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		TRY = {
+			area_preferences = { generic_conquer_home_region }
+		}
+		TNG = {
+			area_preferences = { taungoo_conquest }
+		}
+		BPR = {
+			area_preferences = { taungoo_conquest }
 		}
 	}
 }

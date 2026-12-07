@@ -58,3 +58,21 @@ TNK
 SUN
 AHO
 MLB
+# Missed in the world-wide check (2026-12-06): vanilla forms these only by event / HRE
+JAP
+SAX
+# Large 1337 states outside Europe with no formable (2026-12-06)
+CHG
+JAL
+YEM
+OMA
+ORM
+INJ
+ERE
+KRT
+TMB
+AJU
+VTN
+PIN
+MAB
+DBD

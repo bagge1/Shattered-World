@@ -5,8 +5,8 @@ international_organization_manager = {
 	add_international_organization = {
 		type = catholic_church
 		creation_date = 33.1.1
-		members = { AVI }
-		leader = AVI
+		members = { ORA }
+		leader = ORA
 		laws = {
 			limited_indulgences
 			ultramontanism
@@ -90,7 +90,7 @@ international_organization_manager = {
 		type = shinto
 		creation_date = 539.12.5
 		members = {
-			YMH
+			YMT
 			YMO
 			SMT
 			AWB
@@ -155,13 +155,13 @@ international_organization_manager = {
 	add_international_organization = {
 		type = guelphs_io
 		creation_date = 1125.5.23
-		members = { LAO AVI BOO PEU FLR ALD FEA TIN SLU MOV RMA MCE ARE GRO SIN URN MOF }
+		members = { LAO ORA BLG CDC FLO TTN FEA PIE SAL ABA CES ANC COT PTG SIN GUB ATI }
 		leader = LAO
 	}
 	add_international_organization = {
 		type = ghibellines_io
 		creation_date = 1125.5.23
-		members = { MIA PIB PVI VEO URN LEV MOF SLU PMA LUA RMA MUB MTU MCE TIC PUT PAU }
+		members = { MIA VLT PAV VEO GUB LEV ATI SAL PAR LUC CES MUB MTU ANC LCA CRR PAD }
 		leader = MIA
 	}
 	add_international_organization = {
@@ -178,43 +178,43 @@ international_organization_manager = {
 			NOP
 			LOK
 			SMK
-			BEY
+			FMB
 			MOC
-			VLA
-			UGI
-			SUZ
-			TOP
+			VLR
+			UGL
+			YRV
+			TPS
 			BOZ
-			YAA
+			YAR
 			ROO
-			TVR
-			KHI
-			ZUS
-			ZVE
+			TVE
+			KAS
+			ZUB
+			DMI
 			GAI
-			RZE
+			RZH
 			VYZ
-			TUK
+			TRB
 			BYN
 			CRV
-			STB
-			NOS
+			STS
+			NVS
 			NVI
 			KRH
-			KZE
-			TAW
+			KZK
+			TRS
 			RYZ
-			PRB
-			SRD
-			NIN
-			GOO
-			MUM
+			PRK
+			SKY
+			NZH
+			GRS
+			MRM
 			KOM
-			MGA
-			SUV
+			MOG
+			SSI
 			BRP
-			BLV
-			OHE
+			SRC
+			HSC
 			IAI
 			LVI
 			KYI
@@ -225,7 +225,7 @@ international_organization_manager = {
 			MST
 			NVO
 			ORS
-			GOH
+			FEO
 		}
 		variables = {
 			religion = religion:orthodox
@@ -268,7 +268,7 @@ international_organization_manager = {
 	add_international_organization = {
 		type = autocephalous_patriarchate
 		creation_date = 1010.1.1
-		members = { KAT SAS TMA TAP NOC SIM }
+		members = { KAT SAS HTY TAP NOC DZK }
 		variables = {
 			religion = religion:orthodox
 			seat = location:tbilisi
@@ -312,7 +312,7 @@ international_organization_manager = {
 	add_international_organization = {
 		type = autocephalous_patriarchate
 		creation_date = 301.1.1
-		members = { YER KHY KAE SYI SID }
+		members = { ARM DML KCN SYI SID }
 		variables = {
 			religion = religion:miaphysite
 			seat = location:sis
@@ -433,7 +433,7 @@ international_organization_manager = {
 	add_international_organization = {
 		type = sect
 		creation_date = 1.1.1
-		members = { TGL HWJ }
+		members = { TGL SSG }
 		laws = { confucianism_policy }
 		icon = confucianism
 		variables = {
@@ -696,7 +696,7 @@ international_organization_manager = {
 		type = sect
 		creation_date = 1.1.1
 		icon = pure_land_school
-		members = { TGL HWJ }
+		members = { TGL SSG }
 		laws = { pure_land_school_policy }
 		variables = {
 			sect_favor = 70
@@ -1919,7 +1919,7 @@ international_organization_manager = {
 		type = sect
 		creation_date = 821.1.1
 		icon = azhaliism
-		members = { DAC YOA HEQ }
+		members = { DAC YAN HQG }
 		laws = { azhaliism_policy vajrayana_policy }
 		variables = {
 			sect_favor = 40
@@ -1931,7 +1931,7 @@ international_organization_manager = {
 		type = sect
 		creation_date = 1.1.1
 		icon = musok
-		members = { KEO TME HWJ }
+		members = { KEO TMN SSG }
 		laws = { musok_policy }
 		variables = {
 			sect_favor = 40
@@ -1943,7 +1943,7 @@ international_organization_manager = {
 		type = sect
 		creation_date = 1.1.1
 		icon = mulasarvastivada
-		members = { LEJ BUQ RIA UPJ OGN KGL SMQ PHA MUX PAF }
+		members = { LEJ BUS INR UPJ OGN MNA PGS PHA MUX PNI }
 		laws = { mulasarvastivada_policy vajrayana_policy }
 		variables = {
 			sect_favor = 50
@@ -1954,7 +1954,7 @@ international_organization_manager = {
 	add_international_organization = {
 		type = sect
 		creation_date = 1.1.1
-		members = { DED }
+		members = { DRG }
 		laws = { nyigma_policy mulasarvastivada_policy vajrayana_policy }
 		variables = {
 			sect_favor = 50
@@ -1965,7 +1965,7 @@ international_organization_manager = {
 	add_international_organization = {
 		type = sect
 		creation_date = 1030.1.1
-		members = { UEG PUD LDK }
+		members = { UEG PUR LDK }
 		laws = { kadam_policy mulasarvastivada_policy vajrayana_policy }
 		variables = {
 			sect_favor = 50
@@ -1976,7 +1976,7 @@ international_organization_manager = {
 	add_international_organization = {
 		type = sect
 		creation_date = 1050.1.1
-		members = { ZAS NNC WSN SKM PUI }
+		members = { ZNK NNC WSN SKK DOG }
 		laws = { kagyu_policy mulasarvastivada_policy vajrayana_policy }
 		variables = {
 			sect_favor = 70
@@ -1987,7 +1987,7 @@ international_organization_manager = {
 	add_international_organization = {
 		type = sect
 		creation_date = 1073.1.1
-		members = { LHA SNB GGE MGY LIW YNA EAD PYU TEW GNO NYR LJI GYL DRT }
+		members = { LHA SNB GGE MGG LIW YNA KTU PYU TEW GNO NYA GYT GYE DRT }
 		laws = { sakya_policy mulasarvastivada_policy vajrayana_policy }
 		variables = {
 			sect_favor = 80
@@ -1998,7 +1998,7 @@ international_organization_manager = {
 	add_international_organization = {
 		type = sect
 		creation_date = 1120.1.1
-		members = { GOC AMF SGP MZH TZA HZO }
+		members = { GOC AMF SNP MZH KHG HEZ }
 		laws = { jonang_policy mulasarvastivada_policy vajrayana_policy }
 		variables = {
 			sect_favor = 50
@@ -2010,7 +2010,7 @@ international_organization_manager = {
 		type = sect
 		creation_date = 1.1.1
 		icon = mahavihara
-		members = { PHI MRO NHE TNM }
+		members = { PHI MRO NHE TSM }
 		laws = { mahavihara_policy }
 		variables = {
 			sect_favor = 70
@@ -2023,7 +2023,7 @@ international_organization_manager = {
 		type = sect
 		creation_date = 1.1.1
 		icon = burmese_buddhism
-		members = { PYA SGG TNJ PYY }
+		members = { PYA SGG TNG BPR }
 		laws = { burmese_buddhism_policy vajrayana_policy }
 		variables = {
 			sect_favor = 60
@@ -2035,7 +2035,7 @@ international_organization_manager = {
 		type = sect
 		creation_date = 1.1.1
 		icon = lankavong
-		members = { SKB MGS CEJ DDI CNM AYH TMM SPH CGR PHB PHT }
+		members = { SKB MGS CEJ DDI CNM ADH TMM SPN CGR PUA PTC }
 		laws = { lankavong_policy }
 		variables = {
 			sect_favor = 50
@@ -2062,46 +2062,46 @@ international_organization_manager = {
 			BSU
 			MHE
 			RAC
-			GRH
-			KMO
-			TDA
+			GWL
+			KMN
+			SMV
 			KPI
-			SYS
-			SRX
-			JAI
-			JAS
-			DHN
+			YDR
+			JNG
+			JSL
+			JHI
+			KLI
 			DKS
-			RAI
-			MYU
+			BNA
+			MJU
 			JAA
-			KCR
-			TPU
+			DIM
+			TWI
 			SDY
-			MEY
-			AAH
+			LUR
+			UJJ
 			DRB
-			LWH
-			KNF
-			LWK
-			KDN
-			PZH
-			KTD
-			VEA
-			BTR
-			KLJ
-			BGC
+			DTI
+			SKT
+			CDD
+			ZMR
+			KLT
+			PDU
+			VND
+			BST
+			JPO
+			BGL
 			CDA
-			UEV
-			VAG
-			MWR
-			GIB
+			BGR
+			DGR
+			MEW
+			GWA
 			LED
 			UEU
-			BHK
-			MRL
-			ORG
-			HUJ
+			MAU
+			MRW
+			PLA
+			HNZ
 		}
 		laws = { vaishnavism }
 		icon = vaishnavism
@@ -2114,47 +2114,47 @@ international_organization_manager = {
 			TWU
 			KWL
 			KUP
-			TLU
+			ALU
 			RAJ
-			KNP
+			GOA
 			JFF
-			KMR
+			KSH
 			JOH
-			TDA
-			PNU
+			SMV
+			TNK
 			KMD
 			KGD
-			BHK
+			MAU
 			GHM
-			ORG
-			PUI
+			PLA
+			DOG
 			KEQ
-			PAK
+			MNJ
 			SKD
 			UEM
-			LRM
-			SBS
+			KKG
+			SMB
 			LWI
-			SBO
-			LRK
-			UEK
-			SLQ
-			CNY
-			KGL
-			AUA
-			ZMB
-			KDN
+			SBG
+			SGU
+			SBU
+			KML
+			BOL
+			MNA
+			BTU
+			SML
+			ZMR
 			WRA
-			GCO
+			RCH
 			GDR
 			REW
-			LAF
-			MRL
-			JAS
-			KEJ
-			KLJ
-			CIB
-			KNF
+			RJI
+			MRW
+			JHI
+			KJA
+			JPO
+			CTR
+			SKT
 		}
 		laws = { shaivism }
 		icon = shaivism
@@ -2162,14 +2162,14 @@ international_organization_manager = {
 	add_international_organization = {
 		type = hindu_branch
 		creation_date = 1.1.1
-		members = { KTC JAS KLJ AAH PLM SSV JHA KKS GHI HAV HDO PUI KNF }
+		members = { KTC JHI JPO UJJ PLM IDR JLW KKS PLT BHD HAD DOG SKT }
 		laws = { shaktism }
 		icon = shaktism
 	}
 	add_international_organization = {
 		type = hindu_branch
 		creation_date = 1.1.1
-		members = { BLX SMW }
+		members = { BLI BIM }
 		laws = { smartism }
 		icon = smartism
 	}

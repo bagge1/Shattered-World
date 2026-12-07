@@ -3,6 +3,92 @@
 
 countries = {
 	countries = {
-
+		KNI = {
+			ai_personality = ai_cautious
+		}
+		FLO = {
+			ai_personality = ai_friendly
+		}
+		MYO = {
+			ai_personality = ai_aggressive
+		}
+		BFN = {
+			ai_personality = ai_aggressive
+		}
+		THO = {
+			ai_personality = ai_aggressive
+		}
+		DCI = {
+			ai_personality = ai_aggressive
+		}
+		IMA = {
+			ai_personality = ai_aggressive
+		}
+		MCM = {
+			ai_personality = ai_expansionist
+		}
+		TRY = {
+			ai_personality = ai_defensive
+		}
+		IVG = {
+			ai_personality = ai_defensive
+		}
+		FMA = {
+			ai_personality = ai_defensive
+		}
+		CNN = {
+			ai_personality = ai_defensive
+		}
+		ANN = {
+			ai_personality = ai_defensive
+		}
+		OSS = {
+			ai_personality = ai_defensive
+		}
+		KEE = {
+			ai_personality = ai_cautious
+		}
+		ORD = {
+			ai_personality = ai_cautious
+		}
+		GLS = {
+			ai_personality = ai_opportunistic
+		}
+		CLR = {
+			ai_personality = ai_opportunistic
+		}
+		OIL = {
+			ai_personality = ai_balanced
+		}
+		KID = {
+			ai_personality = ai_balanced
+		}
+		DEN = {
+			ai_personality = ai_expansionist
+		}
+		DHM = {
+			ai_personality = ai_defensive
+		}
+		BRO = {
+			ai_personality = ai_defensive
+		}
+		EWY = {
+			ai_personality = ai_defensive
+		}
+		MNN = {
+			ai_personality = ai_cautious
+		}
+		POS = {
+			ai_personality = ai_cautious
+		}
+		GMG = {
+			ai_personality = ai_opportunistic
+		}
+		ORK = {
+			ai_personality = ai_isolationist
+		}
+		CMS = {
+			ai_personality = ai_balanced
+		}
 	}
 }

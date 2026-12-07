@@ -2222,3 +2222,678 @@ sw_MLB_f = {
 	form_effect = {
 	}
 }
+
+sw_JAP_f = {
+	level = 4
+	required_locations_fraction = 0.65
+	rule = historical
+
+	potential = {
+		NOT = { tag = JAP }
+		NOT = { country_exists = c:JAP }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:kyoto
+			any_subject = { owns = location:kyoto }
+		}
+	}
+
+	name = JAP
+	flag = JAP
+	adjective = JAP_ADJ
+	tag = JAP
+	color = map_JAP
+
+	# JAP's land in 1337
+	locations = {
+		inaka hanawa hiraka_aomori shimokita kamikita nukanobu kazuno kuji
+		iwate shimohei kitahei kamihei shiwa hienuki esashi waga
+		isawa iwai kesen motoyoshi oshika tome kurihara kami
+		kurokawa miyagi natori hiyama hinai akita toshima yamamoto
+		yuri kamiura yuza murayama tagawa kitamogami minamimogami nishiokitama
+		higashiokitama uda_mutsu katta namekata shineha naraha iwaki kikuta
+		takano shirakawa tamura date_loc shinobu adachi yama_jap kawanuma
+		oonuma kitaaizu minamiaizu iwase asaka iwafune nutari nishikanbara
+		higashikanbara koshi kariwa minamiuonuma kitauonuma higashikubiki nishikubiki kamo
+		sawata niikawa nei tonami imizu noto_jap fugeshi suzu
+		kaga nomi sakai_echizen nakaoono imadate nyuu tsuruga onyuu
+		nasu shioya kawachi haga tsuga ashikaga_loc tone seta
+		nitta gunma usui kanra agatsuma saku takai minochi
+		sarashina azumi chiisagata suwa tsukama kiso kamiina shimoina
+		yoshiki kamioono mashita ena minokamo gujou mugi toki
+		katagata ikeda fuwa_mino azai echi gamou kouka kurita
+		takashima taga kuji_kanto naka ibaraki kashima niihari tsukuba
+		katori chiba katsushika souma musa isumi awa makuda
+		ichihara saitama adachi_kanto toshima_kanto tachibana tama chichibu hiki
+		hanzawa kamakura ashigara aikou tsuru yamanashi yatsushiro koma_kai
+		tagata kamo_izu suntou fuji ihara abe shida kitou
+		shuuchi toyoda fuchi hoi shitara kamo_mikawa hekikai aichi
+		niwa nakajima mie suzuka ichishi watarai taki shima
+		kitamuro iga yoshino takaichi nara kuse kyoto izumi
+		osaka kawabe muko kuwada funai ikaruga hikami kasa
+		yosa keta_tajima yabu futakata houmi takakusa kume_houki aimi
+		hino ou oki izumo iishi nita nima oochi
+		naka_iwami mino kanoashi akashi taka shikama akou shisou
+		wake joutou tsudaka kume mashima tomata aita asakuchi
+		katou_bicchuu kaya aka ashida sera miyoshi eso nuka
+		kameshi toyota saeki yamagata takata aki kuga kumage
+		tsuno saba yoshiki_suou asa toyoura ootsu abu higashimuro
+		minamimuro nishimuro hidaka kaisou naga mitoyo aya miki
+		awaji nakata awa_shikoku naka_shikoku kaifu mima miyoshi_shikoku nii
+		ochi iyo ukena kita_shikoku uwa aki_shikoku kami_shikoku nagaoka
+		tosa agawa takaoka hata kamiagata shimoagata onga mikasa
+		asakura hakata saga higashimatsuura kishima takaki nishisonogi higashisonogi
+		nishimatsuura minamimatsuura mii kamitsuma nakatsu mike usa kunisaki
+		hayami ooita amabe oono_bungo naoiri kusu hita aso
+		koushi tamana akita_kumamoto mashiki yatsushiro_higo amakusa kuma ashikita
+		higashiusuki nishiusuki koyu naka_hyuuga nishimorokata kitamorokata miyazaki minamimorokata
+		soo kimotsuki oosumi kuwabara hishikari gomu kumage_oosumi satsuma
+		kagoshima ibusuki izumi_satsuma
+	}
+
+	form_effect = {
+		if = {
+			limit = { culture = { has_culture_group = culture_group:japanese_group } }
+			if = { limit = { has_reform = government_reform:japanese_clan } remove_reform = government_reform:japanese_clan }
+			if = { limit = { has_reform = government_reform:daimyo } remove_reform = government_reform:daimyo }
+			if = { limit = { has_reform = government_reform:shogunate } remove_reform = government_reform:shogunate }
+			if = {
+				limit = { NOT = { has_reform = government_reform:japanese_imperial_family } }
+				add_reform = government_reform:japanese_imperial_family
+			}
+		}
+	}
+}
+
+sw_SAX_f = {
+	level = 2
+	required_locations_fraction = 0.65
+	rule = historical
+
+	potential = {
+		NOT = { tag = SAX }
+		NOT = { country_exists = c:SAX }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:wittenberg
+			any_subject = { owns = location:wittenberg }
+		}
+	}
+
+	name = SAX
+	flag = SAX
+	adjective = SAX_ADJ
+	tag = SAX
+
+	# SAX's land in 1337
+	locations = {
+		juterbog schweinitz zerbst wittenberg belzig bitterfeld harburg stade
+		hamburg neuhaus ritzebuttel bremervorde hildesheim hanover burgdorf buckeburg
+		hamelin neustadt_am_rubenberge brunswick wolfenbuttel helmstedt gifhorn meinersen holzminden
+		gottingen einbeck hofgeismar muhlhausen duderstadt dannenberg luneburg uelzen
+		winsen soltau winsen_aller isenhagen ebstorf luchow celle fallingbostel
+		verden zeven achim nordhausen sangerhausen goslar alfeld blankenburg
+		gandersheim herzberg ballenstedt wernigerode magdeburg bernburg calbe halberstadt
+		quedlinburg burg jerichow gorlitz bautzen zittau hoyerswerda rothenburg_oberlausitz
+		marienstern meissen dresden pirna liebenwerda torgau annaburg glauchau
+		zwickau chemnitz freiberg sayda leipzig grimma rochlitz wurzen
+		altenburg delitzsch plauen gera schleiz hof erfurt eisenberg
+		weimar apolda arnstadt langensalza sondershausen saalfeld hildburghausen schmalkalden
+		eisenach meiningen gotha ohrdruf schleusingen halle_an_der_saale naumburg weissenfels
+		freyburg beichlingen merseburg eisleben
+	}
+
+	form_effect = {
+	}
+}
+
+sw_CHG_f = {
+	level = 3
+	required_locations_fraction = 0.65
+	rule = historical
+
+	potential = {
+		NOT = { tag = CHG }
+		NOT = { country_exists = c:CHG }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:almaliq
+			any_subject = { owns = location:almaliq }
+		}
+	}
+
+	name = CHG
+	flag = CHG
+	adjective = CHG_ADJ
+	tag = CHG
+	color = map_CHG
+
+	# CHG's land in 1337
+	locations = {
+		urumqi manas tamdy akkesene baba_ata nurlykent saudakent shavgar
+		sholakkorgan almaty boyauli karakastek karamergen kargaly kurty shengeldy
+		talkhir balasagun dzhul harandzuvan kysmyci nuzket sargau soltobe
+		charyn chundzha kegen lavar shelek barskoon balykchy kochkor
+		san_tash dungene lepsy sagabuyen tekeli merki aspara khantau
+		kulan sretenskoe tasuktul tolekskoe talas dzhulsub sarvaslyk tekabket
+		yangi zherkorgan akhsikath asht karasuu kasan kerben pop_fargana
+		andijan arslanbob gulcha jalalabad_fergana uzkand chach almalik_chach altyntobe
+		bogiston burchmullo fanakat nuket fergana marghinan osh quva
+		rishton isbijab arsubaniket badam karabulak kazatlyk shymkent koshoy_korgon
+		cholok_kaiyn chon_naryn jumgal ketmen_tobe naryn otrar artyk_ata kyr_uzkand
+		mardankuyik sutkent zemukh zhaushikumtobe turkestan aktas_kystagy baydibek_ata ikan
+		karnak sawran shilik almaliq gulja narat nilka tokkuztara
+		bortala jing kuytun urghtbulaq usu_xinjiang yangjibaliq kutubi ulan_us
+		qanbalik hoboksar gonganbao utbulaq zhekdeliq targabatay dahra_sasykkol emin
+		ilanbalyk koktuma toli ilibalyk koktal kayalyk tansyk
+	}
+
+	form_effect = {
+		if = {
+			limit = { NOT = { government_type = government_type:steppe_horde } }
+			change_government_type = government_type:steppe_horde
+		}
+	}
+}
+
+sw_JAL_f = {
+	level = 3
+	required_locations_fraction = 0.65
+	rule = historical
+
+	potential = {
+		NOT = { tag = JAL }
+		NOT = { country_exists = c:JAL }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:baghdad
+			any_subject = { owns = location:baghdad }
+		}
+	}
+
+	name = JAL
+	flag = JAL
+	adjective = JAL_ADJ
+	tag = JAL
+	color = map_jalayirids
+
+	# JAL's land in 1337
+	locations = {
+		baghdad balad_ruz baqubah khalis khanaqin mandali samarra ar_rabb
+		tikrit ukbara al_sinn eyvan tabriz heris maragheh sarab
+		tufarqan ganja barda beylagan lemberan gardman shamkir mughan
+		baciravan bilasuvar germi salyan varsan ahar aslanduz kaleybar
+		khiyav mardanaqom qahqaheh hadishahr marand urmia khameneh salmas
+		santeh takht_e_soleyman miyaneh aghkand zanjan mahneshan sarcham sojas
+		bijar bashqurtaran dehgolan divandarreh ghorveh sohrevard yasukand goroz
+		shusha julfa nakhchivan rahba anah abu_kemal haditha al_anbar
+		hit ayn_tamr karbala kufa al_udayb qadisiyyah dayr_aqul badra
+		ilam wasit abdanan al_tib arkvaz bakusaya dehloran meymeh
+		basra abadan abdas al_madar al_qatr zuwayr an_nil nasiriyah
+		numaniyyah rusafa khalafabad machul quban ahvaz dowraq hamidiyeh
+		hoveyzeh mosharahat muhammerah kazimah hillah samawa suq_al_shuyukh
+	}
+
+	form_effect = {
+		if = {
+			limit = { NOT = { government_type = government_type:steppe_horde } }
+			change_government_type = government_type:steppe_horde
+		}
+	}
+}
+
+sw_YEM_f = {
+	level = 3
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = YEM }
+		NOT = { country_exists = c:YEM }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:zabid
+			any_subject = { owns = location:zabid }
+		}
+	}
+
+	name = YEM
+	flag = YEM
+	adjective = YEM_ADJ
+	tag = YEM
+	color = color_culture_yemeni
+
+	# YEM's land in 1337
+	locations = {
+		zabid al_ghulayfiqah as_salafiyah mikhlaf_al_hubishiyah mudhaykirah adan al_arah al_mafalis
+		lahj zinjibar birali al_mukalla al_shihr azzan balhaf habban
+		hajar ahwar al_qara jurrah lawdar shuqra shibam al_khuraybah
+		arrayda dha_sohis huraydah khayrij rakhyah sayun tarim al_hirda
+		hajjah harad_asir khamir shaharah hudaida al_luhayyah as_salif hutayb
+		kawkaban ibb dhafar juban musaymir yahr jazan al_haqu
+		al_khosuf farasan sabt_bani_bishr sabya marib baraqish dhamar harib
+		radaa sana_yemen thula shabwa al_bayda_yemen bayhan markha nisab
+		taizz al_mandab al_mukha hays mawza dhufar hadibu qulensya
+		khalfut mirbat qishn raysut
+	}
+
+	form_effect = {
+	}
+}
+
+sw_OMA_f = {
+	level = 2
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = OMA }
+		NOT = { country_exists = c:OMA }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:nizwa
+			any_subject = { owns = location:nizwa }
+		}
+	}
+
+	name = OMA
+	flag = OMA
+	adjective = OMA_ADJ
+	tag = OMA
+	color = map_omani
+
+	# OMA's land in 1337
+	locations = {
+		nizwa bahla ibra ibri izki sinaw yanqul masqat
+		al_kamil_wal_wafi as_sib jalan_buani_buali masirah qalhat sur suhar al_khaburah
+		nakhal rustaq saham khor_fakkan shinas
+	}
+
+	form_effect = {
+	}
+}
+
+sw_ORM_f = {
+	level = 2
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = ORM }
+		NOT = { country_exists = c:ORM }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:hormuz
+			any_subject = { owns = location:hormuz }
+		}
+	}
+
+	name = ORM
+	flag = ORM
+	adjective = ORM_ADJ
+	tag = ORM
+	color = map_ORM
+
+	# ORM's land in 1337
+	locations = {
+		hormuz gamrun bandar_charak bandar_khamir bandar_lengeh kish minab manujan
+		nowdezh rudkhaneh shaqrud senderk sirik julfar al_dhaid khor_fakkan
+		shinas machul abu_dhabi al_ayn dubai sharjah masqat al_kamil_wal_wafi
+		as_sib jalan_buani_buali masirah qalhat sur suhar al_khaburah nakhal
+		rustaq saham manama sayhat
+	}
+
+	form_effect = {
+	}
+}
+
+sw_INJ_f = {
+	level = 2
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = INJ }
+		NOT = { country_exists = c:INJ }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:shiraz
+			any_subject = { owns = location:shiraz }
+		}
+	}
+
+	name = INJ
+	flag = INJ
+	adjective = INJ_ADJ
+	tag = INJ
+	color = map_INJ
+
+	# INJ's land in 1337
+	locations = {
+		shiraz abadeh_tashk kherameh sarvestan zarqan firuzabad bandar_deyr dehram
+		kalameh khormoj riz kazerun borazjan reyshahr farashband sar_mashhad
+		qala_safid bandar_deylam bandar_rig basht jannaba nurabad deh_kord borujen
+		samiram sisakht vanak yasuj istakhr aspas beyza qaryat_al_bidh
+		saadatshahr shahr_meyan qumisha karkevand ramsheh sohrfiruzan yangabad yazdikhwast
+		isfahan dehagh dowlatabad komshecheh murcheh_khvort tudeshk kavar ardestan
+		natanz abadeh eqlid
+	}
+
+	form_effect = {
+	}
+}
+
+sw_ERE_f = {
+	level = 2
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = ERE }
+		NOT = { country_exists = c:ERE }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:sivas
+			any_subject = { owns = location:sivas }
+		}
+	}
+
+	name = ERE
+	flag = ERE
+	adjective = ERE_ADJ
+	tag = ERE
+	color = map_eretnids
+
+	# ERE's land in 1337
+	locations = {
+		akdagmadeni aydincik koyulhisar sulusaray tokat zile bozok baliseyh
+		candir dinek_keskin sorgun corum huseyinabad sungurlu divrigi arapgir
+		egin arguvan kayseri bogazliyan comana_cil develi tomarza hacibektas
+		urgup sivas darende dasmenda deliktash gemerek gurun hafik
+		sarkisla zara erzincan ilic kelkit kemah sebinkarahisar siran
+		yahyali malatya amasya
+	}
+
+	form_effect = {
+	}
+}
+
+sw_KRT_f = {
+	level = 2
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = KRT }
+		NOT = { country_exists = c:KRT }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:herat
+			any_subject = { owns = location:herat }
+		}
+	}
+
+	name = KRT
+	flag = KRT
+	adjective = KRT_ADJ
+	tag = KRT
+	color = map_KRT
+
+	# KRT's land in 1337
+	locations = {
+		herat awbeh chishti_sarif firozkoh karokh pushang tulak azghand
+		mahvelat roshtkhar zaveh turaythith kashmar bakharz fariman mashhad_rizeh
+		marv_al_rudh ghormach jawand kusk kusk_kohneh qala_kohistan qala_naw qasr_ahnaf
+		barkdiz pandjih adraskan azab firuzkuh_afghanistan khaysar shindand torbat_e_jam
+		salehabad
+	}
+
+	form_effect = {
+	}
+}
+
+sw_TMB_f = {
+	level = 2
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = TMB }
+		NOT = { country_exists = c:TMB }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:timbuktu
+			any_subject = { owns = location:timbuktu }
+		}
+	}
+
+	name = TMB
+	flag = TMB
+	adjective = TMB_ADJ
+	tag = TMB
+	color = map_timbuktu
+
+	# TMB's land in 1337
+	locations = {
+		timbuktu kabara goundam gourma_rharous tindirma taghaza taoudenni araouane
+		douentza bore ngouma arlal bambara_maounde safare dogo soumpi
+		korientze ras_el_ma gargando macina niono sokolo dia tenenkou
+		sanga kare djenne san sanekuy bai kanibonzon
+	}
+
+	form_effect = {
+	}
+}
+
+sw_AJU_f = {
+	level = 3
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = AJU }
+		NOT = { country_exists = c:AJU }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:merca
+			any_subject = { owns = location:merca }
+		}
+	}
+
+	name = AJU
+	flag = AJU
+	adjective = AJU_ADJ
+	tag = AJU
+	color = map_ajuran
+
+	# AJU's land in 1337
+	locations = {
+		hobyo harardhere mareeg warsheikh barawa haranka merca qoryooley
+		kelafo el_dhere kismayo afmadow bardera buale garbahare jilib
+		luuq rasini dusmareb ceeldheer el_buur baidoa beledweyne buur_hakaba
+		buur_heybe hudur jowhar maxaas
+	}
+
+	form_effect = {
+	}
+}
+
+sw_VTN_f = {
+	level = 2
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = VTN }
+		NOT = { country_exists = c:VTN }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:vientiane
+			any_subject = { owns = location:vientiane }
+		}
+	}
+
+	name = VTN
+	flag = VTN
+	adjective = VTN_ADJ
+	tag = VTN
+	color = map_VTN
+
+	# VTN's land in 1337
+	locations = {
+		vientiane phon_hong loei chiang_khan dan_sai nong_khay udon_thani nong_bua_lamphu
+		phu_wiang kham_muang khon_kaen mueng_fa_daet muang_nakhon kut_ling muang_nong_han_luang mukdahan
+		pak_huei_lang that_phanom muang_phuan bolikham thoulakhom thakhek keutkeut khamkeut
+		ngoc_ma muang_khemarat yasothon roi_et chaiyaphum kaset_sombun khon_san mancha_khiri
+	}
+
+	form_effect = {
+	}
+}
+
+sw_PIN_f = {
+	level = 3
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = PIN }
+		NOT = { country_exists = c:PIN }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:pinya
+			any_subject = { owns = location:pinya }
+		}
+	}
+
+	name = PIN
+	flag = PIN
+	adjective = PIN_ADJ
+	tag = PIN
+	color = map_PIN
+
+	# PIN's land in 1337
+	locations = {
+		pinya htilin kanna kyaukse laungshe lewe magway mindon
+		mingin myede ngape nwamethin nyaungyan pagan pakokku pindale
+		pinle pyinmana sagu salay salin saw talok taungdwingyi
+		thayet wetwin
+	}
+
+	form_effect = {
+	}
+}
+
+sw_MAB_f = {
+	level = 3
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = MAB }
+		NOT = { country_exists = c:MAB }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:madurai
+			any_subject = { owns = location:madurai }
+		}
+	}
+
+	name = MAB
+	flag = MAB
+	adjective = MAB_ADJ
+	tag = MAB
+	color = map_mabar
+
+	# MAB's land in 1337
+	locations = {
+		madurai ramesvaram vembar kayattar pattukkottai sankaranayinarkoil aruppukkottai batlagundu
+		dindigul kambam thondi virudhunagar devakottai nagapattinam puddokothai tiruccirapalli
+		thanjavur srirangam pennadam jayankondam karaikal parangipettai pondicherry perambalur
+		tirukoilur kallakurichi
+	}
+
+	form_effect = {
+	}
+}
+
+sw_DBD_f = {
+	level = 2
+	required_locations_fraction = 0.75
+	rule = historical
+
+	potential = {
+		NOT = { tag = DBD }
+		NOT = { country_exists = c:DBD }
+	}
+
+	# 1337 capital, held by you or one of your subjects
+	allow = {
+		OR = {
+			owns = location:kurunegala
+			any_subject = { owns = location:kurunegala }
+		}
+	}
+
+	name = DBD
+	flag = DBD
+	adjective = DBD_ADJ
+	tag = DBD
+	color = map_dambadeniya
+
+	# DBD's land in 1337
+	locations = {
+		yapavu anuradhapura salavata kurunegala polonnaruva madakalapu hatthigiripura kotte
+		negombo sitavaka galle hambantota badulla devanagara digavapi tissamaharama
+		kandy gampola ratnapura_LKA trincomalee medawachchiya jaffna mullaitivu mahatittha
+		vavuniya
+	}
+
+	form_effect = {
+	}
+}

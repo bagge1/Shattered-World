@@ -4315,7 +4315,7 @@ building_manager = {
 		location = oreshek
 	}
 	castle = {
-		tag = SOV
+		tag = RIG
 		level = 1
 		location = riga
 	}
@@ -4335,42 +4335,42 @@ building_manager = {
 		location = parnu
 	}
 	order_headquarters = {
-		tag = UPS
+		tag = PMS
 		level = 1
 		location = malbork
 	}
 	order_headquarters = {
-		tag = WAM
+		tag = ERM
 		level = 1
 		location = lidzbark
 	}
 	order_headquarters = {
-		tag = CLN
+		tag = CHL
 		level = 1
 		location = lubawa
 	}
 	order_headquarters = {
-		tag = UPS
+		tag = PMS
 		level = 1
 		location = kwidzyn
 	}
 	order_headquarters = {
-		tag = LWR
+		tag = SMD
 		level = 1
 		location = fischhausen
 	}
 	cathedral = {
-		tag = LWR
+		tag = SMD
 		level = 1
 		location = konigsberg
 	}
 	tar_kiln = {
-		tag = ROI
+		tag = BIO
 		level = 3
 		location = lihula
 	}
 	tar_kiln = {
-		tag = CUR
+		tag = KUR
 		level = 3
 		location = kandava
 	}
@@ -4385,7 +4385,7 @@ building_manager = {
 		location = korela
 	}
 	marketplace = {
-		tag = SOV
+		tag = RIG
 		level = 1
 		location = riga
 	}
@@ -4435,7 +4435,7 @@ building_manager = {
 		location = balasagun
 	}
 	kurultai = {
-		tag = GOG
+		tag = ASR
 		level = 1
 		location = gorgan
 	}
@@ -4465,7 +4465,7 @@ building_manager = {
 		location = baghdad
 	}
 	kurultai = {
-		tag = DAB
+		tag = JUR
 		level = 1
 		location = darab
 	}
@@ -4485,17 +4485,17 @@ building_manager = {
 		location = kabul
 	}
 	kurultai = {
-		tag = BOT
+		tag = BSD
 		level = 1
 		location = deh_kundi
 	}
 	kurultai = {
-		tag = MMN
+		tag = APD
 		level = 1
 		location = maymana
 	}
 	kurultai = {
-		tag = MMN
+		tag = APD
 		level = 1
 		location = andkhoy
 	}
@@ -4515,7 +4515,7 @@ building_manager = {
 		location = samarkand
 	}
 	kurultai = {
-		tag = KUL
+		tag = KTT
 		level = 1
 		location = vakhs
 	}
@@ -4545,7 +4545,7 @@ building_manager = {
 		location = zavkhan
 	}
 	kurultai = {
-		tag = ALW
+		tag = TRH
 		level = 1
 		location = bulgan
 	}
@@ -4595,17 +4595,17 @@ building_manager = {
 		location = almaliq
 	}
 	caravanserai = {
-		tag = GOG
+		tag = ASR
 		level = 1
 		location = gorgan
 	}
 	dock = {
-		tag = LUE
+		tag = LUB
 		level = 1
 		location = lubeck
 	}
 	hanseatic_kontor = {
-		tag = LUE
+		tag = LUB
 		level = 3
 		location = lubeck
 	}
@@ -4615,32 +4615,32 @@ building_manager = {
 		location = visby
 	}
 	hanseatic_kontor = {
-		tag = SOV
+		tag = RIG
 		level = 2
 		location = riga
 	}
 	hanseatic_kontor = {
-		tag = ELB
+		tag = HAM
 		level = 2
 		location = hamburg
 	}
 	hanseatic_kontor = {
-		tag = HAR
+		tag = ALL
 		level = 2
 		location = goslar
 	}
 	hanseatic_kontor = {
-		tag = WEM
+		tag = OLD
 		level = 2
 		location = bremen
 	}
 	hanseatic_kontor = {
-		tag = SCH
+		tag = SWR
 		level = 2
 		location = rostock
 	}
 	hanseatic_kontor = {
-		tag = SCH
+		tag = SWR
 		level = 2
 		location = wismar
 	}
@@ -4650,12 +4650,12 @@ building_manager = {
 		location = stralsund
 	}
 	hanseatic_kontor = {
-		tag = HOS
+		tag = HTR
 		level = 2
 		location = kiel
 	}
 	hanseatic_kontor = {
-		tag = FLM
+		tag = ANH
 		level = 2
 		location = wittenberg
 	}
@@ -4670,12 +4670,12 @@ building_manager = {
 		location = wolgast
 	}
 	hanseatic_kontor = {
-		tag = MGB
+		tag = HBS
 		level = 2
 		location = magdeburg
 	}
 	hanseatic_kontor = {
-		tag = STT
+		tag = NWG
 		level = 2
 		location = stettin
 	}
@@ -4690,7 +4690,7 @@ building_manager = {
 		location = brunswick
 	}
 	hanseatic_kontor = {
-		tag = LWR
+		tag = SMD
 		level = 2
 		location = konigsberg
 	}
@@ -4700,7 +4700,7 @@ building_manager = {
 		location = cologne
 	}
 	hanseatic_kontor = {
-		tag = RUH
+		tag = DTM
 		level = 2
 		location = dortmund
 	}
@@ -4715,37 +4715,37 @@ building_manager = {
 		location = antwerp
 	}
 	hanseatic_kontor = {
-		tag = MIL
+		tag = BLB
 		level = 1
 		location = berlin
 	}
 	hanseatic_kontor = {
-		tag = LEP
+		tag = BMS
 		level = 1
 		location = leipzig
 	}
 	hanseatic_kontor = {
-		tag = THR
+		tag = SWZ
 		level = 1
 		location = erfurt
 	}
 	hanseatic_kontor = {
-		tag = WTT
+		tag = NID
 		level = 1
 		location = frankfurt
 	}
 	hanseatic_kontor = {
-		tag = LPE
+		tag = PDB
 		level = 1
 		location = paderborn
 	}
 	hanseatic_kontor = {
-		tag = NIH
+		tag = MRS
 		level = 1
 		location = dusseldorf
 	}
 	hanseatic_kontor = {
-		tag = OSE
+		tag = RVB
 		level = 1
 		location = osnabruck
 	}
@@ -4760,7 +4760,7 @@ building_manager = {
 		location = tallinn
 	}
 	hanseatic_kontor = {
-		tag = TTU
+		tag = BID
 		level = 1
 		location = tartu
 	}
@@ -4775,32 +4775,32 @@ building_manager = {
 		location = novgorod
 	}
 	hanseatic_kontor = {
-		tag = CLN
+		tag = CHL
 		level = 1
 		location = torun
 	}
 	hanseatic_shipwright_guild = {
-		tag = ELB
+		tag = HAM
 		level = 1
 		location = hamburg
 	}
 	hanseatic_shipwright_guild = {
-		tag = LUE
+		tag = LUB
 		level = 1
 		location = lubeck
 	}
 	hanseatic_town_hall = {
-		tag = LUE
+		tag = LUB
 		level = 1
 		location = lubeck
 	}
 	merchant_guild_chapel = {
-		tag = LUE
+		tag = LUB
 		level = 1
 		location = lubeck
 	}
 	banking_office = {
-		tag = FLR
+		tag = FLO
 		level = 1
 		location = florence
 	}
@@ -4815,22 +4815,22 @@ building_manager = {
 		location = bruges
 	}
 	banking_office = {
-		tag = PAY
+		tag = MON
 		level = 1
 		location = paris
 	}
 	banking_office = {
-		tag = AVI
+		tag = ORA
 		level = 1
 		location = avignon
 	}
 	banking_office = {
-		tag = ROD
+		tag = KNI
 		level = 1
 		location = rodos
 	}
 	banking_office = {
-		tag = FLR
+		tag = FLO
 		level = 1
 		location = florence
 	}
@@ -4850,12 +4850,12 @@ building_manager = {
 		location = palma
 	}
 	banking_office = {
-		tag = PAY
+		tag = MON
 		level = 1
 		location = paris
 	}
 	banking_office = {
-		tag = AVI
+		tag = ORA
 		level = 1
 		location = avignon
 	}
@@ -4885,12 +4885,12 @@ building_manager = {
 		location = constantinople
 	}
 	banking_office = {
-		tag = ROD
+		tag = KNI
 		level = 1
 		location = rodos
 	}
 	banking_office = {
-		tag = CYR
+		tag = CYP
 		level = 1
 		location = nicosia_cyp
 	}
@@ -4900,7 +4900,7 @@ building_manager = {
 		location = jerusalem
 	}
 	banking_office = {
-		tag = FLR
+		tag = FLO
 		level = 1
 		location = florence
 	}
@@ -4910,12 +4910,12 @@ building_manager = {
 		location = naples
 	}
 	banking_office = {
-		tag = ROD
+		tag = KNI
 		level = 1
 		location = rodos
 	}
 	banking_office = {
-		tag = AVI
+		tag = ORA
 		level = 1
 		location = avignon
 	}
@@ -5055,12 +5055,12 @@ building_manager = {
 		location = selkirk
 	}
 	monastery = {
-		tag = RUH
+		tag = DTM
 		level = 1
 		location = essen
 	}
 	monastery = {
-		tag = GRU
+		tag = BCH
 		level = 1
 		location = disentis
 	}
@@ -5110,12 +5110,12 @@ building_manager = {
 		location = dornoch
 	}
 	cathedral = {
-		tag = NON
+		tag = ORK
 		level = 1
 		location = orkney
 	}
 	tar_kiln = {
-		tag = HEF
+		tag = EWY
 		level = 3
 		location = hereford
 	}
@@ -5140,72 +5140,72 @@ building_manager = {
 		location = inverary
 	}
 	castle = {
-		tag = GAG
+		tag = GMG
 		level = 1
 		location = cardiff
 	}
 	castle = {
-		tag = GWN
+		tag = DEN
 		level = 1
 		location = harlech
 	}
 	castle = {
-		tag = GWN
+		tag = DEN
 		level = 1
 		location = carnarvon
 	}
 	castle = {
-		tag = GWN
+		tag = DEN
 		level = 1
 		location = conwy
 	}
 	castle = {
-		tag = GAG
+		tag = GMG
 		level = 1
 		location = caerphilly
 	}
 	castle = {
-		tag = DEH
+		tag = CMS
 		level = 1
 		location = pembroke
 	}
 	stockade = {
-		tag = GWN
+		tag = DEN
 		level = 1
 		location = anglesey
 	}
 	stockade = {
-		tag = BEO
+		tag = BRO
 		level = 1
 		location = brecknock
 	}
 	stockade = {
-		tag = BEO
+		tag = BRO
 		level = 1
 		location = builth
 	}
 	stockade = {
-		tag = POW
+		tag = POS
 		level = 1
 		location = montgomery
 	}
 	stockade = {
-		tag = DEH
+		tag = CMS
 		level = 1
 		location = aberystwyth
 	}
 	stockade = {
-		tag = DEH
+		tag = CMS
 		level = 1
 		location = cardigan
 	}
 	stockade = {
-		tag = DEH
+		tag = CMS
 		level = 1
 		location = carmarthen
 	}
 	stockade = {
-		tag = GAG
+		tag = GMG
 		level = 1
 		location = monmouth
 	}
@@ -5230,17 +5230,17 @@ building_manager = {
 		location = skye
 	}
 	gallowglass_sept = {
-		tag = INB
+		tag = MNN
 		level = 1
 		location = arran
 	}
 	gallowglass_sept = {
-		tag = INB
+		tag = MNN
 		level = 1
 		location = mull
 	}
 	gallowglass_sept = {
-		tag = INB
+		tag = MNN
 		level = 1
 		location = islay
 	}
@@ -5270,12 +5270,12 @@ building_manager = {
 		location = irvine
 	}
 	gallowglass_sept = {
-		tag = INB
+		tag = MNN
 		level = 1
 		location = mann
 	}
 	gallowglass_sept = {
-		tag = DOA
+		tag = TRY
 		level = 1
 		location = inishowen
 	}
@@ -5355,12 +5355,12 @@ building_manager = {
 		location = edinburgh
 	}
 	bardic_school = {
-		tag = DES
+		tag = MCM
 		level = 1
 		location = carbery
 	}
 	bardic_school = {
-		tag = OIE
+		tag = OIL
 		level = 1
 		location = armagh
 	}
@@ -5370,7 +5370,7 @@ building_manager = {
 		location = tralee
 	}
 	bardic_school = {
-		tag = ROC
+		tag = CNN
 		level = 1
 		location = sligo
 	}
@@ -5385,17 +5385,17 @@ building_manager = {
 		location = london
 	}
 	castle = {
-		tag = DUB
+		tag = IMA
 		level = 1
 		location = dublin
 	}
 	castle = {
-		tag = ANA
+		tag = GLS
 		level = 1
 		location = carrickfergus
 	}
 	castle = {
-		tag = DUB
+		tag = IMA
 		level = 1
 		location = fingal
 	}
@@ -5405,72 +5405,72 @@ building_manager = {
 		location = cork
 	}
 	stockade = {
-		tag = KLD
+		tag = KID
 		level = 1
 		location = naas
 	}
 	monastery = {
-		tag = TIP
+		tag = ORD
 		level = 1
 		location = cashel
 	}
 	monastery = {
-		tag = MEA
+		tag = ANN
 		level = 1
 		location = ardagh
 	}
 	stockade = {
-		tag = ROC
+		tag = CNN
 		level = 1
 		location = athlone
 	}
 	stockade = {
-		tag = GAW
+		tag = CLR
 		level = 1
 		location = athenry
 	}
 	tribes_of_galway = {
-		tag = GAW
+		tag = CLR
 		level = 1
 		location = galway
 	}
 	monastery = {
-		tag = TYO
+		tag = FMA
 		level = 1
 		location = clogher
 	}
 	monastery = {
-		tag = OIE
+		tag = OIL
 		level = 1
 		location = armagh
 	}
 	monastery = {
-		tag = GAW
+		tag = CLR
 		level = 1
 		location = clifden
 	}
 	monastery = {
-		tag = GAG
+		tag = GMG
 		level = 1
 		location = monmouth
 	}
 	monastery = {
-		tag = DEH
+		tag = CMS
 		level = 1
 		location = cardigan
 	}
 	monastery = {
-		tag = GWN
+		tag = DEN
 		level = 1
 		location = flint
 	}
 	monastery = {
-		tag = GAG
+		tag = GMG
 		level = 1
 		location = swansea
 	}
 	monastery = {
-		tag = DEH
+		tag = CMS
 		level = 1
 		location = pembroke
 	}
@@ -5500,7 +5500,7 @@ building_manager = {
 		location = skipton
 	}
 	stockade = {
-		tag = DUH
+		tag = DHM
 		level = 1
 		location = durham
 	}
@@ -5535,7 +5535,7 @@ building_manager = {
 		location = lincoln
 	}
 	cathedral = {
-		tag = DUB
+		tag = IMA
 		level = 1
 		location = dublin
 	}
@@ -5555,7 +5555,7 @@ building_manager = {
 		location = ely
 	}
 	cathedral = {
-		tag = HEF
+		tag = EWY
 		level = 1
 		location = hereford
 	}
@@ -5590,32 +5590,32 @@ building_manager = {
 		location = carlisle
 	}
 	cathedral = {
-		tag = DUH
+		tag = DHM
 		level = 1
 		location = durham
 	}
 	cathedral = {
-		tag = GWN
+		tag = DEN
 		level = 1
 		location = anglesey
 	}
 	cathedral = {
-		tag = GAG
+		tag = GMG
 		level = 1
 		location = cardiff
 	}
 	cathedral = {
-		tag = DEH
+		tag = CMS
 		level = 1
 		location = pembroke
 	}
 	cathedral = {
-		tag = GWN
+		tag = DEN
 		level = 1
 		location = conwy
 	}
 	fishing_village = {
-		tag = GAG
+		tag = GMG
 		level = 1
 		location = swansea
 	}
@@ -5690,7 +5690,7 @@ building_manager = {
 		location = st_andrews
 	}
 	monastery = {
-		tag = INB
+		tag = MNN
 		level = 1
 		location = mull
 	}
@@ -5700,12 +5700,12 @@ building_manager = {
 		location = reikjavik
 	}
 	fishing_village = {
-		tag = MYB
+		tag = MYO
 		level = 1
 		location = burrishoole
 	}
 	fishing_village = {
-		tag = GAW
+		tag = CLR
 		level = 1
 		location = clifden
 	}
@@ -5730,17 +5730,17 @@ building_manager = {
 		location = skye
 	}
 	fishing_village = {
-		tag = INB
+		tag = MNN
 		level = 1
 		location = arran
 	}
 	fishing_village = {
-		tag = INB
+		tag = MNN
 		level = 1
 		location = mull
 	}
 	fishing_village = {
-		tag = INB
+		tag = MNN
 		level = 1
 		location = islay
 	}
@@ -5750,12 +5750,12 @@ building_manager = {
 		location = kintyre
 	}
 	university = {
-		tag = BOO
+		tag = BLG
 		level = 1
 		location = bologna
 	}
 	university = {
-		tag = PAY
+		tag = MON
 		level = 1
 		location = paris
 	}
@@ -5780,7 +5780,7 @@ building_manager = {
 		location = salamanca
 	}
 	university = {
-		tag = PAU
+		tag = PAD
 		level = 1
 		location = padova
 	}
@@ -5815,7 +5815,7 @@ building_manager = {
 		location = montpellier
 	}
 	university = {
-		tag = MCE
+		tag = ANC
 		level = 1
 		location = macerata
 	}
@@ -5840,17 +5840,17 @@ building_manager = {
 		location = rome
 	}
 	university = {
-		tag = PEU
+		tag = CDC
 		level = 1
 		location = perugia
 	}
 	university = {
-		tag = DUB
+		tag = IMA
 		level = 1
 		location = dublin
 	}
 	university = {
-		tag = FLR
+		tag = FLO
 		level = 1
 		location = florence
 	}
@@ -5870,12 +5870,12 @@ building_manager = {
 		location = viljandi
 	}
 	order_stronghold = {
-		tag = ROD
+		tag = KNI
 		level = 1
 		location = rodos
 	}
 	order_stronghold = {
-		tag = UPS
+		tag = PMS
 		level = 1
 		location = malbork
 	}
@@ -5885,7 +5885,7 @@ building_manager = {
 		location = elk
 	}
 	order_stronghold = {
-		tag = LWR
+		tag = SMD
 		level = 1
 		location = konigsberg
 	}
@@ -5945,12 +5945,12 @@ building_manager = {
 		location = tortosa
 	}
 	order_commandery = {
-		tag = NAE
+		tag = NAV
 		level = 1
 		location = pamplona
 	}
 	order_commandery = {
-		tag = LOU
+		tag = AUV
 		level = 1
 		location = vodable
 	}
@@ -5990,7 +5990,7 @@ building_manager = {
 		location = london
 	}
 	order_commandery = {
-		tag = DUB
+		tag = IMA
 		level = 1
 		location = dublin
 	}
@@ -6005,17 +6005,17 @@ building_manager = {
 		location = poitiers
 	}
 	order_commandery = {
-		tag = AUE
+		tag = AUX
 		level = 1
 		location = chatillon_sur_seine
 	}
 	order_commandery = {
-		tag = PAY
+		tag = MON
 		level = 1
 		location = paris
 	}
 	order_commandery = {
-		tag = GEE
+		tag = ZUT
 		level = 1
 		location = harderwijk
 	}
@@ -6070,12 +6070,12 @@ building_manager = {
 		location = rome
 	}
 	order_commandery = {
-		tag = PIB
+		tag = VLT
 		level = 1
 		location = pisa
 	}
 	order_commandery = {
-		tag = MOF
+		tag = ATI
 		level = 1
 		location = asti
 	}
@@ -6100,7 +6100,7 @@ building_manager = {
 		location = vienna
 	}
 	order_commandery = {
-		tag = LOA
+		tag = LOO
 		level = 1
 		location = borgloon
 	}
@@ -6115,7 +6115,7 @@ building_manager = {
 		location = epinal
 	}
 	order_commandery = {
-		tag = FRC
+		tag = EIC
 		level = 1
 		location = weissenburg
 	}
@@ -6125,12 +6125,12 @@ building_manager = {
 		location = modon
 	}
 	order_commandery = {
-		tag = HEE
+		tag = WDE
 		level = 1
 		location = marburg
 	}
 	order_commandery = {
-		tag = WEE
+		tag = WIE
 		level = 1
 		location = coblenz
 	}
@@ -6140,7 +6140,7 @@ building_manager = {
 		location = treviso
 	}
 	order_commandery = {
-		tag = HUS
+		tag = VEL
 		level = 1
 		location = trier
 	}
@@ -6160,12 +6160,12 @@ building_manager = {
 		location = brunswick
 	}
 	order_commandery = {
-		tag = WEM
+		tag = OLD
 		level = 1
 		location = bremen
 	}
 	order_commandery = {
-		tag = LUE
+		tag = LUB
 		level = 1
 		location = lubeck
 	}
@@ -6180,12 +6180,12 @@ building_manager = {
 		location = toro
 	}
 	order_commandery = {
-		tag = WEN
+		tag = WDB
 		level = 1
 		location = ravensburg
 	}
 	order_commandery = {
-		tag = THR
+		tag = SWZ
 		level = 1
 		location = apolda
 	}
@@ -6220,7 +6220,7 @@ building_manager = {
 		location = laguardia
 	}
 	castle = {
-		tag = NAE
+		tag = NAV
 		level = 1
 		location = olite
 	}
@@ -6415,7 +6415,7 @@ building_manager = {
 		location = palma
 	}
 	cathedral = {
-		tag = NAE
+		tag = NAV
 		level = 1
 		location = pamplona
 	}
@@ -6445,7 +6445,7 @@ building_manager = {
 		location = segovia
 	}
 	cathedral = {
-		tag = URG
+		tag = ANR
 		level = 1
 		location = seu_durgell
 	}
@@ -6475,7 +6475,7 @@ building_manager = {
 		location = toledo
 	}
 	cathedral = {
-		tag = NAE
+		tag = NAV
 		level = 1
 		location = tudela
 	}
@@ -6510,7 +6510,7 @@ building_manager = {
 		location = barcelona
 	}
 	chancery = {
-		tag = NAE
+		tag = NAV
 		level = 1
 		location = pamplona
 	}
@@ -6520,7 +6520,7 @@ building_manager = {
 		location = valladolid
 	}
 	charcoal_maker = {
-		tag = NAE
+		tag = NAV
 		level = 1
 		location = elizondo
 	}
@@ -6530,7 +6530,7 @@ building_manager = {
 		location = bilbao
 	}
 	charcoal_maker = {
-		tag = NAE
+		tag = NAV
 		level = 1
 		location = sanguesa
 	}
@@ -6600,7 +6600,7 @@ building_manager = {
 		location = bilbao
 	}
 	lumber_mill = {
-		tag = NAE
+		tag = NAV
 		level = 1
 		location = sanguesa
 	}
@@ -6620,7 +6620,7 @@ building_manager = {
 		location = bilbao
 	}
 	market_village = {
-		tag = NAE
+		tag = NAV
 		level = 1
 		location = estella
 	}
@@ -6685,7 +6685,7 @@ building_manager = {
 		location = esgueira
 	}
 	monastery = {
-		tag = NAE
+		tag = NAV
 		level = 1
 		location = estella
 	}
@@ -6780,7 +6780,7 @@ building_manager = {
 		location = salvatierra
 	}
 	monastery = {
-		tag = NAE
+		tag = NAV
 		level = 1
 		location = sanguesa
 	}
@@ -6795,7 +6795,7 @@ building_manager = {
 		location = tomar
 	}
 	monastery = {
-		tag = NAE
+		tag = NAV
 		level = 1
 		location = tudela
 	}
@@ -6865,7 +6865,7 @@ building_manager = {
 		location = vitoria
 	}
 	sand_pit = {
-		tag = NAE
+		tag = NAV
 		level = 1
 		location = olite
 	}
@@ -6890,7 +6890,7 @@ building_manager = {
 		location = lisbon
 	}
 	sergeantry = {
-		tag = NAE
+		tag = NAV
 		level = 1
 		location = pamplona
 	}
@@ -6910,12 +6910,12 @@ building_manager = {
 		location = valencia
 	}
 	fine_cloth_guild = {
-		tag = FLR
+		tag = FLO
 		level = 3
 		location = florence
 	}
 	tar_kiln = {
-		tag = NAE
+		tag = NAV
 		level = 4
 		location = elizondo
 	}
@@ -7045,7 +7045,7 @@ building_manager = {
 		location = alexandria
 	}
 	trade_office = {
-		tag = PIB
+		tag = VLT
 		level = 1
 		location = pisa
 	}
@@ -7115,7 +7115,7 @@ building_manager = {
 		location = kocevje
 	}
 	tar_kiln = {
-		tag = LUA
+		tag = LUC
 		level = 4
 		location = massa
 	}
@@ -7155,7 +7155,7 @@ building_manager = {
 		location = genoa
 	}
 	republican_assembly = {
-		tag = FLR
+		tag = FLO
 		level = 1
 		location = florence
 	}
@@ -7205,7 +7205,7 @@ building_manager = {
 		location = naples
 	}
 	trade_office = {
-		tag = SUD
+		tag = RAG
 		level = 1
 		location = dubrovnik
 	}
@@ -7255,7 +7255,7 @@ building_manager = {
 		location = tunis
 	}
 	trade_office = {
-		tag = AIC
+		tag = ATH
 		level = 1
 		location = athens
 	}
@@ -7265,7 +7265,7 @@ building_manager = {
 		location = verona
 	}
 	pirate_haven = {
-		tag = NXO
+		tag = NAX
 		level = 1
 		location = amorgos
 	}
@@ -7275,12 +7275,12 @@ building_manager = {
 		location = sporades
 	}
 	pirate_haven = {
-		tag = NXO
+		tag = NAX
 		level = 1
 		location = kythnos
 	}
 	pirate_haven = {
-		tag = NXO
+		tag = NAX
 		level = 1
 		location = milos
 	}
@@ -7395,7 +7395,7 @@ building_manager = {
 		location = salerno
 	}
 	castle = {
-		tag = UPS
+		tag = PMS
 		level = 1
 		location = malbork
 	}
@@ -7405,7 +7405,7 @@ building_manager = {
 		location = szczytno
 	}
 	castle = {
-		tag = LWR
+		tag = SMD
 		level = 1
 		location = insterburg
 	}
@@ -7415,22 +7415,22 @@ building_manager = {
 		location = ostroda
 	}
 	castle = {
-		tag = WAM
+		tag = ERM
 		level = 1
 		location = olsztyn
 	}
 	castle = {
-		tag = CLN
+		tag = CHL
 		level = 1
 		location = lubawa
 	}
 	castle = {
-		tag = UPS
+		tag = PMS
 		level = 1
 		location = kwidzyn
 	}
 	castle = {
-		tag = CLN
+		tag = CHL
 		level = 1
 		location = grudziadz
 	}
@@ -7470,7 +7470,7 @@ building_manager = {
 		location = wielun
 	}
 	stockade = {
-		tag = LWR
+		tag = SMD
 		level = 1
 		location = insterburg
 	}
@@ -7505,12 +7505,12 @@ building_manager = {
 		location = kielce
 	}
 	tar_kiln = {
-		tag = LEZ
+		tag = LCZ
 		level = 4
 		location = lodz
 	}
 	tar_kiln = {
-		tag = LEZ
+		tag = LCZ
 		level = 4
 		location = leczyca
 	}
@@ -7525,7 +7525,7 @@ building_manager = {
 		location = ghent
 	}
 	cathedral = {
-		tag = LEE
+		tag = LIM
 		level = 1
 		location = liege
 	}
@@ -7540,7 +7540,7 @@ building_manager = {
 		location = tournai
 	}
 	monastery = {
-		tag = LOA
+		tag = LOO
 		level = 1
 		location = hasselt
 	}
@@ -7550,17 +7550,17 @@ building_manager = {
 		location = luxembourg
 	}
 	monastery = {
-		tag = LOA
+		tag = LOO
 		level = 1
 		location = borgloon
 	}
 	monastery = {
-		tag = LEE
+		tag = LIM
 		level = 1
 		location = stavelot
 	}
 	monastery = {
-		tag = LMB
+		tag = VBG
 		level = 1
 		location = weert
 	}
@@ -7575,7 +7575,7 @@ building_manager = {
 		location = luxembourg
 	}
 	castle = {
-		tag = SCH
+		tag = SWR
 		level = 1
 		location = schwerin
 	}
@@ -7585,7 +7585,7 @@ building_manager = {
 		location = dresden
 	}
 	castle = {
-		tag = LOE
+		tag = GRK
 		level = 1
 		location = klagenfurt
 	}
@@ -7600,12 +7600,12 @@ building_manager = {
 		location = landshut
 	}
 	castle = {
-		tag = OBP
+		tag = LEU
 		level = 1
 		location = amberg
 	}
 	castle = {
-		tag = WEE
+		tag = WIE
 		level = 1
 		location = coblenz
 	}
@@ -7615,162 +7615,162 @@ building_manager = {
 		location = meissen
 	}
 	tar_kiln = {
-		tag = SPE
+		tag = RIE
 		level = 4
 		location = miltenberg
 	}
 	tar_kiln = {
-		tag = THR
+		tag = SWZ
 		level = 4
 		location = saalfeld
 	}
 	castle = {
-		tag = NEC
+		tag = BAS
 		level = 1
 		location = bienne
 	}
 	castle = {
-		tag = VAU
+		tag = LSA
 		level = 1
 		location = lausanne
 	}
 	castle = {
-		tag = NEC
+		tag = BAS
 		level = 1
 		location = neuchatel
 	}
 	castle = {
-		tag = BEB
+		tag = BRN
 		level = 1
 		location = burgdorf_emmental
 	}
 	castle = {
-		tag = NEC
+		tag = BAS
 		level = 1
 		location = basel
 	}
 	castle = {
-		tag = AAG
+		tag = LCU
 		level = 1
 		location = lucerne
 	}
 	castle = {
-		tag = BEB
+		tag = BRN
 		level = 1
 		location = frutigen
 	}
 	castle = {
-		tag = WAT
+		tag = SYZ
 		level = 1
 		location = sarnen
 	}
 	castle = {
-		tag = OBL
+		tag = SIT
 		level = 1
 		location = sion
 	}
 	castle = {
-		tag = GRU
+		tag = BCH
 		level = 1
 		location = chur
 	}
 	castle = {
-		tag = WAT
+		tag = SYZ
 		level = 1
 		location = altdorf
 	}
 	castle = {
-		tag = WAT
+		tag = SYZ
 		level = 1
 		location = schwyz
 	}
 	castle = {
-		tag = THG
+		tag = STG
 		level = 1
 		location = werdenberg
 	}
 	castle = {
-		tag = THG
+		tag = STG
 		level = 1
 		location = st_gallen
 	}
 	castle = {
-		tag = NEC
+		tag = BAS
 		level = 1
 		location = solothurn
 	}
 	market_village = {
-		tag = NEC
+		tag = BAS
 		level = 1
 		location = bienne
 	}
 	market_village = {
-		tag = VAU
+		tag = LSA
 		level = 1
 		location = lausanne
 	}
 	market_village = {
-		tag = NEC
+		tag = BAS
 		level = 1
 		location = neuchatel
 	}
 	market_village = {
-		tag = BEB
+		tag = BRN
 		level = 1
 		location = burgdorf_emmental
 	}
 	market_village = {
-		tag = NEC
+		tag = BAS
 		level = 2
 		location = basel
 	}
 	market_village = {
-		tag = AAG
+		tag = LCU
 		level = 2
 		location = lucerne
 	}
 	market_village = {
-		tag = BEB
+		tag = BRN
 		level = 1
 		location = frutigen
 	}
 	market_village = {
-		tag = WAT
+		tag = SYZ
 		level = 2
 		location = sarnen
 	}
 	market_village = {
-		tag = OBL
+		tag = SIT
 		level = 1
 		location = sion
 	}
 	market_village = {
-		tag = GRU
+		tag = BCH
 		level = 2
 		location = chur
 	}
 	market_village = {
-		tag = WAT
+		tag = SYZ
 		level = 2
 		location = altdorf
 	}
 	market_village = {
-		tag = WAT
+		tag = SYZ
 		level = 2
 		location = schwyz
 	}
 	market_village = {
-		tag = THG
+		tag = STG
 		level = 1
 		location = werdenberg
 	}
 	market_village = {
-		tag = THG
+		tag = STG
 		level = 1
 		location = st_gallen
 	}
 	market_village = {
-		tag = NEC
+		tag = BAS
 		level = 1
 		location = solothurn
 	}
@@ -7785,7 +7785,7 @@ building_manager = {
 		location = vyazma
 	}
 	castle = {
-		tag = BEY
+		tag = FMB
 		level = 1
 		location = bely
 	}
@@ -7795,17 +7795,17 @@ building_manager = {
 		location = roslavl
 	}
 	castle = {
-		tag = NIN
+		tag = NZH
 		level = 1
 		location = gorokhovets
 	}
 	castle = {
-		tag = ZUS
+		tag = ZUB
 		level = 1
 		location = zubtsov
 	}
 	castle = {
-		tag = TVR
+		tag = TVE
 		level = 1
 		location = klin
 	}
@@ -7845,7 +7845,7 @@ building_manager = {
 		location = smolensk
 	}
 	cathedral = {
-		tag = MUM
+		tag = MRM
 		level = 1
 		location = murom
 	}
@@ -7855,17 +7855,17 @@ building_manager = {
 		location = ryazan
 	}
 	cathedral = {
-		tag = SUZ
+		tag = YRV
 		level = 1
 		location = suzdal
 	}
 	cathedral = {
-		tag = VLA
+		tag = VLR
 		level = 1
 		location = vladimir
 	}
 	cathedral = {
-		tag = TVR
+		tag = TVE
 		level = 1
 		location = tver
 	}
@@ -7900,7 +7900,7 @@ building_manager = {
 		location = kostroma
 	}
 	orthodox_monastery = {
-		tag = NIN
+		tag = NZH
 		level = 1
 		location = nizhny_novgorod
 	}
@@ -8065,7 +8065,7 @@ building_manager = {
 		location = sambir
 	}
 	orthodox_monastery = {
-		tag = NOS
+		tag = NVS
 		level = 1
 		location = novhorod_siverskyi
 	}
@@ -8090,12 +8090,12 @@ building_manager = {
 		location = novogrudok
 	}
 	royal_court = {
-		tag = PAY
+		tag = MON
 		level = 1
 		location = paris
 	}
 	sergeantry = {
-		tag = PAY
+		tag = MON
 		level = 1
 		location = paris
 	}
@@ -8105,7 +8105,7 @@ building_manager = {
 		location = mende
 	}
 	tar_kiln = {
-		tag = TUE
+		tag = VNT
 		level = 4
 		location = ventadour
 	}
@@ -8115,7 +8115,7 @@ building_manager = {
 		location = josselin
 	}
 	cathedral = {
-		tag = NAR
+		tag = NRB
 		level = 1
 		location = agde
 	}
@@ -8125,7 +8125,7 @@ building_manager = {
 		location = agen
 	}
 	cathedral = {
-		tag = TUM
+		tag = MDM
 		level = 1
 		location = aire
 	}
@@ -8145,17 +8145,17 @@ building_manager = {
 		location = amiens
 	}
 	cathedral = {
-		tag = ANO
+		tag = ANJ
 		level = 1
 		location = angers
 	}
 	cathedral = {
-		tag = AGO
+		tag = ANG
 		level = 1
 		location = angouleme
 	}
 	cathedral = {
-		tag = AVI
+		tag = ORA
 		level = 1
 		location = apt
 	}
@@ -8165,7 +8165,7 @@ building_manager = {
 		location = arles
 	}
 	cathedral = {
-		tag = LWE
+		tag = CAM
 		level = 1
 		location = arras
 	}
@@ -8175,27 +8175,27 @@ building_manager = {
 		location = autun
 	}
 	cathedral = {
-		tag = AUE
+		tag = AUX
 		level = 1
 		location = auxerre
 	}
 	cathedral = {
-		tag = AVI
+		tag = ORA
 		level = 1
 		location = avignon
 	}
 	cathedral = {
-		tag = CEI
+		tag = MRT
 		level = 1
 		location = avranches
 	}
 	cathedral = {
-		tag = LWE
+		tag = CAM
 		level = 1
 		location = cambrai
 	}
 	cathedral = {
-		tag = FOX
+		tag = FOI
 		level = 1
 		location = foix
 	}
@@ -8205,7 +8205,7 @@ building_manager = {
 		location = grasse
 	}
 	cathedral = {
-		tag = PAY
+		tag = MON
 		level = 1
 		location = paris
 	}
@@ -8215,7 +8215,7 @@ building_manager = {
 		location = saint_malo
 	}
 	cathedral = {
-		tag = UPT
+		tag = STP
 		level = 1
 		location = saint_omer
 	}
@@ -8330,7 +8330,7 @@ building_manager = {
 		location = bursa
 	}
 	castle = {
-		tag = ROD
+		tag = KNI
 		level = 1
 		location = rodos
 	}
@@ -8350,12 +8350,12 @@ building_manager = {
 		location = trgoviste_SER
 	}
 	order_headquarters = {
-		tag = ROD
+		tag = KNI
 		level = 1
 		location = rodos
 	}
 	dock = {
-		tag = ROD
+		tag = KNI
 		level = 1
 		location = rodos
 	}
@@ -8420,7 +8420,7 @@ building_manager = {
 		location = zica
 	}
 	orthodox_monastery = {
-		tag = AIC
+		tag = ATH
 		level = 1
 		location = livadeia
 	}
@@ -8485,17 +8485,17 @@ building_manager = {
 		location = trebizond
 	}
 	monastery = {
-		tag = FRK
+		tag = THD
 		level = 1
 		location = tirschenreuth
 	}
 	monastery = {
-		tag = EIF
+		tag = DUN
 		level = 1
 		location = prum
 	}
 	monastery = {
-		tag = LPE
+		tag = PDB
 		level = 1
 		location = hoxter
 	}
@@ -8505,17 +8505,17 @@ building_manager = {
 		location = zeven
 	}
 	monastery = {
-		tag = REH
+		tag = RET
 		level = 1
 		location = mouzon
 	}
 	monastery = {
-		tag = AVL
+		tag = SCL
 		level = 1
 		location = saint_claude
 	}
 	monastery = {
-		tag = HOE
+		tag = ELL
 		level = 1
 		location = ellwangen
 	}
@@ -8550,7 +8550,7 @@ building_manager = {
 		location = kubar
 	}
 	miaphysite_monastery = {
-		tag = DBA
+		tag = DBE
 		level = 1
 		location = hayq
 	}
@@ -8845,22 +8845,22 @@ building_manager = {
 		location = indrapura
 	}
 	calmecac = {
-		tag = AHC
+		tag = TNC
 		level = 1
 		location = tenochtitlan
 	}
 	telpochcalli = {
-		tag = AHC
+		tag = TNC
 		level = 1
 		location = tenochtitlan
 	}
 	warrior_temple = {
-		tag = AHC
+		tag = TNC
 		level = 1
 		location = tenochtitlan
 	}
 	market_village = {
-		tag = PUL
+		tag = CNL
 		level = 1
 		location = calkini
 	}
@@ -8895,7 +8895,7 @@ building_manager = {
 		location = cupilco
 	}
 	market_village = {
-		tag = ZIA
+		tag = TZE
 		level = 1
 		location = quechula
 	}
@@ -8905,232 +8905,232 @@ building_manager = {
 		location = napinaica
 	}
 	market_village = {
-		tag = CCU
+		tag = QAN
 		level = 1
 		location = chinabajul
 	}
 	market_village = {
-		tag = THC
+		tag = THT
 		level = 1
 		location = tehuantepec
 	}
 	market_village = {
-		tag = CZA
+		tag = CTZ
 		level = 1
 		location = coatzacoalco
 	}
 	market_village = {
-		tag = TCT
+		tag = CSM
 		level = 1
 		location = tozlan
 	}
 	market_village = {
-		tag = TCT
+		tag = CSM
 		level = 1
 		location = tochtepec
 	}
 	market_village = {
-		tag = CEX
+		tag = CTX
 		level = 1
 		location = teutila
 	}
 	market_village = {
-		tag = AEP
+		tag = TSE
 		level = 1
 		location = atepec
 	}
 	market_village = {
-		tag = TTT
+		tag = QIG
 		level = 1
 		location = tututepec
 	}
 	market_village = {
-		tag = TLF
+		tag = YCH
 		level = 1
 		location = ometepec
 	}
 	market_village = {
-		tag = COX
+		tag = COI
 		level = 1
 		location = yucundaa
 	}
 	market_village = {
-		tag = YOT
+		tag = TLA
 		level = 1
 		location = chilapa
 	}
 	market_village = {
-		tag = CIF
+		tag = TPT
 		level = 1
 		location = tecpan
 	}
 	market_village = {
-		tag = CIF
+		tag = TPT
 		level = 1
 		location = ixtapan
 	}
 	market_village = {
-		tag = CLF
+		tag = AMP
 		level = 1
 		location = coliman
 	}
 	market_village = {
-		tag = TCN
+		tag = SAY
 		level = 1
 		location = tlamazolan
 	}
 	market_village = {
-		tag = CUP
+		tag = CCL
 		level = 1
 		location = cuzalapa
 	}
 	market_village = {
-		tag = CCO
+		tag = TAA
 		level = 1
 		location = tlalpan
 	}
 	market_village = {
-		tag = AUL
+		tag = ETZ
 		level = 1
 		location = ameca
 	}
 	market_village = {
-		tag = TLJ
+		tag = TNL
 		level = 1
 		location = coinan
 	}
 	market_village = {
-		tag = AZN
+		tag = SNT
 		level = 1
 		location = xalisco
 	}
 	market_village = {
-		tag = CCO
+		tag = TAA
 		level = 1
 		location = cuauhchinanco
 	}
 	market_village = {
-		tag = TCL
+		tag = MIT
 		level = 1
 		location = mitic
 	}
 	market_village = {
-		tag = MZL
+		tag = TZH
 		level = 1
 		location = metztitlan
 	}
 	market_village = {
-		tag = HTE
+		tag = OZL
 		level = 1
 		location = ozuluama
 	}
 	market_village = {
-		tag = TXA
+		tag = HST
 		level = 1
 		location = teayotlan
 	}
 	market_village = {
-		tag = CMH
+		tag = XIC
 		level = 1
 		location = quiahuiztlan
 	}
 	market_village = {
-		tag = CMH
+		tag = XIC
 		level = 1
 		location = cempoala
 	}
 	market_village = {
-		tag = CEX
+		tag = CTX
 		level = 1
 		location = puctlan
 	}
 	market_village = {
-		tag = TCT
+		tag = CSM
 		level = 1
 		location = cosamaloapan
 	}
 	market_village = {
-		tag = TTI
+		tag = CCN
 		level = 1
 		location = teotitlan
 	}
 	market_village = {
-		tag = YOL
+		tag = YOH
 		level = 1
 		location = yohualtepec
 	}
 	market_village = {
-		tag = TCA
+		tag = TCC
 		level = 1
 		location = teloloapan
 	}
 	market_village = {
-		tag = TCA
+		tag = TCC
 		level = 1
 		location = cutzamala
 	}
 	market_village = {
-		tag = CUF
+		tag = CRK
 		level = 1
 		location = tuzantla
 	}
 	market_village = {
-		tag = MTT
+		tag = MAT
 		level = 1
 		location = tollohcan
 	}
 	market_village = {
-		tag = TXC
+		tag = TLX
 		level = 1
 		location = huexotzinco
 	}
 	market_village = {
-		tag = TCO
+		tag = CUL
 		level = 1
 		location = xaltocan
 	}
 	market_village = {
-		tag = TTD
+		tag = IXT
 		level = 1
 		location = tetela
 	}
 	market_village = {
-		tag = TXC
+		tag = TLX
 		level = 1
 		location = tizatlan
 	}
 	market_village = {
-		tag = TLH
+		tag = QLL
 		level = 1
 		location = itzocan
 	}
 	terraces = {
-		tag = MGC
+		tag = TAI
 		level = 1
 		location = teyuna
 	}
 	terraces = {
-		tag = CUS
+		tag = ZIP
 		level = 1
 		location = chunsua
 	}
 	terraces = {
-		tag = HTQ
+		tag = LUP
 		level = 1
 		location = hatunqulla
 	}
 	terraces = {
-		tag = HTQ
+		tag = LUP
 		level = 1
 		location = chucuito
 	}
 	market_village = {
-		tag = TIW
+		tag = PCJ
 		level = 1
 		location = achacachi
 	}
 	market_village = {
-		tag = TIW
+		tag = PCJ
 		level = 1
 		location = axawiri
 	}
@@ -9155,92 +9155,92 @@ building_manager = {
 		location = ayaviri
 	}
 	market_village = {
-		tag = ACM
+		tag = CSU
 		level = 1
 		location = waqrapukara
 	}
 	market_village = {
-		tag = ACM
+		tag = CSU
 		level = 1
 		location = pikillaqta
 	}
 	market_village = {
-		tag = ACM
+		tag = CSU
 		level = 1
 		location = pisaq
 	}
 	market_village = {
-		tag = ACM
+		tag = CSU
 		level = 1
 		location = qusqu
 	}
 	market_village = {
-		tag = TCS
+		tag = PCO
 		level = 1
 		location = yanahuara
 	}
 	market_village = {
-		tag = HUP
+		tag = URC
 		level = 1
 		location = soras
 	}
 	market_village = {
-		tag = HUP
+		tag = URC
 		level = 1
 		location = huaman_karpa
 	}
 	market_village = {
-		tag = WAC
+		tag = MYM
 		level = 1
 		location = paqwayranra
 	}
 	market_village = {
-		tag = WAC
+		tag = MYM
 		level = 1
 		location = wari_peru
 	}
 	market_village = {
-		tag = WAC
+		tag = MYM
 		level = 1
 		location = allpas
 	}
 	market_village = {
-		tag = ISM
+		tag = ICM
 		level = 1
 		location = huarco
 	}
 	market_village = {
-		tag = ISM
+		tag = ICM
 		level = 1
 		location = ishma
 	}
 	market_village = {
-		tag = ISM
+		tag = ICM
 		level = 1
 		location = collique
 	}
 	market_village = {
-		tag = ISM
+		tag = ICM
 		level = 1
 		location = cantamarca
 	}
 	market_village = {
-		tag = TCS
+		tag = PCO
 		level = 1
 		location = tucssa
 	}
 	market_village = {
-		tag = CLH
+		tag = CHJ
 		level = 1
 		location = aruni
 	}
 	market_village = {
-		tag = CLH
+		tag = CHJ
 		level = 1
 		location = atico
 	}
 	market_village = {
-		tag = MRU
+		tag = CUI
 		level = 1
 		location = markahuamachuco
 	}
@@ -9250,7 +9250,7 @@ building_manager = {
 		location = xllang
 	}
 	market_village = {
-		tag = MRU
+		tag = CUI
 		level = 1
 		location = tantaricuy
 	}
@@ -9260,17 +9260,17 @@ building_manager = {
 		location = kuelap
 	}
 	market_village = {
-		tag = HTU
+		tag = CAV
 		level = 1
 		location = cangochamba
 	}
 	market_village = {
-		tag = HTU
+		tag = CAV
 		level = 1
 		location = calvas
 	}
 	market_village = {
-		tag = HTU
+		tag = CAV
 		level = 1
 		location = malacatos
 	}
@@ -9305,17 +9305,17 @@ building_manager = {
 		location = muan
 	}
 	pirate_haven = {
-		tag = TME
+		tag = TMN
 		level = 1
 		location = tamna
 	}
 	royal_court = {
-		tag = YMH
+		tag = YMT
 		level = 1
 		location = kyoto
 	}
 	gosho = {
-		tag = YMH
+		tag = YMT
 		level = 1
 		location = kyoto
 	}
@@ -9325,7 +9325,7 @@ building_manager = {
 		location = funai
 	}
 	clan_family_shrine = {
-		tag = YMH
+		tag = YMT
 		level = 1
 		location = kyoto
 	}
@@ -11685,12 +11685,12 @@ building_manager = {
 		location = nagaoka
 	}
 	yamashiro = {
-		tag = YMH
+		tag = YMT
 		level = 1
 		location = kuse
 	}
 	shoen = {
-		tag = YMH
+		tag = YMT
 		level = 1
 		location = kuse
 	}
@@ -13275,27 +13275,27 @@ building_manager = {
 		location = yehe
 	}
 	jurchen_barracks = {
-		tag = MDL
+		tag = WUY
 		level = 1
 		location = girin_ula
 	}
 	jurchen_barracks = {
-		tag = UPH
+		tag = HUI
 		level = 1
 		location = huifacheng
 	}
 	jurchen_barracks = {
-		tag = UPH
+		tag = HUI
 		level = 1
 		location = sunggari
 	}
 	jurchen_barracks = {
-		tag = UPH
+		tag = HUI
 		level = 1
 		location = juxeri
 	}
 	jurchen_barracks = {
-		tag = GYG
+		tag = HIY
 		level = 1
 		location = heoryeong
 	}
@@ -13330,7 +13330,7 @@ building_manager = {
 		location = hamheung
 	}
 	jurchen_barracks = {
-		tag = GYG
+		tag = HIY
 		level = 1
 		location = gyeongseong
 	}
@@ -13345,7 +13345,7 @@ building_manager = {
 		location = dumfries
 	}
 	dun_fort = {
-		tag = INB
+		tag = MNN
 		level = 1
 		location = islay
 	}
@@ -13395,17 +13395,17 @@ building_manager = {
 		location = smyrna
 	}
 	tar_kiln = {
-		tag = MGL
+		tag = TVS
 		level = 4
 		location = tavas
 	}
 	tar_kiln = {
-		tag = USK
+		tag = INA
 		level = 4
 		location = gediz
 	}
 	tar_kiln = {
-		tag = SIO
+		tag = BFR
 		level = 4
 		location = gerze
 	}
@@ -13420,7 +13420,7 @@ building_manager = {
 		location = sivas
 	}
 	tar_kiln = {
-		tag = NUY
+		tag = BHT
 		level = 4
 		location = sirnak
 	}
@@ -13430,7 +13430,7 @@ building_manager = {
 		location = izeh
 	}
 	tar_kiln = {
-		tag = TLI
+		tag = IHB
 		level = 4
 		location = dulab
 	}
@@ -13440,7 +13440,7 @@ building_manager = {
 		location = deir_qamar
 	}
 	tar_kiln = {
-		tag = BGC
+		tag = BGL
 		level = 4
 		location = nasik
 	}
@@ -13460,7 +13460,7 @@ building_manager = {
 		location = asika
 	}
 	tar_kiln = {
-		tag = LWK
+		tag = CDD
 		level = 4
 		location = phakphok
 	}
@@ -13565,12 +13565,12 @@ building_manager = {
 		location = bhadrachalam
 	}
 	elephant_hunting_grounds = {
-		tag = UEV
+		tag = BGR
 		level = 3
 		location = bandhugara
 	}
 	elephant_hunting_grounds = {
-		tag = UEV
+		tag = BGR
 		level = 3
 		location = dongartal
 	}
@@ -13595,7 +13595,7 @@ building_manager = {
 		location = nakhon_sawan
 	}
 	tar_kiln = {
-		tag = SPH
+		tag = SPN
 		level = 4
 		location = chaisri
 	}
@@ -14340,7 +14340,7 @@ building_manager = {
 		location = bazas
 	}
 	cathedral = {
-		tag = LYO
+		tag = FRZ
 		level = 1
 		location = lyon
 	}
@@ -14355,17 +14355,17 @@ building_manager = {
 		location = viviers
 	}
 	cathedral = {
-		tag = UPB
+		tag = SAN
 		level = 1
 		location = bourges
 	}
 	cathedral = {
-		tag = NAR
+		tag = NRB
 		level = 1
 		location = narbonne
 	}
 	cathedral = {
-		tag = AUE
+		tag = AUX
 		level = 1
 		location = auxerre
 	}
@@ -14385,17 +14385,17 @@ building_manager = {
 		location = cologne
 	}
 	cathedral = {
-		tag = UNT
+		tag = WRM
 		level = 1
 		location = mainz
 	}
 	cathedral = {
-		tag = HUS
+		tag = VEL
 		level = 1
 		location = trier
 	}
 	cathedral = {
-		tag = SAZ
+		tag = BRC
 		level = 1
 		location = salzburg
 	}
@@ -14405,17 +14405,17 @@ building_manager = {
 		location = prague
 	}
 	cathedral = {
-		tag = MGB
+		tag = HBS
 		level = 1
 		location = magdeburg
 	}
 	cathedral = {
-		tag = ELB
+		tag = HAM
 		level = 1
 		location = bremervorde
 	}
 	cathedral = {
-		tag = MEU
+		tag = BSC
 		level = 1
 		location = besancon
 	}
@@ -14450,7 +14450,7 @@ building_manager = {
 		location = nidaros
 	}
 	cathedral = {
-		tag = SOV
+		tag = RIG
 		level = 1
 		location = riga
 	}
@@ -14460,12 +14460,12 @@ building_manager = {
 		location = halych
 	}
 	cathedral = {
-		tag = SUD
+		tag = RAG
 		level = 1
 		location = dubrovnik
 	}
 	cathedral = {
-		tag = SUD
+		tag = RAG
 		level = 1
 		location = split
 	}
@@ -14480,7 +14480,7 @@ building_manager = {
 		location = milano
 	}
 	cathedral = {
-		tag = RMA
+		tag = CES
 		level = 1
 		location = ravenna
 	}
@@ -14495,12 +14495,12 @@ building_manager = {
 		location = vienne
 	}
 	cathedral = {
-		tag = CYR
+		tag = CYP
 		level = 1
 		location = nicosia_cyp
 	}
 	cathedral = {
-		tag = CRC
+		tag = CRT
 		level = 1
 		location = candia
 	}
@@ -14525,7 +14525,7 @@ building_manager = {
 		location = bordeaux
 	}
 	cathedral = {
-		tag = PIB
+		tag = VLT
 		level = 1
 		location = pisa
 	}
@@ -14600,7 +14600,7 @@ building_manager = {
 		location = mayapan
 	}
 	city_walls = {
-		tag = FLR
+		tag = FLO
 		level = 1
 		location = florence
 	}
@@ -14615,7 +14615,7 @@ building_manager = {
 		location = cologne
 	}
 	city_walls = {
-		tag = BOO
+		tag = BLG
 		level = 1
 		location = bologna
 	}
@@ -14625,7 +14625,7 @@ building_manager = {
 		location = tabriz
 	}
 	city_walls = {
-		tag = PIB
+		tag = VLT
 		level = 1
 		location = pisa
 	}
@@ -14665,17 +14665,17 @@ building_manager = {
 		location = herat
 	}
 	city_walls = {
-		tag = PAY
+		tag = MON
 		level = 1
 		location = paris
 	}
 	city_walls = {
-		tag = RIS
+		tag = NUR
 		level = 1
 		location = nuremberg
 	}
 	city_walls = {
-		tag = LUE
+		tag = LUB
 		level = 1
 		location = lubeck
 	}
@@ -14705,7 +14705,7 @@ building_manager = {
 		location = norwich
 	}
 	city_walls = {
-		tag = ROD
+		tag = KNI
 		level = 1
 		location = rodos
 	}
@@ -14745,12 +14745,12 @@ building_manager = {
 		location = hormuz
 	}
 	city_walls = {
-		tag = WAE
+		tag = DCI
 		level = 1
 		location = waterford
 	}
 	city_walls = {
-		tag = SOV
+		tag = RIG
 		level = 1
 		location = riga
 	}
@@ -14765,12 +14765,12 @@ building_manager = {
 		location = limerick
 	}
 	city_walls = {
-		tag = SUD
+		tag = RAG
 		level = 1
 		location = dubrovnik
 	}
 	city_walls = {
-		tag = DUB
+		tag = IMA
 		level = 1
 		location = dublin
 	}
@@ -14785,12 +14785,12 @@ building_manager = {
 		location = kologriv
 	}
 	stockade = {
-		tag = TUK
+		tag = TRB
 		level = 1
 		location = boldyzh
 	}
 	stockade = {
-		tag = TUK
+		tag = TRB
 		level = 1
 		location = rylsk
 	}
@@ -14805,7 +14805,7 @@ building_manager = {
 		location = belyov
 	}
 	stockade = {
-		tag = TAW
+		tag = TRS
 		level = 1
 		location = tarusa
 	}
@@ -14820,7 +14820,7 @@ building_manager = {
 		location = perevitska
 	}
 	stockade = {
-		tag = PRB
+		tag = PRK
 		level = 1
 		location = pronsk
 	}
@@ -14830,22 +14830,22 @@ building_manager = {
 		location = serebryanye_prudy
 	}
 	stockade = {
-		tag = NIN
+		tag = NZH
 		level = 1
 		location = nizhny_novgorod
 	}
 	stockade = {
-		tag = NIN
+		tag = NZH
 		level = 1
 		location = gorokhovets
 	}
 	stockade = {
-		tag = GOO
+		tag = GRS
 		level = 1
 		location = gorodets
 	}
 	stockade = {
-		tag = MUM
+		tag = MRM
 		level = 1
 		location = murom
 	}
@@ -14890,7 +14890,7 @@ building_manager = {
 		location = saygatsky
 	}
 	stockade = {
-		tag = GOH
+		tag = FEO
 		level = 1
 		location = theodoro
 	}
@@ -14900,82 +14900,82 @@ building_manager = {
 		location = kaffa
 	}
 	stockade = {
-		tag = ANA
+		tag = GLS
 		level = 1
 		location = belfast
 	}
 	stockade = {
-		tag = DOW
+		tag = IVG
 		level = 1
 		location = newtownards
 	}
 	stockade = {
-		tag = DES
+		tag = MCM
 		level = 1
 		location = killarney
 	}
 	stockade = {
-		tag = DES
+		tag = MCM
 		level = 1
 		location = carbery
 	}
 	stockade = {
-		tag = MEA
+		tag = ANN
 		level = 1
 		location = navan
 	}
 	stockade = {
-		tag = OIE
+		tag = OIL
 		level = 1
 		location = drogheda
 	}
 	stockade = {
-		tag = KIK
+		tag = OSS
 		level = 1
 		location = kilkenny
 	}
 	stockade = {
-		tag = TYO
+		tag = FMA
 		level = 1
 		location = dungannon
 	}
 	stockade = {
-		tag = DEY
+		tag = KEE
 		level = 1
 		location = magherafelt
 	}
 	stockade = {
-		tag = DOA
+		tag = TRY
 		level = 1
 		location = inishowen
 	}
 	stockade = {
-		tag = DOA
+		tag = TRY
 		level = 1
 		location = raphoe
 	}
 	stockade = {
-		tag = DEY
+		tag = KEE
 		level = 1
 		location = derry
 	}
 	stockade = {
-		tag = DOW
+		tag = IVG
 		level = 1
 		location = iveagh
 	}
 	stockade = {
-		tag = ROC
+		tag = CNN
 		level = 1
 		location = skreen
 	}
 	stockade = {
-		tag = DUB
+		tag = IMA
 		level = 1
 		location = glendalough
 	}
 	stockade = {
-		tag = ANA
+		tag = GLS
 		level = 1
 		location = ballycastle
 	}
@@ -14985,67 +14985,67 @@ building_manager = {
 		location = ferns
 	}
 	stockade = {
-		tag = DOA
+		tag = TRY
 		level = 1
 		location = donegal
 	}
 	stockade = {
-		tag = OIE
+		tag = OIL
 		level = 1
 		location = monaghan
 	}
 	stockade = {
-		tag = OIE
+		tag = OIL
 		level = 1
 		location = armagh
 	}
 	stockade = {
-		tag = ROC
+		tag = CNN
 		level = 1
 		location = roscommon
 	}
 	stockade = {
-		tag = MEA
+		tag = ANN
 		level = 1
 		location = longford
 	}
 	stockade = {
-		tag = GAW
+		tag = CLR
 		level = 1
 		location = clifden
 	}
 	stockade = {
-		tag = KIK
+		tag = OSS
 		level = 1
 		location = cullahill
 	}
 	stockade = {
-		tag = TYO
+		tag = FMA
 		level = 1
 		location = enniskillen
 	}
 	stockade = {
-		tag = BRF
+		tag = BFN
 		level = 1
 		location = dromahair
 	}
 	stockade = {
-		tag = BRF
+		tag = BFN
 		level = 1
 		location = cavan
 	}
 	stockade = {
-		tag = GAW
+		tag = CLR
 		level = 1
 		location = kilconnell
 	}
 	stockade = {
-		tag = TIP
+		tag = ORD
 		level = 1
 		location = moycarn
 	}
 	stockade = {
-		tag = GAW
+		tag = CLR
 		level = 1
 		location = galway
 	}
@@ -15055,17 +15055,17 @@ building_manager = {
 		location = castleconnell
 	}
 	stockade = {
-		tag = ANA
+		tag = GLS
 		level = 1
 		location = carrickfergus
 	}
 	stockade = {
-		tag = MYB
+		tag = MYO
 		level = 1
 		location = castlebar
 	}
 	stockade = {
-		tag = TIP
+		tag = ORD
 		level = 1
 		location = clonmel
 	}
@@ -15080,32 +15080,32 @@ building_manager = {
 		location = killmallock
 	}
 	stockade = {
-		tag = KLD
+		tag = KID
 		level = 1
 		location = kildare
 	}
 	stockade = {
-		tag = MYB
+		tag = MYO
 		level = 1
 		location = burrishoole
 	}
 	stockade = {
-		tag = CRE
+		tag = THO
 		level = 1
 		location = ennis
 	}
 	stockade = {
-		tag = ROC
+		tag = CNN
 		level = 1
 		location = sligo
 	}
 	stockade = {
-		tag = KLD
+		tag = KID
 		level = 1
 		location = daingean
 	}
 	stockade = {
-		tag = MEA
+		tag = ANN
 		level = 1
 		location = tullamore
 	}
@@ -15130,7 +15130,7 @@ building_manager = {
 		location = bajaur
 	}
 	stockade = {
-		tag = CIB
+		tag = CTR
 		level = 1
 		location = urtsun
 	}
@@ -15150,17 +15150,17 @@ building_manager = {
 		location = cahul
 	}
 	stockade = {
-		tag = OHE
+		tag = HSC
 		level = 1
 		location = chisinau
 	}
 	stockade = {
-		tag = BLV
+		tag = SRC
 		level = 1
 		location = soroca
 	}
 	stockade = {
-		tag = OHE
+		tag = HSC
 		level = 1
 		location = orhei
 	}
@@ -15195,17 +15195,17 @@ building_manager = {
 		location = sorokogne
 	}
 	stockade = {
-		tag = MMP
+		tag = MPR
 		level = 1
 		location = tirekka
 	}
 	stockade = {
-		tag = DAG
+		tag = DGB
 		level = 1
 		location = yendi
 	}
 	stockade = {
-		tag = KOH
+		tag = KNG
 		level = 1
 		location = kong
 	}
@@ -15230,7 +15230,7 @@ building_manager = {
 		location = lapai
 	}
 	stockade = {
-		tag = NRN
+		tag = OWO
 		level = 1
 		location = ewu
 	}
@@ -15250,7 +15250,7 @@ building_manager = {
 		location = oyo_ile
 	}
 	stockade = {
-		tag = IFB
+		tag = IFE
 		level = 1
 		location = ede
 	}
@@ -15260,32 +15260,32 @@ building_manager = {
 		location = agbonle
 	}
 	stockade = {
-		tag = IGB
+		tag = ISO
 		level = 1
 		location = ilorin
 	}
 	stockade = {
-		tag = IFB
+		tag = IFE
 		level = 1
 		location = ife
 	}
 	stockade = {
-		tag = IGB
+		tag = ISO
 		level = 1
 		location = offa
 	}
 	stockade = {
-		tag = IGB
+		tag = ISO
 		level = 1
 		location = oke_ila
 	}
 	stockade = {
-		tag = IEB
+		tag = IJB
 		level = 1
 		location = eko
 	}
 	stockade = {
-		tag = FON
+		tag = KET
 		level = 1
 		location = ketu
 	}
@@ -15305,7 +15305,7 @@ building_manager = {
 		location = enugu
 	}
 	stockade = {
-		tag = IEB
+		tag = IJB
 		level = 1
 		location = ijebu_ode
 	}
@@ -15340,7 +15340,7 @@ building_manager = {
 		location = garalo
 	}
 	stockade = {
-		tag = AGI
+		tag = SGH
 		level = 1
 		location = awlil
 	}
@@ -15355,12 +15355,12 @@ building_manager = {
 		location = kaedi
 	}
 	stockade = {
-		tag = GAE
+		tag = TMK
 		level = 1
 		location = tadmekka
 	}
 	stockade = {
-		tag = HOM
+		tag = TFK
 		level = 1
 		location = hombori
 	}
@@ -15395,27 +15395,27 @@ building_manager = {
 		location = diebougou
 	}
 	stockade = {
-		tag = YAG
+		tag = YAT
 		level = 1
 		location = yatenga
 	}
 	stockade = {
-		tag = TED
+		tag = TEN
 		level = 1
 		location = tenkodogo
 	}
 	stockade = {
-		tag = BOM
+		tag = BSM
 		level = 1
 		location = boussouma
 	}
 	stockade = {
-		tag = GWK
+		tag = GWI
 		level = 1
 		location = sya
 	}
 	stockade = {
-		tag = NUN
+		tag = GUR
 		level = 1
 		location = nungu
 	}
@@ -15475,17 +15475,17 @@ building_manager = {
 		location = edd
 	}
 	stockade = {
-		tag = BLW
+		tag = DHK
 		level = 1
 		location = dahlak
 	}
 	stockade = {
-		tag = ADL
+		tag = HRL
 		level = 1
 		location = dakkar
 	}
 	stockade = {
-		tag = ADL
+		tag = HRL
 		level = 1
 		location = harar
 	}
@@ -15520,17 +15520,17 @@ building_manager = {
 		location = agordat
 	}
 	stockade = {
-		tag = BZI
+		tag = BZN
 		level = 1
 		location = tesenei
 	}
 	stockade = {
-		tag = BLW
+		tag = DHK
 		level = 1
 		location = massawa
 	}
 	stockade = {
-		tag = SUQ
+		tag = SKN
 		level = 1
 		location = badi
 	}
@@ -15595,12 +15595,12 @@ building_manager = {
 		location = aswan
 	}
 	stockade = {
-		tag = SUQ
+		tag = SKN
 		level = 1
 		location = deraheib
 	}
 	stockade = {
-		tag = SUQ
+		tag = SKN
 		level = 1
 		location = suakin
 	}
@@ -15620,7 +15620,7 @@ building_manager = {
 		location = unju
 	}
 	stockade = {
-		tag = HWJ
+		tag = SSG
 		level = 1
 		location = hwaju
 	}
@@ -15715,7 +15715,7 @@ building_manager = {
 		location = mianzhou
 	}
 	stockade = {
-		tag = MZU
+		tag = WMO
 		level = 1
 		location = shiquan_maozhou
 	}
@@ -15735,7 +15735,7 @@ building_manager = {
 		location = qiongzhou
 	}
 	stockade = {
-		tag = LGA
+		tag = LGZ
 		level = 1
 		location = qingchuan
 	}
@@ -15765,12 +15765,12 @@ building_manager = {
 		location = khalzan_shireg
 	}
 	stockade = {
-		tag = LLI
+		tag = LAL
 		level = 1
 		location = boduna
 	}
 	stockade = {
-		tag = MUJ
+		tag = ASU
 		level = 1
 		location = malong
 	}
@@ -15785,7 +15785,7 @@ building_manager = {
 		location = xinkai
 	}
 	stockade = {
-		tag = TUQ
+		tag = AID
 		level = 1
 		location = huncun
 	}
@@ -15800,17 +15800,17 @@ building_manager = {
 		location = luzhang
 	}
 	stockade = {
-		tag = BXI
+		tag = YJI
 		level = 1
 		location = runyan
 	}
 	stockade = {
-		tag = BSE
+		tag = BZH
 		level = 1
 		location = ningfan
 	}
 	stockade = {
-		tag = HEQ
+		tag = HQG
 		level = 1
 		location = heqing
 	}
@@ -15825,7 +15825,7 @@ building_manager = {
 		location = jianchang_sichuan
 	}
 	stockade = {
-		tag = HAK
+		tag = DIL
 		level = 1
 		location = kozluk
 	}
@@ -15850,12 +15850,12 @@ building_manager = {
 		location = savur
 	}
 	stockade = {
-		tag = HAK
+		tag = DIL
 		level = 1
 		location = hasankeyf
 	}
 	stockade = {
-		tag = HRP
+		tag = CEM
 		level = 1
 		location = palu
 	}
@@ -15870,22 +15870,22 @@ building_manager = {
 		location = diyarbekir
 	}
 	stockade = {
-		tag = MOJ
+		tag = DSN
 		level = 1
 		location = mosul
 	}
 	stockade = {
-		tag = NUY
+		tag = BHT
 		level = 1
 		location = cizre
 	}
 	stockade = {
-		tag = HRP
+		tag = CEM
 		level = 1
 		location = bingol
 	}
 	stockade = {
-		tag = BII
+		tag = HZN
 		level = 1
 		location = bitlis
 	}
@@ -15895,22 +15895,22 @@ building_manager = {
 		location = tatvan
 	}
 	stockade = {
-		tag = HRP
+		tag = CEM
 		level = 1
 		location = cemisgezek
 	}
 	stockade = {
-		tag = GAN
+		tag = ZBR
 		level = 1
 		location = akre
 	}
 	stockade = {
-		tag = MOJ
+		tag = DSN
 		level = 1
 		location = duhok
 	}
 	stockade = {
-		tag = HRP
+		tag = CEM
 		level = 1
 		location = sivrice
 	}
@@ -15920,12 +15920,12 @@ building_manager = {
 		location = egil
 	}
 	stockade = {
-		tag = AMY
+		tag = HKK
 		level = 1
 		location = hakkari
 	}
 	stockade = {
-		tag = BII
+		tag = HZN
 		level = 1
 		location = hizan
 	}
@@ -15935,7 +15935,7 @@ building_manager = {
 		location = hazro
 	}
 	stockade = {
-		tag = HAK
+		tag = DIL
 		level = 1
 		location = kulp
 	}
@@ -15945,57 +15945,57 @@ building_manager = {
 		location = van
 	}
 	stockade = {
-		tag = BII
+		tag = HZN
 		level = 1
 		location = bahcesaray
 	}
 	stockade = {
-		tag = AMY
+		tag = HKK
 		level = 1
 		location = baskale
 	}
 	stockade = {
-		tag = SAF
+		tag = SYY
 		level = 1
 		location = erbil
 	}
 	stockade = {
-		tag = BII
+		tag = HZN
 		level = 1
 		location = mus
 	}
 	stockade = {
-		tag = GAN
+		tag = ZBR
 		level = 1
 		location = rawanduz
 	}
 	stockade = {
-		tag = HAK
+		tag = DIL
 		level = 1
 		location = mayyafariqin
 	}
 	stockade = {
-		tag = AMY
+		tag = HKK
 		level = 1
 		location = semdinli
 	}
 	stockade = {
-		tag = TMA
+		tag = HTY
 		level = 1
 		location = taman
 	}
 	stockade = {
-		tag = KHY
+		tag = DML
 		level = 1
 		location = maku
 	}
 	stockade = {
-		tag = YER
+		tag = ARM
 		level = 1
 		location = khor_virap
 	}
 	stockade = {
-		tag = KUF
+		tag = HLL
 		level = 1
 		location = hillah
 	}
@@ -16010,17 +16010,17 @@ building_manager = {
 		location = khalkhal
 	}
 	stockade = {
-		tag = TLI
+		tag = IHB
 		level = 1
 		location = astara
 	}
 	stockade = {
-		tag = SRZ
+		tag = ARD
 		level = 1
 		location = sanandaj
 	}
 	stockade = {
-		tag = KHY
+		tag = DML
 		level = 1
 		location = khoy
 	}
@@ -16040,12 +16040,12 @@ building_manager = {
 		location = ujan
 	}
 	stockade = {
-		tag = SRZ
+		tag = ARD
 		level = 1
 		location = sulaymaniyah
 	}
 	stockade = {
-		tag = SRZ
+		tag = ARD
 		level = 1
 		location = sahrazur
 	}
@@ -16065,7 +16065,7 @@ building_manager = {
 		location = barza
 	}
 	stockade = {
-		tag = GAN
+		tag = ZBR
 		level = 1
 		location = sardasht
 	}
@@ -16075,7 +16075,7 @@ building_manager = {
 		location = kamyaran
 	}
 	stockade = {
-		tag = SRZ
+		tag = ARD
 		level = 1
 		location = muchesh
 	}
@@ -16085,12 +16085,12 @@ building_manager = {
 		location = nahavand
 	}
 	stockade = {
-		tag = SRZ
+		tag = ARD
 		level = 1
 		location = qasr_shirin
 	}
 	stockade = {
-		tag = URM
+		tag = MKW
 		level = 1
 		location = osnavieh
 	}
@@ -16100,17 +16100,17 @@ building_manager = {
 		location = bisotun
 	}
 	stockade = {
-		tag = URM
+		tag = MKW
 		level = 1
 		location = mahabad
 	}
 	stockade = {
-		tag = GAN
+		tag = ZBR
 		level = 1
 		location = piranshahr
 	}
 	stockade = {
-		tag = GAN
+		tag = ZBR
 		level = 1
 		location = qaladiza
 	}
@@ -16195,7 +16195,7 @@ building_manager = {
 		location = rongpo
 	}
 	stockade = {
-		tag = SKM
+		tag = SKK
 		level = 1
 		location = phari
 	}
@@ -16225,7 +16225,7 @@ building_manager = {
 		location = ganze
 	}
 	stockade = {
-		tag = NYR
+		tag = NYA
 		level = 1
 		location = khordong
 	}
@@ -16235,12 +16235,12 @@ building_manager = {
 		location = dzagyal
 	}
 	stockade = {
-		tag = DED
+		tag = DRG
 		level = 1
 		location = katok
 	}
 	stockade = {
-		tag = DED
+		tag = DRG
 		level = 1
 		location = tromge
 	}
@@ -16285,22 +16285,22 @@ building_manager = {
 		location = sangme
 	}
 	stockade = {
-		tag = NUH
+		tag = NBH
 		level = 1
 		location = biru
 	}
 	stockade = {
-		tag = NYR
+		tag = NYA
 		level = 1
 		location = nyarong
 	}
 	stockade = {
-		tag = LJI
+		tag = GYT
 		level = 1
 		location = nixi
 	}
 	stockade = {
-		tag = BSE
+		tag = BZH
 		level = 1
 		location = yongning_baisheng
 	}
@@ -16320,37 +16320,37 @@ building_manager = {
 		location = lushan_yazhou
 	}
 	stockade = {
-		tag = MZU
+		tag = WMO
 		level = 1
 		location = wenchuan
 	}
 	stockade = {
-		tag = MZU
+		tag = WMO
 		level = 1
 		location = wenshan
 	}
 	stockade = {
-		tag = SGP
+		tag = SNP
 		level = 1
 		location = maerkang
 	}
 	stockade = {
-		tag = SGP
+		tag = SNP
 		level = 1
 		location = songzhou_songpan
 	}
 	stockade = {
-		tag = SGP
+		tag = SNP
 		level = 1
 		location = heishui
 	}
 	stockade = {
-		tag = TZA
+		tag = KHG
 		level = 1
 		location = tewo
 	}
 	stockade = {
-		tag = LGA
+		tag = LGZ
 		level = 1
 		location = pingwu
 	}
@@ -16365,7 +16365,7 @@ building_manager = {
 		location = wenxian_gongchang
 	}
 	stockade = {
-		tag = SGP
+		tag = SNP
 		level = 1
 		location = fuzhou_songpan
 	}
@@ -16375,42 +16375,42 @@ building_manager = {
 		location = lidian
 	}
 	stockade = {
-		tag = TZA
+		tag = KHG
 		level = 1
 		location = kedang
 	}
 	stockade = {
-		tag = TZA
+		tag = KHG
 		level = 1
 		location = amchok
 	}
 	stockade = {
-		tag = TZA
+		tag = KHG
 		level = 1
 		location = sangqu
 	}
 	stockade = {
-		tag = HZO
+		tag = HEZ
 		level = 1
 		location = hezhou
 	}
 	stockade = {
-		tag = HZO
+		tag = HEZ
 		level = 1
 		location = dingqiang
 	}
 	stockade = {
-		tag = HZO
+		tag = HEZ
 		level = 1
 		location = jishi
 	}
 	stockade = {
-		tag = HZO
+		tag = HEZ
 		level = 1
 		location = guide
 	}
 	stockade = {
-		tag = GYL
+		tag = GYE
 		level = 1
 		location = yungdrung
 	}
@@ -16435,17 +16435,17 @@ building_manager = {
 		location = dartsedo
 	}
 	stockade = {
-		tag = LTH
+		tag = LTN
 		level = 1
 		location = kazhi
 	}
 	stockade = {
-		tag = NYR
+		tag = NYA
 		level = 1
 		location = dzogon
 	}
 	stockade = {
-		tag = GYL
+		tag = GYE
 		level = 1
 		location = zhanggu
 	}
@@ -16470,7 +16470,7 @@ building_manager = {
 		location = paro
 	}
 	stockade = {
-		tag = LJI
+		tag = GYT
 		level = 1
 		location = tongan_lijiang
 	}
@@ -16480,7 +16480,7 @@ building_manager = {
 		location = adeqiu
 	}
 	stockade = {
-		tag = SKM
+		tag = SKK
 		level = 1
 		location = yuksom
 	}
@@ -16490,17 +16490,17 @@ building_manager = {
 		location = kaiyuan_jurchen
 	}
 	stockade = {
-		tag = UPH
+		tag = HUI
 		level = 1
 		location = huifacheng
 	}
 	stockade = {
-		tag = MDL
+		tag = WUY
 		level = 1
 		location = girin_ula
 	}
 	stockade = {
-		tag = MDL
+		tag = WUY
 		level = 1
 		location = changchun
 	}
@@ -16515,12 +16515,12 @@ building_manager = {
 		location = donggo
 	}
 	stockade = {
-		tag = GYG
+		tag = HIY
 		level = 1
 		location = onseong
 	}
 	stockade = {
-		tag = GYG
+		tag = HIY
 		level = 1
 		location = heoryeong
 	}
@@ -16545,12 +16545,12 @@ building_manager = {
 		location = hetu_ala
 	}
 	stockade = {
-		tag = UPH
+		tag = HUI
 		level = 1
 		location = juxeri
 	}
 	stockade = {
-		tag = TUQ
+		tag = AID
 		level = 1
 		location = longjing
 	}
@@ -16560,12 +16560,12 @@ building_manager = {
 		location = musan
 	}
 	stockade = {
-		tag = GYG
+		tag = HIY
 		level = 1
 		location = gyeongseong
 	}
 	stockade = {
-		tag = UPH
+		tag = HUI
 		level = 1
 		location = sunggari
 	}
@@ -16605,7 +16605,7 @@ building_manager = {
 		location = bijni
 	}
 	stockade = {
-		tag = LWK
+		tag = CDD
 		level = 1
 		location = vijayapur
 	}
@@ -16645,12 +16645,12 @@ building_manager = {
 		location = firuzabad
 	}
 	stockade = {
-		tag = KYN
+		tag = KHU
 		level = 1
 		location = khunj
 	}
 	stockade = {
-		tag = SIF
+		tag = FAL
 		level = 1
 		location = ahel
 	}
@@ -16680,7 +16680,7 @@ building_manager = {
 		location = torbat_e_jam
 	}
 	stockade = {
-		tag = SBV
+		tag = SRB
 		level = 1
 		location = haresabad
 	}
@@ -16690,7 +16690,7 @@ building_manager = {
 		location = maiwand
 	}
 	stockade = {
-		tag = BOT
+		tag = BSD
 		level = 1
 		location = musa_qala
 	}
@@ -16735,7 +16735,7 @@ building_manager = {
 		location = ij_iran
 	}
 	stockade = {
-		tag = DAB
+		tag = JUR
 		level = 1
 		location = hajjiabad_zarrindasht
 	}
@@ -16775,37 +16775,37 @@ building_manager = {
 		location = abu_dhabi
 	}
 	stockade = {
-		tag = SIF
+		tag = FAL
 		level = 1
 		location = siraf
 	}
 	stockade = {
-		tag = TII
+		tag = JSK
 		level = 1
 		location = bandar_e_jask
 	}
 	stockade = {
-		tag = GIA
+		tag = FMN
 		level = 1
 		location = fuman
 	}
 	stockade = {
-		tag = GIA
+		tag = FMN
 		level = 1
 		location = lahijan
 	}
 	stockade = {
-		tag = GIA
+		tag = FMN
 		level = 1
 		location = langarud
 	}
 	stockade = {
-		tag = GIA
+		tag = FMN
 		level = 1
 		location = rasht
 	}
 	stockade = {
-		tag = TLI
+		tag = IHB
 		level = 1
 		location = bandar_e_anzali
 	}
@@ -16845,7 +16845,7 @@ building_manager = {
 		location = hinglaj
 	}
 	stockade = {
-		tag = TII
+		tag = JSK
 		level = 1
 		location = al_tiz
 	}
@@ -16860,7 +16860,7 @@ building_manager = {
 		location = qaleh_ganj
 	}
 	stockade = {
-		tag = TII
+		tag = JSK
 		level = 1
 		location = bashagard
 	}
@@ -16920,37 +16920,37 @@ building_manager = {
 		location = lar
 	}
 	stockade = {
-		tag = KYN
+		tag = KHU
 		level = 1
 		location = kariyan
 	}
 	stockade = {
-		tag = QOA
+		tag = QOM
 		level = 1
 		location = qom
 	}
 	stockade = {
-		tag = GOG
+		tag = ASR
 		level = 1
 		location = astarabad
 	}
 	stockade = {
-		tag = ESF
+		tag = SFR
 		level = 1
 		location = esfarayen
 	}
 	stockade = {
-		tag = SBV
+		tag = SRB
 		level = 1
 		location = meyami
 	}
 	stockade = {
-		tag = SBV
+		tag = SRB
 		level = 1
 		location = sabzevar
 	}
 	stockade = {
-		tag = ESF
+		tag = SFR
 		level = 1
 		location = agh_qala
 	}
@@ -16960,7 +16960,7 @@ building_manager = {
 		location = kasriskari
 	}
 	stockade = {
-		tag = AAA
+		tag = AVR
 		level = 1
 		location = omalo
 	}
@@ -17010,22 +17010,22 @@ building_manager = {
 		location = shirvan
 	}
 	stockade = {
-		tag = SHD
+		tag = SKI
 		level = 1
 		location = agsu
 	}
 	stockade = {
-		tag = AAA
+		tag = AVR
 		level = 1
 		location = khunzakh
 	}
 	stockade = {
-		tag = TAC
+		tag = TRK
 		level = 1
 		location = tarki
 	}
 	stockade = {
-		tag = AAA
+		tag = AVR
 		level = 1
 		location = kumukh
 	}
@@ -17035,12 +17035,12 @@ building_manager = {
 		location = gladzor
 	}
 	stockade = {
-		tag = YER
+		tag = ARM
 		level = 1
 		location = sotk
 	}
 	stockade = {
-		tag = TMA
+		tag = HTY
 		level = 1
 		location = copa
 	}
@@ -17050,12 +17050,12 @@ building_manager = {
 		location = akhtar
 	}
 	stockade = {
-		tag = TMA
+		tag = HTY
 		level = 1
 		location = mapa
 	}
 	stockade = {
-		tag = TMA
+		tag = HTY
 		level = 1
 		location = shanjir
 	}
@@ -17075,7 +17075,7 @@ building_manager = {
 		location = shkhancheriekhabl
 	}
 	stockade = {
-		tag = TMA
+		tag = HTY
 		level = 1
 		location = susaco
 	}
@@ -17090,12 +17090,12 @@ building_manager = {
 		location = belorechensk
 	}
 	stockade = {
-		tag = SHD
+		tag = SKI
 		level = 1
 		location = shaki
 	}
 	stockade = {
-		tag = KAE
+		tag = KCN
 		level = 1
 		location = gandzasar
 	}
@@ -17105,7 +17105,7 @@ building_manager = {
 		location = kapan_armenia
 	}
 	stockade = {
-		tag = KAE
+		tag = KCN
 		level = 1
 		location = kashatagh
 	}
@@ -17115,27 +17115,27 @@ building_manager = {
 		location = arkhyz
 	}
 	stockade = {
-		tag = SIM
+		tag = DZK
 		level = 1
 		location = tsontaroy_kala
 	}
 	stockade = {
-		tag = LES
+		tag = LEK
 		level = 1
 		location = kubachi
 	}
 	stockade = {
-		tag = LES
+		tag = LEK
 		level = 1
 		location = kurakh
 	}
 	stockade = {
-		tag = LES
+		tag = LEK
 		level = 1
 		location = rutul
 	}
 	stockade = {
-		tag = LES
+		tag = LEK
 		level = 1
 		location = khuchni
 	}
@@ -17155,7 +17155,7 @@ building_manager = {
 		location = dhamar
 	}
 	stockade = {
-		tag = SNA
+		tag = YAM
 		level = 1
 		location = sana_yemen
 	}
@@ -17175,7 +17175,7 @@ building_manager = {
 		location = al_udayd
 	}
 	stockade = {
-		tag = YBR
+		tag = MRH
 		level = 1
 		location = harad_al_ahsa
 	}
@@ -17290,7 +17290,7 @@ building_manager = {
 		location = tathlith
 	}
 	stockade = {
-		tag = SNA
+		tag = YAM
 		level = 1
 		location = al_husayniyah
 	}
@@ -17335,12 +17335,12 @@ building_manager = {
 		location = muwayh
 	}
 	stockade = {
-		tag = YBR
+		tag = MRH
 		level = 1
 		location = yabrin
 	}
 	stockade = {
-		tag = SNA
+		tag = YAM
 		level = 1
 		location = najran
 	}
@@ -17440,7 +17440,7 @@ building_manager = {
 		location = rome
 	}
 	aqueduct_system = {
-		tag = AVI
+		tag = ORA
 		level = 1
 		location = avignon
 	}
@@ -17450,7 +17450,7 @@ building_manager = {
 		location = segovia
 	}
 	porto_pisano = {
-		tag = PIB
+		tag = VLT
 		level = 1
 		location = pisa
 	}
@@ -17490,7 +17490,7 @@ building_manager = {
 		location = elgin
 	}
 	itinerant_court_seat = {
-		tag = INB
+		tag = MNN
 		level = 1
 		location = islay
 	}
