@@ -8,3 +8,6 @@ Thumbs.db
 
 # Throwaway exports
 *.tgz
+
+# Standing prior versions of edited files (e.g. tools/generate.py.bak)
+*.bak

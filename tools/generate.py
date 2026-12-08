@@ -9,6 +9,7 @@ Only files that must change are written:
 """
 import argparse
 import colorsys
+import glob
 import hashlib
 import os
 import re
@@ -387,6 +388,8 @@ def main():
                 locs |= set(d['locations'])
         return locs
 
+    foreign = foreign_buildings(args.vanilla)
+
     def process(k, v):
         """New value for entry k = v, or None to drop it."""
         if k in barren or (isinstance(v, str) and v in barren):  # markets, roads, town rights, ...
@@ -400,6 +403,10 @@ def main():
         loc = pdx.get(v, 'location')
         t = pdx.get(v, 'tag')
         if loc and t in dropped and k not in ('army', 'levy'):  # building owner follows location
+            if t in reused:  # the tag still exists, it keeps its building
+                return v
+            if k in foreign and k not in JAPAN_CLAN_BUILDINGS:
+                return None  # 2026-12-07: e.g. an order's commandery must not become the location owner's own
             nt = tag_for_location(loc)
             return [(kk, o, nt if kk == 'tag' else vv) for kk, o, vv in v] if nt else None
         if k == 'saint':
@@ -504,6 +511,23 @@ def main():
         write_barren_rules(args.variant)
         write_submod_metadata(args.variant)
     report(nations, dropped, remap, changed, args.variant)
+
+
+# Foreign buildings (built by another country in your land) of the Japanese clans: kept and given to the
+# location's new owner, since the Japanese nations are what the clans became.
+JAPAN_CLAN_BUILDINGS = {'shoen', 'yamashiro', 'yakata', 'kokufu', 'tatara', 'clan_shipyards', 'clan_family_shrine', 'gosho'}
+
+
+def foreign_buildings(vanilla):
+    """Building types with is_foreign = yes (owned by another country than the location's owner)."""
+    out = set()
+    for p in glob.glob(os.path.join(vanilla, 'in_game', 'common', 'building_types', '*.txt')):
+        with open(p, encoding='utf-8-sig') as f:
+            text = f.read()
+        for m in re.finditer(r'^(\w+)\s*=\s*\{(.*?)^\}', text, re.S | re.M):
+            if re.search(r'^\s*is_foreign\s*=\s*yes', m.group(2), re.M):
+                out.add(m.group(1))
+    return out
 
 
 def write_barren_rules(variant):

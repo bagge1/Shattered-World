@@ -4604,321 +4604,6 @@ building_manager = {
 		level = 1
 		location = lubeck
 	}
-	hanseatic_kontor = {
-		tag = LUB
-		level = 3
-		location = lubeck
-	}
-	hanseatic_kontor = {
-		tag = GOT
-		level = 2
-		location = visby
-	}
-	hanseatic_kontor = {
-		tag = RIG
-		level = 2
-		location = riga
-	}
-	hanseatic_kontor = {
-		tag = HAM
-		level = 2
-		location = hamburg
-	}
-	hanseatic_kontor = {
-		tag = ALL
-		level = 2
-		location = goslar
-	}
-	hanseatic_kontor = {
-		tag = OLD
-		level = 2
-		location = bremen
-	}
-	hanseatic_kontor = {
-		tag = SWR
-		level = 2
-		location = rostock
-	}
-	hanseatic_kontor = {
-		tag = SWR
-		level = 2
-		location = wismar
-	}
-	hanseatic_kontor = {
-		tag = VOR
-		level = 2
-		location = stralsund
-	}
-	hanseatic_kontor = {
-		tag = HTR
-		level = 2
-		location = kiel
-	}
-	hanseatic_kontor = {
-		tag = ANH
-		level = 2
-		location = wittenberg
-	}
-	hanseatic_kontor = {
-		tag = LUU
-		level = 2
-		location = luneburg
-	}
-	hanseatic_kontor = {
-		tag = VOR
-		level = 2
-		location = wolgast
-	}
-	hanseatic_kontor = {
-		tag = HBS
-		level = 2
-		location = magdeburg
-	}
-	hanseatic_kontor = {
-		tag = NWG
-		level = 2
-		location = stettin
-	}
-	hanseatic_kontor = {
-		tag = DAZ
-		level = 2
-		location = gdansk
-	}
-	hanseatic_kontor = {
-		tag = BRW
-		level = 2
-		location = brunswick
-	}
-	hanseatic_kontor = {
-		tag = SMD
-		level = 2
-		location = konigsberg
-	}
-	hanseatic_kontor = {
-		tag = KLC
-		level = 2
-		location = cologne
-	}
-	hanseatic_kontor = {
-		tag = DTM
-		level = 2
-		location = dortmund
-	}
-	hanseatic_kontor = {
-		tag = WEL
-		level = 2
-		location = bruges
-	}
-	hanseatic_kontor = {
-		tag = ANW
-		level = 2
-		location = antwerp
-	}
-	hanseatic_kontor = {
-		tag = BLB
-		level = 1
-		location = berlin
-	}
-	hanseatic_kontor = {
-		tag = BMS
-		level = 1
-		location = leipzig
-	}
-	hanseatic_kontor = {
-		tag = SWZ
-		level = 1
-		location = erfurt
-	}
-	hanseatic_kontor = {
-		tag = NID
-		level = 1
-		location = frankfurt
-	}
-	hanseatic_kontor = {
-		tag = PDB
-		level = 1
-		location = paderborn
-	}
-	hanseatic_kontor = {
-		tag = MRS
-		level = 1
-		location = dusseldorf
-	}
-	hanseatic_kontor = {
-		tag = RVB
-		level = 1
-		location = osnabruck
-	}
-	hanseatic_kontor = {
-		tag = MUE
-		level = 1
-		location = munster
-	}
-	hanseatic_kontor = {
-		tag = ESO
-		level = 1
-		location = tallinn
-	}
-	hanseatic_kontor = {
-		tag = BID
-		level = 1
-		location = tartu
-	}
-	hanseatic_kontor = {
-		tag = MDD
-		level = 1
-		location = london
-	}
-	hanseatic_kontor = {
-		tag = VOK
-		level = 1
-		location = novgorod
-	}
-	hanseatic_kontor = {
-		tag = CHL
-		level = 1
-		location = torun
-	}
-	hanseatic_shipwright_guild = {
-		tag = HAM
-		level = 1
-		location = hamburg
-	}
-	hanseatic_shipwright_guild = {
-		tag = LUB
-		level = 1
-		location = lubeck
-	}
-	hanseatic_town_hall = {
-		tag = LUB
-		level = 1
-		location = lubeck
-	}
-	merchant_guild_chapel = {
-		tag = LUB
-		level = 1
-		location = lubeck
-	}
-	banking_office = {
-		tag = FLO
-		level = 1
-		location = florence
-	}
-	banking_office = {
-		tag = MDD
-		level = 1
-		location = london
-	}
-	banking_office = {
-		tag = WEL
-		level = 1
-		location = bruges
-	}
-	banking_office = {
-		tag = MON
-		level = 1
-		location = paris
-	}
-	banking_office = {
-		tag = ORA
-		level = 1
-		location = avignon
-	}
-	banking_office = {
-		tag = KNI
-		level = 1
-		location = rodos
-	}
-	banking_office = {
-		tag = FLO
-		level = 1
-		location = florence
-	}
-	banking_office = {
-		tag = BAL
-		level = 1
-		location = barcelona
-	}
-	banking_office = {
-		tag = SEI
-		level = 1
-		location = sevilla
-	}
-	banking_office = {
-		tag = MLR
-		level = 1
-		location = palma
-	}
-	banking_office = {
-		tag = MON
-		level = 1
-		location = paris
-	}
-	banking_office = {
-		tag = ORA
-		level = 1
-		location = avignon
-	}
-	banking_office = {
-		tag = NIC
-		level = 1
-		location = nice
-	}
-	banking_office = {
-		tag = AQI
-		level = 1
-		location = marseille
-	}
-	banking_office = {
-		tag = MDD
-		level = 1
-		location = london
-	}
-	banking_office = {
-		tag = WEL
-		level = 1
-		location = bruges
-	}
-	banking_office = {
-		tag = COS
-		level = 1
-		location = constantinople
-	}
-	banking_office = {
-		tag = KNI
-		level = 1
-		location = rodos
-	}
-	banking_office = {
-		tag = CYP
-		level = 1
-		location = nicosia_cyp
-	}
-	banking_office = {
-		tag = FIA
-		level = 1
-		location = jerusalem
-	}
-	banking_office = {
-		tag = FLO
-		level = 1
-		location = florence
-	}
-	banking_office = {
-		tag = LAO
-		level = 1
-		location = naples
-	}
-	banking_office = {
-		tag = KNI
-		level = 1
-		location = rodos
-	}
-	banking_office = {
-		tag = ORA
-		level = 1
-		location = avignon
-	}
 	castle = {
 		tag = MDD
 		level = 1
@@ -5940,269 +5625,159 @@ building_manager = {
 		location = ayora
 	}
 	order_commandery = {
-		tag = NET
+		tag = KNI
 		level = 1
 		location = tortosa
 	}
 	order_commandery = {
-		tag = NAV
+		tag = KNI
 		level = 1
 		location = pamplona
 	}
 	order_commandery = {
-		tag = AUV
+		tag = KNI
 		level = 1
 		location = vodable
 	}
 	order_commandery = {
-		tag = OCA
+		tag = KNI
 		level = 1
 		location = consuegra
 	}
 	order_commandery = {
-		tag = OCA
+		tag = KNI
 		level = 1
 		location = alcazar_de_san_juan
 	}
 	order_commandery = {
-		tag = ALJ
+		tag = KNI
 		level = 1
 		location = crato
 	}
 	order_commandery = {
-		tag = BEX
+		tag = KNI
 		level = 1
 		location = proenca_nova
 	}
 	order_commandery = {
-		tag = BAX
+		tag = KNI
 		level = 1
 		location = serpa
 	}
 	order_commandery = {
-		tag = BAX
+		tag = KNI
 		level = 1
 		location = moura
 	}
 	order_commandery = {
-		tag = MDD
+		tag = KNI
 		level = 1
 		location = london
 	}
 	order_commandery = {
-		tag = IMA
+		tag = KNI
 		level = 1
 		location = dublin
 	}
 	order_commandery = {
-		tag = LOH
+		tag = KNI
 		level = 1
 		location = edinburgh
 	}
 	order_commandery = {
-		tag = UPO
+		tag = KNI
 		level = 1
 		location = poitiers
 	}
 	order_commandery = {
-		tag = AUX
+		tag = KNI
 		level = 1
 		location = chatillon_sur_seine
 	}
 	order_commandery = {
-		tag = MON
+		tag = KNI
 		level = 1
 		location = paris
 	}
 	order_commandery = {
-		tag = ZUT
+		tag = KNI
 		level = 1
 		location = harderwijk
 	}
 	order_commandery = {
-		tag = PYR
+		tag = KNI
 		level = 1
 		location = szadzko
 	}
 	order_commandery = {
-		tag = OPA
+		tag = KNI
 		level = 1
 		location = opava
 	}
 	order_commandery = {
-		tag = POA
+		tag = KNI
 		level = 1
 		location = poznan
 	}
 	order_commandery = {
-		tag = FUN
+		tag = KNI
 		level = 1
 		location = odense
 	}
 	order_commandery = {
-		tag = SOD
+		tag = KNI
 		level = 1
 		location = strangnas
 	}
 	order_commandery = {
-		tag = BUA
+		tag = KNI
 		level = 1
 		location = buda
 	}
 	order_commandery = {
-		tag = BAF
+		tag = KNI
 		level = 1
 		location = andria
 	}
 	order_commandery = {
-		tag = LAO
+		tag = KNI
 		level = 1
 		location = caserta
 	}
 	order_commandery = {
-		tag = DEA
+		tag = KNI
 		level = 1
 		location = messina
 	}
 	order_commandery = {
-		tag = MIM
+		tag = KNI
 		level = 1
 		location = rome
 	}
 	order_commandery = {
-		tag = VLT
+		tag = KNI
 		level = 1
 		location = pisa
 	}
 	order_commandery = {
-		tag = ATI
+		tag = KNI
 		level = 1
 		location = asti
 	}
 	order_commandery = {
-		tag = VEI
+		tag = KNI
 		level = 1
 		location = venice
 	}
 	order_commandery = {
-		tag = NIM
+		tag = KNI
 		level = 1
 		location = nimes
 	}
 	order_commandery = {
-		tag = TOI
+		tag = KNI
 		level = 1
 		location = toulouse
-	}
-	order_commandery = {
-		tag = UNE
-		level = 1
-		location = vienna
-	}
-	order_commandery = {
-		tag = LOO
-		level = 1
-		location = borgloon
-	}
-	order_commandery = {
-		tag = LIO
-		level = 1
-		location = usti_nad_labem
-	}
-	order_commandery = {
-		tag = VOS
-		level = 1
-		location = epinal
-	}
-	order_commandery = {
-		tag = EIC
-		level = 1
-		location = weissenburg
-	}
-	order_commandery = {
-		tag = MEE
-		level = 1
-		location = modon
-	}
-	order_commandery = {
-		tag = WDE
-		level = 1
-		location = marburg
-	}
-	order_commandery = {
-		tag = WIE
-		level = 1
-		location = coblenz
-	}
-	order_commandery = {
-		tag = VEI
-		level = 1
-		location = treviso
-	}
-	order_commandery = {
-		tag = VEL
-		level = 1
-		location = trier
-	}
-	order_commandery = {
-		tag = PAI
-		level = 1
-		location = viterbo
-	}
-	order_commandery = {
-		tag = CPI
-		level = 1
-		location = manfredonia
-	}
-	order_commandery = {
-		tag = BRW
-		level = 1
-		location = brunswick
-	}
-	order_commandery = {
-		tag = OLD
-		level = 1
-		location = bremen
-	}
-	order_commandery = {
-		tag = LUB
-		level = 1
-		location = lubeck
-	}
-	order_commandery = {
-		tag = GIG
-		level = 1
-		location = girgenti
-	}
-	order_commandery = {
-		tag = ZAO
-		level = 1
-		location = toro
-	}
-	order_commandery = {
-		tag = WDB
-		level = 1
-		location = ravensburg
-	}
-	order_commandery = {
-		tag = SWZ
-		level = 1
-		location = apolda
-	}
-	order_commandery = {
-		tag = SUH
-		level = 1
-		location = bolzano
-	}
-	order_commandery = {
-		tag = NRT
-		level = 1
-		location = utrecht
-	}
-	order_commandery = {
-		tag = MUE
-		level = 1
-		location = munster
 	}
 	castle = {
 		tag = TSS
@@ -6215,7 +5790,7 @@ building_manager = {
 		location = elvas
 	}
 	castle = {
-		tag = AAV
+		tag = NAV
 		level = 1
 		location = laguardia
 	}
@@ -6235,7 +5810,7 @@ building_manager = {
 		location = portalegre
 	}
 	castle = {
-		tag = BAO
+		tag = NAV
 		level = 1
 		location = saint_jean_pied_de_port
 	}
@@ -6969,36 +6544,6 @@ building_manager = {
 		level = 1
 		location = granada
 	}
-	trade_office = {
-		tag = OLM
-		level = 4
-		location = niani
-	}
-	trade_office = {
-		tag = TIU
-		level = 4
-		location = timbuktu
-	}
-	trade_office = {
-		tag = TFI
-		level = 4
-		location = sijilmasa
-	}
-	trade_office = {
-		tag = FEB
-		level = 3
-		location = fez
-	}
-	trade_office = {
-		tag = MKE
-		level = 3
-		location = marrakesh
-	}
-	trade_office = {
-		tag = FEB
-		level = 2
-		location = meknes
-	}
 	brethren_marsh = {
 		tag = BIC
 		level = 1
@@ -7028,61 +6573,6 @@ building_manager = {
 		tag = GIP
 		level = 1
 		location = tolosa
-	}
-	trade_office = {
-		tag = LEV
-		level = 1
-		location = genoa
-	}
-	trade_office = {
-		tag = TNS
-		level = 1
-		location = tunis
-	}
-	trade_office = {
-		tag = AEX
-		level = 1
-		location = alexandria
-	}
-	trade_office = {
-		tag = VLT
-		level = 1
-		location = pisa
-	}
-	trade_office = {
-		tag = KBY
-		level = 1
-		location = bejaia
-	}
-	trade_office = {
-		tag = COS
-		level = 1
-		location = constantinople
-	}
-	trade_office = {
-		tag = SEI
-		level = 1
-		location = sevilla
-	}
-	trade_office = {
-		tag = DEA
-		level = 1
-		location = messina
-	}
-	trade_office = {
-		tag = MZR
-		level = 1
-		location = palermo
-	}
-	trade_office = {
-		tag = NIM
-		level = 1
-		location = montpellier
-	}
-	trade_office = {
-		tag = MZR
-		level = 1
-		location = trapani
 	}
 	pirate_haven = {
 		tag = KBY
@@ -7125,7 +6615,7 @@ building_manager = {
 		location = polygyros
 	}
 	tar_kiln = {
-		tag = KAX
+		tag = SRU
 		level = 3
 		location = soma
 	}
@@ -7194,71 +6684,6 @@ building_manager = {
 		level = 1
 		location = venice
 	}
-	trade_office = {
-		tag = MIM
-		level = 1
-		location = rome
-	}
-	trade_office = {
-		tag = LAO
-		level = 1
-		location = naples
-	}
-	trade_office = {
-		tag = RAG
-		level = 1
-		location = dubrovnik
-	}
-	trade_office = {
-		tag = SYR
-		level = 1
-		location = smyrna
-	}
-	trade_office = {
-		tag = COS
-		level = 1
-		location = constantinople
-	}
-	trade_office = {
-		tag = BSR
-		level = 1
-		location = ismail
-	}
-	trade_office = {
-		tag = TAF
-		level = 1
-		location = tana
-	}
-	trade_office = {
-		tag = ATY
-		level = 1
-		location = antioch
-	}
-	trade_office = {
-		tag = FIA
-		level = 1
-		location = acre
-	}
-	trade_office = {
-		tag = AEX
-		level = 1
-		location = alexandria
-	}
-	trade_office = {
-		tag = SHF
-		level = 1
-		location = mahdia
-	}
-	trade_office = {
-		tag = TNS
-		level = 1
-		location = tunis
-	}
-	trade_office = {
-		tag = ATH
-		level = 1
-		location = athens
-	}
 	sergeantry = {
 		tag = VEO
 		level = 1
@@ -7283,106 +6708,6 @@ building_manager = {
 		tag = NAX
 		level = 1
 		location = milos
-	}
-	trade_office = {
-		tag = MIM
-		level = 1
-		location = rome
-	}
-	trade_office = {
-		tag = LAO
-		level = 1
-		location = naples
-	}
-	trade_office = {
-		tag = SYR
-		level = 1
-		location = smyrna
-	}
-	trade_office = {
-		tag = COS
-		level = 1
-		location = constantinople
-	}
-	trade_office = {
-		tag = BSR
-		level = 1
-		location = ismail
-	}
-	trade_office = {
-		tag = TAF
-		level = 1
-		location = tana
-	}
-	trade_office = {
-		tag = TRZ
-		level = 1
-		location = trebizond
-	}
-	trade_office = {
-		tag = ATY
-		level = 1
-		location = antioch
-	}
-	trade_office = {
-		tag = FIA
-		level = 1
-		location = acre
-	}
-	trade_office = {
-		tag = AEX
-		level = 1
-		location = alexandria
-	}
-	trade_office = {
-		tag = SHF
-		level = 1
-		location = mahdia
-	}
-	trade_office = {
-		tag = TNS
-		level = 1
-		location = tunis
-	}
-	trade_office = {
-		tag = AQI
-		level = 1
-		location = marseille
-	}
-	trade_office = {
-		tag = BAL
-		level = 1
-		location = barcelona
-	}
-	trade_office = {
-		tag = SEI
-		level = 1
-		location = sevilla
-	}
-	trade_office = {
-		tag = WEL
-		level = 1
-		location = bruges
-	}
-	fondaco = {
-		tag = CAF
-		level = 1
-		location = kaffa
-	}
-	fondaco = {
-		tag = CAF
-		level = 1
-		location = soldaia
-	}
-	fondaco = {
-		tag = TAF
-		level = 1
-		location = tana
-	}
-	fondaco = {
-		tag = CAF
-		level = 1
-		location = vosporo
 	}
 	galley_barracks = {
 		tag = LEV
@@ -7795,12 +7120,12 @@ building_manager = {
 		location = roslavl
 	}
 	castle = {
-		tag = NZH
+		tag = MRM
 		level = 1
 		location = gorokhovets
 	}
 	castle = {
-		tag = ZUB
+		tag = TVE
 		level = 1
 		location = zubtsov
 	}
@@ -7855,7 +7180,7 @@ building_manager = {
 		location = ryazan
 	}
 	cathedral = {
-		tag = YRV
+		tag = NZH
 		level = 1
 		location = suzdal
 	}
@@ -8585,12 +7910,12 @@ building_manager = {
 		location = masqat
 	}
 	market_village = {
-		tag = MSQ
+		tag = OMA
 		level = 1
 		location = masqat
 	}
 	mason = {
-		tag = MSQ
+		tag = OMA
 		level = 1
 		location = masqat
 	}
@@ -13374,16 +12699,6 @@ building_manager = {
 		level = 1
 		location = inverary
 	}
-	venetian_quarter = {
-		tag = COS
-		level = 1
-		location = constantinople
-	}
-	galata = {
-		tag = COS
-		level = 1
-		location = constantinople
-	}
 	dock = {
 		tag = SYR
 		level = 1
@@ -13610,11 +12925,6 @@ building_manager = {
 		location = berune
 	}
 	royal_court = {
-		tag = SNB
-		level = 1
-		location = dadu
-	}
-	chi_missionary_building = {
 		tag = SNB
 		level = 1
 		location = dadu
@@ -14219,11 +13529,6 @@ building_manager = {
 		level = 1
 		location = kairouan
 	}
-	missionary_building = {
-		tag = ABK
-		level = 1
-		location = sukhumi
-	}
 	university = {
 		tag = SYI
 		level = 1
@@ -14825,7 +14130,7 @@ building_manager = {
 		location = pronsk
 	}
 	stockade = {
-		tag = RSI
+		tag = PRK
 		level = 1
 		location = serebryanye_prudy
 	}
@@ -14850,7 +14155,7 @@ building_manager = {
 		location = murom
 	}
 	stockade = {
-		tag = KAO
+		tag = MRM
 		level = 1
 		location = tuma
 	}
@@ -15160,7 +14465,7 @@ building_manager = {
 		location = soroca
 	}
 	stockade = {
-		tag = HSC
+		tag = SRC
 		level = 1
 		location = orhei
 	}
@@ -15225,7 +14530,7 @@ building_manager = {
 		location = zuba
 	}
 	stockade = {
-		tag = SOZ
+		tag = NUP
 		level = 1
 		location = lapai
 	}
@@ -16345,7 +15650,7 @@ building_manager = {
 		location = heishui
 	}
 	stockade = {
-		tag = KHG
+		tag = SNP
 		level = 1
 		location = tewo
 	}
@@ -16650,7 +15955,7 @@ building_manager = {
 		location = khunj
 	}
 	stockade = {
-		tag = FAL
+		tag = KHU
 		level = 1
 		location = ahel
 	}
@@ -16940,7 +16245,7 @@ building_manager = {
 		location = esfarayen
 	}
 	stockade = {
-		tag = SRB
+		tag = SFR
 		level = 1
 		location = meyami
 	}
@@ -17025,7 +16330,7 @@ building_manager = {
 		location = tarki
 	}
 	stockade = {
-		tag = AVR
+		tag = TRK
 		level = 1
 		location = kumukh
 	}
