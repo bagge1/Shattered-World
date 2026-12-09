@@ -79,6 +79,30 @@ three go in a Workshop collection). Scopes are `VARIANTS` in `tools/scope.py`.
   state, hidden tithe block, start event sw.1 (+3 ducats/month for 50 years or 600 ducats) and
   names live in the base only.
 
+## Bookmarks (2026-12-09)
+
+Extra start bookmarks in the base mod, all on 1337.4.1, each with its own setup folder
+(`main_menu/setup/sw_<name>`; files it does not change are `include`s of `setup/1337`).
+Plan: the submods become bookmarks and are retired later; for now they stay as they are.
+
+| Bookmark | Built with | Start |
+|---|---|---|
+| Areas | `--bookmark areas` | every area is a nation (own tags, `sw_area_countries.txt`) |
+| Europe | `--bookmark europe` | the Europe submod's start (same nations and tags, Asia barren) |
+| Asia | `--bookmark asia` | the Asia submod's start (same nations and tags, Europe barren) |
+
+- Barren land in a bookmark: its nations carry the country variable `sw_bookmark_<name>` from
+  the setup; `on_game_start` turns it into the global variable `sw_barren_<name>`, and
+  `sw_is_barren_location` checks that variable first. Nothing is barren in the normal 1337
+  start or Areas, so running saves of those are unaffected.
+- August 2026-12-09: no nation starts as a vanilla country any more (`TAKE_OVER_VANILLA_TAGS = False`), in
+  every bookmark: each nation is named after its own province/area. Only Yamato in Kyoto stays
+  (`START_TAG_OVERRIDES`). The submods were not regenerated and still use the old rule.
+- The game rule "The Empty Half of the World" now sits in the base mod and shows in every game
+  setup; it only does something in the Europe/Asia bookmarks.
+- With a submod enabled, its `sw_barren.txt` files (same names) replace the base mod's, so the
+  submod's barren land applies in every bookmark. Do not combine a submod with these bookmarks.
+
 ## Next steps
 
 1. Test in game, fix `error.log` issues.

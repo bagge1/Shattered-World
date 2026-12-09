@@ -16,11 +16,32 @@ on_new_country_formed = {
 	on_actions = { sw_no_papal_state }
 }
 
+# Countries born another way (revolt, civil war, rebels) can also end up owning Rome:
+# whoever takes Rome gets the variable too (audit 2026-12-09).
+on_location_changed_owner = {
+	on_actions = { sw_no_papal_state_rome }
+}
+
 sw_no_papal_state = {
 	effect = {
 		every_country = {
 			limit = { NOT = { var:no_support ?= yes } }
 			set_variable = { name = no_support value = yes }
+		}
+	}
+}
+
+# root = location, scope:winner = new owner
+sw_no_papal_state_rome = {
+	effect = {
+		if = {
+			limit = {
+				this = location:rome
+				scope:winner ?= { NOT = { var:no_support ?= yes } }
+			}
+			scope:winner = {
+				set_variable = { name = no_support value = yes }
+			}
 		}
 	}
 }

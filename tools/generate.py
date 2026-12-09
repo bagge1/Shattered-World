@@ -51,6 +51,22 @@ TAG_KEYS_DROP = {'first', 'second', 'country', 'tag', 'attacker', 'defender', 'c
 
 OUT = MOD  # mod folder being written (base mod or a submod)
 SUBMOD_DIRS = {'europe': 'Shattered World - Europe', 'asia': 'Shattered World - Asia'}
+# 2026-12-09: second bookmark where every AREA (not province) is a nation (--bookmark areas).
+# Its own setup folder: files it changes are written in full, the rest are one-line includes of setup/1337.
+AREA_SETUP_OUT = 'main_menu/setup/sw_areas'
+AREA_DEFS_OUT = 'in_game/setup/countries/sw_area_countries.txt'
+AREA_LOC_OUT = 'in_game/localization/english/sw_area_countries_l_english.yml'
+AREA_NAMES = 'main_menu/localization/english/area_l_english.yml'
+# 2026-12-09: the submods' scopes as bookmarks of the base mod (--bookmark europe / asia), so the
+# submods can later be retired. Same nations and barren land as the submod, own setup folder.
+# Barren land is switched on per game: each nation of the bookmark carries the country variable
+# sw_bookmark_<name>, and on_game_start turns it into the global variable sw_barren_<name>.
+BARREN_BOOKMARKS = ('europe', 'asia')
+BOOKMARK_OUT = 'main_menu/common/bookmarks/sw_bookmarks.txt'
+BOOKMARK_LOC_OUT = 'main_menu/localization/english/sw_bookmarks_l_english.yml'
+# Vanilla's 1337 bookmark is the Shattered World province start: its name/description are replaced
+# (loc replace folder, as the QoL mod does; vanilla's bookmark itself is untouched).
+BOOKMARK_REPLACE_OUT = 'main_menu/localization/replace/english/sw_bookmark_1337_l_english.yml'
 WASTELAND = {'flatland': 'flatland_wasteland', 'hills': 'hills_wasteland', 'mountains': 'mountain_wasteland',
              'plateau': 'plateau_wasteland', 'wetlands': 'wetlands_wasteland', 'atoll': 'flatland_wasteland'}
 
@@ -141,7 +157,7 @@ def reserved_tags(vanilla):
 
 def save_tags(tags):
     with open(TAGS_FILE, 'w', encoding='utf-8', newline='\n') as f:
-        f.write('# province -> tag. Kept stable between runs; delete a line to re-roll a tag.\n')
+        f.write('# province/area -> tag. Kept stable between runs; delete a line to re-roll a tag.\n')
         for prov, tag in sorted(tags.items()):
             f.write(f'{prov} {tag}\n')
 
@@ -155,13 +171,23 @@ def main():
     ap.add_argument('--vanilla', default=default, help='copy of the game folder (in_game/, main_menu/)')
     ap.add_argument('--variant', default='base', choices=sorted(scope.VARIANTS),
                     help='base = this mod; others write a submod folder next to it')
+    ap.add_argument('--bookmark', default='1337', choices=['1337', 'areas', *BARREN_BOOKMARKS],
+                    help='areas = the area-nations bookmark; europe/asia = the submod scope as a bookmark '
+                         '(base variant only)')
     ap.add_argument('--out', help='output mod folder (default: this mod, or the sibling submod folder)')
     args = ap.parse_args()
     global OUT
     base = args.variant == 'base'
     OUT = args.out or (MOD if base else os.path.join(os.path.dirname(MOD), SUBMOD_DIRS[args.variant]))
-    scope.set_variant(args.variant)
-    print('variant', args.variant, '->', OUT)
+    AREA = args.bookmark == 'areas'
+    BM = args.bookmark in BARREN_BOOKMARKS  # submod scope, written as a bookmark of the base mod
+    assert not (AREA or BM) or base, '--bookmark areas/europe/asia only with --variant base'
+    variant = args.bookmark if BM else args.variant  # scope used
+    scope.set_variant(variant)
+    own = base and not BM  # this run owns its tags, country definitions and names (1337 and areas)
+    SEP = AREA or BM  # a bookmark with its own setup folder
+    setup_out = AREA_SETUP_OUT if AREA else f'main_menu/setup/sw_{args.bookmark}' if BM else SETUP_OUT
+    print('variant', variant, '->', OUT, '(bookmark ' + args.bookmark + ')' if SEP else '')
     V = lambda p: os.path.join(args.vanilla, p)  # noqa: E731
 
     TEMPLATES.update(f[:-4] for f in os.listdir(V('main_menu/setup/templates')) if f.endswith('.txt'))
@@ -234,33 +260,43 @@ def main():
     used = reserved | set(tags.values())
     nations = []  # dicts
     prov_tag = {}
+    group_of = (lambda prov, d: d['area']) if AREA else (lambda prov, d: prov)  # nation unit
+    loc_key = {l: group_of(p, d) for p, d in provinces.items() for l in d['locations']}
+    names = read_loc(V(AREA_NAMES)) if AREA else prov_names
+    groups = defaultdict(list)
     for prov, d in provinces.items():
-        if scope.classify(prov, d) != 'scope':
-            continue
-        ok = (lambda l: is_land(l) and l in settled) if prov in settled_only else is_land
-        land = [l for l in d['locations'] if ok(l) and pop_mix(l)[2] > 0]
+        if scope.classify(prov, d) == 'scope':
+            groups[group_of(prov, d)].append(prov)
+    for key, provs in groups.items():
+        land, all_land = [], []
+        for prov in provs:
+            d = provinces[prov]
+            ok = (lambda l: is_land(l) and l in settled) if prov in settled_only else is_land
+            land += [l for l in d['locations'] if ok(l) and pop_mix(l)[2] > 0]
+            all_land += [l for l in d['locations'] if ok(l)]
         if not land:
             continue
         # capital: highest town rank, then a vanilla country capital, then most people
         cap = max(land, key=lambda l: (RANKS.get(loc_rank.get(l), 0), l in vanilla_capitals, pop_mix(l)[2]))
+        d = provinces[loc_prov[cap]]
         cul, rel, _ = pop_mix(cap)
         culture, religion = max(cul, key=cul.get), max(rel, key=rel.get)
-        if prov not in tags:
-            if not base:
-                print('WARNING: no tag for', prov, '- run --variant base first')
-            tags[prov] = make_tag(prov, used)
-            used.add(tags[prov])
-        tag = tags[prov]
-        prov_tag[prov] = tag
-        all_land = [l for l in d['locations'] if ok(l)]
-        nations.append(dict(prov=prov, tag=tag, capital=cap, culture=culture, religion=religion,
+        if key not in tags:
+            if not own:
+                print('WARNING: no tag for', key, '- run --variant base first')
+            tags[key] = make_tag(key.replace('_area', ''), used)
+            used.add(tags[key])
+        tag = tags[key]
+        prov_tag[key] = tag
+        nations.append(dict(prov=key, tag=tag, capital=cap, culture=culture, religion=religion,
                             locations=all_land, old_owner=loc_owner.get(cap),
                             old_religion=pdx.get(vdefs.get(loc_owner.get(cap), []), 'religion_definition'),
                             coastal=any('natural_harbor_suitability' in [k for k, _, _ in templates.get(l, [])] for l in all_land),
                             continent=d['continent'], subcontinent=d['subcontinent'],
-                            name=prov_names.get(prov, prov.replace('_province', '').replace('_', ' ').title())))
-    if base:
-        save_tags({p: t for p, t in tags.items() if p in prov_tag})
+                            name=names.get(key, key.replace('_province', '').replace('_area', '').replace('_', ' ').title())))
+    if own:
+        other = {p: t for p, t in load_tags().items() if (p in provinces) == AREA}  # the other bookmark's tags
+        save_tags({**other, **{p: t for p, t in tags.items() if p in prov_tag}})
     assign_schools(nations, vcountries, vdefs, {l: d['subcontinent'] for d in provinces.values() for l in d['locations']})
     barren = {l for l, c in loc_class.items() if c == 'barren'}
 
@@ -270,9 +306,12 @@ def main():
     for n in nations:
         n['gen_tag'] = n['tag']  # generated tag: country definition + name are always written for it
     best = {}
-    for t, _, cb in vcountries:
+    # August 2026-12-09: switched off in every mode (Provinces, Areas, Europe, Asia): every nation is named
+    # after its own province/area (in Areas a tiny county like Montfort gave its name to all of Île-de-France).
+    # The vanilla countries can still be formed. Only START_TAG_OVERRIDES (Yamato in Kyoto) still applies.
+    for t, _, cb in vcountries if TAKE_OVER_VANILLA_TAGS else []:
         cap = old_capital(cb)
-        n = by_prov.get(loc_prov.get(cap))
+        n = by_prov.get(loc_key.get(cap))
         if n is None or pdx.get(cb, 'type') == 'pop' or cap not in n['locations']:
             continue
         land = [l for l in dict.fromkeys(owned_locations(cb)) if l not in barren and is_land(l)]
@@ -286,6 +325,7 @@ def main():
     # August: Kyoto is the imperial court (YMT), so it keeps the Japanese Imperial Family reform
     # (allowed with has_or_had_tag = YMT) after the Yamato ruler dies, also after forming Japan
     for prov, t in START_TAG_OVERRIDES.items():
+        prov = group_of(prov, provinces[prov]) if prov in provinces else prov
         if prov in by_prov and t in vblock and loc_class.get(by_prov[prov]['capital']) == 'scope':
             by_prov[prov]['tag'] = prov_tag[prov] = t
             by_prov[prov]['old_owner'] = t  # template, advances, values, map from the court, not the clan
@@ -303,8 +343,8 @@ def main():
             continue  # tribes etc. on unsettled land stay (they lose any land a nation took)
         if c in ('scope', 'barren'):
             dropped.add(t)
-            if c == 'scope' and loc_prov.get(cap) in prov_tag:
-                remap[t] = prov_tag[loc_prov[cap]]
+            if c == 'scope' and loc_key.get(cap) in prov_tag:
+                remap[t] = prov_tag[loc_key[cap]]
 
     def tag_for_location(loc):
         return taken.get(loc)
@@ -321,16 +361,16 @@ def main():
                    f"\tcolor2 = rgb {{ {255 - r} {255 - g} {255 - b} }}\n"
                    f"\tculture_definition = {n['culture']}\n\treligion_definition = {n['religion']}\n"
                    f"\tdifficulty = 3\n}}\n")
-    if base:
-        write(COUNTRY_DEFS_OUT, '\n'.join(out), bom=True)
+    if own:
+        write(AREA_DEFS_OUT if AREA else COUNTRY_DEFS_OUT, '\n'.join(out), bom=True)
 
     # ---- localization (additive)
     loc = ['l_english:']
     for n in nations:
         name = n['name'].replace('"', '')
         loc += [f' {n["gen_tag"]}: "{name}"', f' {n["gen_tag"]}_ADJ: "{name}"']
-    if base:
-        write(LOC_OUT, '\n'.join(loc) + '\n', bom=True)
+    if own:
+        write(AREA_LOC_OUT if AREA else LOC_OUT, '\n'.join(loc) + '\n', bom=True)
 
     # ---- 10_countries: vanilla minus removed, minus in-scope/barren land, plus nations
     new_vc = []
@@ -347,7 +387,7 @@ def main():
             cb2.append((k, o, v))
         new_vc.append((t, op, cb2))
     for n in nations:
-        new_vc.append((n['tag'], '=', build_country(n, vblock)))
+        new_vc.append((n['tag'], '=', build_country(n, vblock, f'sw_bookmark_{args.bookmark}' if BM else None)))
     setup['10_countries.txt'] = [('current_age', '=', pdx.get(countries_root, 'current_age')),
                                  ('countries', '=', [('countries', '=', new_vc)])]
 
@@ -496,21 +536,61 @@ def main():
             setup[f] = nb
             changed.add(f)
 
-    if not base:  # a submod must also override every setup file the base mod overrides
+    if not base or SEP:  # a submod/bookmark must also override every setup file the base mod overrides
         changed |= {f for f in os.listdir(os.path.join(MOD, SETUP_OUT)) if f in setup}
+    if SEP:  # unchanged files: include the 1337 ones (as the vanilla 1658 test bookmark does)
+        for f in sorted(set(setup) - changed):
+            write(f'{setup_out}/{f}', f'include = "setup/1337/{f[:-4]}"\n')
     for f in sorted(changed):
-        write(f'{SETUP_OUT}/{f}', header(f'Filtered copy of vanilla {SETUP_DIR}/{f} ({args.variant}).') + pdx.dump(setup[f]))
+        write(f'{setup_out}/{f}', header(f'Filtered copy of vanilla {SETUP_DIR}/{f} ({variant}).') + pdx.dump(setup[f]))
+    if SEP:
+        write_bookmark()
 
-    if base:
+    if base and not SEP:
         write_formables(vblock, vdefs, loc_class, templates)
         write_japan_reform(args.vanilla)
         write_disabled_situations(args.vanilla)
-    else:
+    elif not base:
         # August 2026-12-06: barren land is left empty (no pops, no owner) instead of wasteland, and a
         # start event lets the player choose: closed until the Age of Discovery / closed forever / open.
         write_barren_rules(args.variant)
         write_submod_metadata(args.variant)
-    report(nations, dropped, remap, changed, args.variant)
+    if BM:
+        write_barren_rules(None)  # the base mod's version: barren only in the bookmark that was picked
+    report(nations, dropped, remap, changed, 'areas' if AREA else f'bookmark_{variant}' if BM else variant)
+
+
+# Bookmarks of the base mod: key -> (name, description). A bookmark is written once its setup folder exists.
+# Player-visible texts: August approves them (all approved 2026-12-09; areas = the Provinces text with areas).
+BOOKMARK_1337 = ('Shattered World: Provinces',  # approved by August 2026-12-09; Areas uses the same text
+                 "The world's nations have shattered into provinces!\\n"
+                 'Every province has become an independent nation, ruling from its most important city.')
+BOOKMARKS = {
+    'areas': ('Shattered World: Areas',
+              "The world's nations have shattered into areas!\\n"
+              'Every area has become an independent nation, ruling from its most important city.'),
+    'europe': ('Shattered World: Europe',
+               'The world has shattered, and Asia beyond Persia was lost in the snap.\\n'
+               'Every province of Europe, the Near East, Africa and the New World has become an independent '
+               'nation, while the lands to the east lie empty.'),
+    'asia': ('Shattered World: Asia',
+             'The world has shattered, and Europe was lost in the snap.\\n'
+             'Every province of Asia, Africa and the New World has become an independent nation, while the '
+             'lands west of the Urals, the Bosporus and Gibraltar lie empty.'),
+}
+
+
+def write_bookmark():
+    # Same start as vanilla 1337, each in its own setup folder (main_menu/setup/sw_<key>).
+    keys = [k for k in BOOKMARKS if os.path.isdir(os.path.join(MOD, 'main_menu', 'setup', f'sw_{k}'))]
+    write(BOOKMARK_OUT, header('Shattered World bookmarks (additive).') + '\n'.join(
+        f'bookmark_sw_{k} = {{\n\tstart_date   = 1337.4.1\n\tend_date     = 1836.12.31\n'
+        f'\tsetup_folder = "setup/sw_{k}"\n}}\n' for k in keys))
+    write(BOOKMARK_LOC_OUT, 'l_english:\n' + ''.join(
+        f' bookmark_sw_{k}_name: "{BOOKMARKS[k][0]}"\n bookmark_sw_{k}_desc: "{BOOKMARKS[k][1]}"\n'
+        for k in keys), bom=True)
+    write(BOOKMARK_REPLACE_OUT, 'l_english:\n'
+          f' bookmark_1337_name: "{BOOKMARK_1337[0]}"\n bookmark_1337_desc: "{BOOKMARK_1337[1]}"\n', bom=True)
 
 
 # Foreign buildings (built by another country in your land) of the Japanese clans: kept and given to the
@@ -530,16 +610,32 @@ def foreign_buildings(vanilla):
     return out
 
 
-def write_barren_rules(variant):
-    """Scripted trigger for barren locations + game rule + monthly charter check."""
+def barren_condition(variant, ind=1):
+    """Location-scope conditions (one per line, indented ind tabs) for the barren land of a variant."""
     rule = scope.VARIANTS[variant]
+    t = '\t' * ind
     barren_parts = [f'continent = continent:{c}' for c in rule['BARREN'].get('continent', [])]
     keep = ([f'region = region:{r}' for r in rule['IN_SCOPE'].get('region', [])]
             + [f'area = area:{a}' for a in rule['IN_SCOPE'].get('area', [])])
-    trig = '\n\t\t'.join(barren_parts)
-    keep_txt = ('\n\tNOT = {\n\t\tOR = {\n\t\t\t' + '\n\t\t\t'.join(keep) + '\n\t\t}\n\t}') if keep else ''
-    write('in_game/common/scripted_triggers/sw_barren.txt', header(f'Barren land of the {variant} submod (location scope).') +
-          f'sw_is_barren_location = {{\n\tOR = {{\n\t\t{trig}\n\t}}{keep_txt}\n}}\n\n'
+    trig = f'\n{t}\t'.join(barren_parts)
+    keep_txt = (f'\n{t}NOT = {{\n{t}\tOR = {{\n{t}\t\t' + f'\n{t}\t\t'.join(keep) + f'\n{t}\t}}\n{t}}}') if keep else ''
+    return f'{t}OR = {{\n{t}\t{trig}\n{t}}}{keep_txt}'
+
+
+def write_barren_rules(variant):
+    """Scripted trigger for barren locations + game rule + monthly charter check.
+    variant None = the base mod's version for the bookmarks in BARREN_BOOKMARKS: land is barren only
+    in a game started from that bookmark (global variable sw_barren_<name>, set on_game_start).
+    Same file names as the submods', so a submod still overrides them with its own."""
+    if variant:
+        what = f'Barren land of the {variant} submod (location scope).'
+        trigger = f'sw_is_barren_location = {{\n{barren_condition(variant)}\n}}\n\n'
+    else:
+        what = 'Barren land of the Europe/Asia bookmarks (location scope). Nothing is barren in other bookmarks.'
+        trigger = 'sw_is_barren_location = {\n\tOR = {\n' + ''.join(
+            f'\t\tAND = {{\n\t\t\thas_global_variable = sw_barren_{b}\n{barren_condition(b, 3)}\n\t\t}}\n'
+            for b in BARREN_BOOKMARKS) + '\t}\n}\n\n'
+    write('in_game/common/scripted_triggers/sw_barren.txt', header(what) + trigger +
           '# Closed per the game rule sw_barren_colonisation (chosen by the host in the game setup)\n'
           'sw_barren_closed = {\n\tOR = {\n\t\thas_game_rule = sw_barren_closed_forever\n'
           '\t\tAND = {\n\t\t\thas_game_rule = sw_barren_until_discovery\n'
@@ -549,8 +645,14 @@ def write_barren_rules(variant):
           + ''.join(f'\t{s} = {{\n\t\tflag = flavour_rule\n\t}}\n'
                     for s in ('sw_barren_until_discovery', 'sw_barren_closed_forever', 'sw_barren_open'))
           + '}\n', bom=True)
+    start = '' if variant else (
+        '# Which bookmark was picked: its nations carry the country variable sw_bookmark_<name> from the setup.\n'
+        'on_game_start = {\n\ton_actions = { sw_barren_bookmark }\n}\n\n'
+        'sw_barren_bookmark = {\n\teffect = {\n' + ''.join(
+            f'\t\tif = {{\n\t\t\tlimit = {{ any_country = {{ has_variable = sw_bookmark_{b} }} }}\n'
+            f'\t\t\tset_global_variable = sw_barren_{b}\n\t\t}}\n' for b in BARREN_BOOKMARKS) + '\t}\n}\n\n')
     write('in_game/common/on_action/sw_barren.txt', header('Barren land: colonial charters there are cancelled while closed.') +
-          '# root = country, scope:target = colonial_charter\n'
+          start + '# root = country, scope:target = colonial_charter\n'
           'colonial_charter_monthly_pulse = {\n\ton_actions = { sw_barren_charter_check }\n}\n\n'
           'sw_barren_charter_check = {\n\teffect = {\n\t\tif = {\n\t\t\tlimit = {\n'
           '\t\t\t\tsw_barren_closed = yes\n\t\t\t\tscope:target.province_definition = {\n'
@@ -846,11 +948,12 @@ def assign_schools(nations, vcountries, vdefs, loc_sub):
                 break
 
 
+TAKE_OVER_VANILLA_TAGS = False  # see main(): a nation that could already form a vanilla country starts as it
 START_TAG_OVERRIDES = {'yamashiro_province': 'YMT'}  # province -> vanilla tag it starts as
 START_REFORMS = {'YMT': ['japanese_imperial_family']}  # reforms a nation starts with (August)
 
 
-def build_country(n, vblock):
+def build_country(n, vblock, marker=None):
     old = vblock.get(n['old_owner'], [])
     includes = [pdx.strip_quotes(v) for v in pdx.get_all(old, 'include')]
     expl = [i for i in includes if i.startswith('expl_')]
@@ -873,6 +976,9 @@ def build_country(n, vblock):
     if START_REFORMS.get(n['tag']):
         gov_block.append(('reforms', '=', [(r, None, None) for r in START_REFORMS[n['tag']]]))
     b.append(('government', '=', gov_block))
+    if marker:  # country variable, same format as vanilla's setup variables (e.g. supports_northern_court)
+        b.append(('variables', '=', [('data', '=', [(None, None, [
+            ('flag', '=', f'"{marker}"'), ('data', '=', [('type', '=', 'boolean'), ('identity', '=', '1')])])])]))
     return b
 
 

@@ -3,7 +3,7 @@
 
 building_manager = {
 	seat_of_cardinal = {
-		tag = ORA
+		tag = AVI
 		level = 1
 		location = avignon
 	}
@@ -38,7 +38,7 @@ building_manager = {
 		location = bazas
 	}
 	seat_of_cardinal = {
-		tag = FRZ
+		tag = LYO
 		level = 1
 		location = lyon
 	}
@@ -48,22 +48,22 @@ building_manager = {
 		location = langres
 	}
 	seat_of_cardinal = {
-		tag = MON
+		tag = PAY
 		level = 1
 		location = paris
 	}
 	seat_of_cardinal = {
-		tag = SAN
+		tag = UPB
 		level = 1
 		location = bourges
 	}
 	seat_of_cardinal = {
-		tag = NRB
+		tag = NAR
 		level = 1
 		location = narbonne
 	}
 	seat_of_cardinal = {
-		tag = AUX
+		tag = AUE
 		level = 1
 		location = auxerre
 	}
@@ -133,12 +133,12 @@ religion_manager = {
 		}
 		saint = {
 			character = ogk_heinrich_ii_liudolfinger
-			country = AAC
+			country = JUI
 			date = 1146.1.1
 		}
 		saint = {
 			character = fra_louis_ix_capet
-			country = MON
+			country = PAY
 			date = 1297.8.11
 		}
 	}

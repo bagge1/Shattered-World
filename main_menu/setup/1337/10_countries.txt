@@ -12904,7 +12904,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		ORK = {
+		NON = {
 			capital = orkney
 			culture = norn_culture
 			religion = catholic
@@ -13015,7 +13015,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		VBG = {
+		LMB = {
 			capital = maastricht
 			culture = low_franconian
 			religion = catholic
@@ -13219,7 +13219,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		CJK = {
+		KEP = {
 			capital = hertogenbosch
 			culture = low_franconian
 			religion = catholic
@@ -13423,7 +13423,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		LOO = {
+		LOA = {
 			capital = hasselt
 			culture = low_franconian
 			religion = catholic
@@ -13831,7 +13831,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		JEV = {
+		EAR = {
 			capital = jever
 			culture = frisian
 			religion = catholic
@@ -14559,7 +14559,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		ZEE = {
+		SUO = {
 			capital = middelburg
 			culture = low_franconian
 			religion = catholic
@@ -14661,7 +14661,7 @@ countries = {
 				outward_vs_inward = 0
 			}
 		}
-		ZUT = {
+		GEE = {
 			capital = zutphen
 			culture = westphalian
 			religion = catholic
@@ -14894,7 +14894,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		HAI = {
+		HIA = {
 			capital = mons
 			culture = picard
 			religion = catholic
@@ -14996,7 +14996,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		LIM = {
+		LEE = {
 			capital = liege
 			culture = walloon
 			religion = catholic
@@ -15098,7 +15098,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		NAM = {
+		NAU = {
 			capital = namur
 			culture = walloon
 			religion = catholic
@@ -15200,7 +15200,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		BLL = {
+		WEU = {
 			capital = montmedy
 			culture = lorrain
 			religion = catholic
@@ -15331,7 +15331,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		LUB = {
+		LUE = {
 			capital = lubeck
 			culture = holsatian
 			religion = catholic
@@ -15441,7 +15441,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		HTR = {
+		HOS = {
 			capital = kiel
 			culture = holsatian
 			religion = catholic
@@ -15834,7 +15834,7 @@ countries = {
 				outward_vs_inward = 0
 			}
 		}
-		HVB = {
+		PRI = {
 			capital = ruppin
 			culture = markish
 			religion = catholic
@@ -16076,7 +16076,7 @@ countries = {
 				outward_vs_inward = 0
 			}
 		}
-		BLB = {
+		MIL = {
 			capital = brandenburg
 			culture = brandenburgish
 			religion = catholic
@@ -16207,7 +16207,7 @@ countries = {
 				outward_vs_inward = 0
 			}
 		}
-		ANH = {
+		FLM = {
 			capital = zerbst
 			culture = saxon
 			religion = catholic
@@ -16338,7 +16338,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		SOR = {
+		NIR = {
 			capital = beeskow
 			culture = sorbian
 			religion = catholic
@@ -16469,7 +16469,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		DUN = {
+		EIF = {
 			capital = prum
 			culture = moselle_franconian
 			religion = catholic
@@ -16600,7 +16600,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		VEL = {
+		HUS = {
 			capital = trier
 			culture = moselle_franconian
 			religion = catholic
@@ -16993,7 +16993,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		WIE = {
+		WEE = {
 			capital = altenkirchen
 			culture = moselle_franconian
 			religion = catholic
@@ -17124,7 +17124,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		AAC = {
+		JUI = {
 			capital = aachen
 			culture = ripuarian_franconian
 			religion = catholic
@@ -17254,7 +17254,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		MRS = {
+		NIH = {
 			capital = dusseldorf
 			culture = low_franconian
 			religion = catholic
@@ -17385,7 +17385,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		WDE = {
+		HEE = {
 			capital = korbach
 			culture = angrian
 			religion = catholic
@@ -17516,7 +17516,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		WRM = {
+		UNT = {
 			capital = mainz
 			culture = rhine_franconian
 			religion = catholic
@@ -17647,7 +17647,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		NID = {
+		WTT = {
 			capital = frankfurt
 			culture = rhine_franconian
 			religion = catholic
@@ -17777,7 +17777,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		FLD = {
+		VOG = {
 			capital = fulda
 			culture = rhine_franconian
 			religion = catholic
@@ -17908,7 +17908,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		RIE = {
+		SPE = {
 			capital = lohr
 			culture = east_franconian
 			religion = catholic
@@ -18039,7 +18039,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		NSW = {
+		TAU = {
 			capital = diez
 			culture = rhine_franconian
 			religion = catholic
@@ -18301,7 +18301,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		RVB = {
+		OSE = {
 			capital = osnabruck
 			culture = westphalian
 			religion = catholic
@@ -18432,7 +18432,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		PDB = {
+		LPE = {
 			capital = paderborn
 			culture = angrian
 			religion = catholic
@@ -18563,7 +18563,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		ANB = {
+		SAE = {
 			capital = arnsberg
 			culture = angrian
 			religion = catholic
@@ -18694,7 +18694,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		DTM = {
+		RUH = {
 			capital = dortmund
 			culture = westphalian
 			religion = catholic
@@ -18824,7 +18824,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		OLD = {
+		WEM = {
 			capital = bremen
 			culture = lower_saxon
 			religion = catholic
@@ -18954,7 +18954,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		BNT = {
+		EMS = {
 			capital = bentheim
 			culture = westphalian
 			religion = catholic
@@ -19085,7 +19085,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		HOY = {
+		MID = {
 			capital = nienburg
 			culture = lower_saxon
 			religion = catholic
@@ -19216,7 +19216,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		HAM = {
+		ELB = {
 			capital = hamburg
 			culture = lower_saxon
 			religion = catholic
@@ -19346,7 +19346,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		SCB = {
+		HAO = {
 			capital = buckeburg
 			culture = angrian
 			religion = catholic
@@ -19608,7 +19608,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		EVS = {
+		LEN = {
 			capital = gottingen
 			culture = angrian
 			religion = catholic
@@ -20001,7 +20001,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		ALL = {
+		HAR = {
 			capital = goslar
 			culture = eastphalian
 			religion = catholic
@@ -20131,7 +20131,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		HBS = {
+		MGB = {
 			capital = magdeburg
 			culture = brandenburgish
 			religion = catholic
@@ -20504,7 +20504,7 @@ countries = {
 				outward_vs_inward = 0
 			}
 		}
-		GLA = {
+		ERZ = {
 			capital = freiberg
 			culture = saxon
 			religion = catholic
@@ -20635,7 +20635,7 @@ countries = {
 				outward_vs_inward = 0
 			}
 		}
-		BMS = {
+		LEP = {
 			capital = leipzig
 			culture = saxon
 			religion = catholic
@@ -20766,7 +20766,7 @@ countries = {
 				outward_vs_inward = 0
 			}
 		}
-		PLN = {
+		VOT = {
 			capital = gera
 			culture = saxon
 			religion = catholic
@@ -20896,7 +20896,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		SWZ = {
+		THR = {
 			capital = erfurt
 			culture = saxon
 			religion = catholic
@@ -21026,7 +21026,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		GLN = {
+		THI = {
 			capital = meiningen
 			culture = east_franconian
 			religion = catholic
@@ -21157,7 +21157,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		BHL = {
+		SAC = {
 			capital = halle_an_der_saale
 			culture = saxon
 			religion = catholic
@@ -21288,7 +21288,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		SWR = {
+		SCH = {
 			capital = rostock
 			culture = western_pomeranian
 			religion = catholic
@@ -21399,7 +21399,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		GSW = {
+		SEE = {
 			capital = gustrow
 			culture = western_pomeranian
 			religion = catholic
@@ -21621,7 +21621,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		NWG = {
+		STT = {
 			capital = stettin
 			culture = markish
 			religion = catholic
@@ -21752,7 +21752,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		KMM = {
+		KOI = {
 			capital = koszalin
 			culture = eastern_pomeranian
 			religion = catholic
@@ -22839,7 +22839,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		BRC = {
+		SAZ = {
 			capital = salzburg
 			culture = danube_bavarian
 			religion = catholic
@@ -23334,7 +23334,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		CLI = {
+		LOW = {
 			capital = celje
 			culture = slovene
 			religion = catholic
@@ -23658,7 +23658,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		GRK = {
+		LOE = {
 			capital = klagenfurt
 			culture = southern_bavarian
 			religion = catholic
@@ -24393,7 +24393,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		MFK = {
+		VOA = {
 			capital = bregenz
 			culture = high_alemannic
 			religion = catholic
@@ -24524,7 +24524,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		BRN = {
+		BEB = {
 			capital = bern
 			culture = high_alemannic
 			religion = catholic
@@ -24654,7 +24654,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		SIT = {
+		OBL = {
 			capital = sion
 			culture = arpitan
 			religion = catholic
@@ -24785,7 +24785,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		LCU = {
+		AAG = {
 			capital = lucerne
 			culture = high_alemannic
 			religion = catholic
@@ -24915,7 +24915,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		SYZ = {
+		WAT = {
 			capital = schwyz
 			culture = high_alemannic
 			religion = catholic
@@ -25045,7 +25045,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		BCH = {
+		GRU = {
 			capital = chur
 			culture = romansh
 			religion = catholic
@@ -25176,7 +25176,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		STG = {
+		THG = {
 			capital = zurich
 			culture = high_alemannic
 			religion = catholic
@@ -25306,7 +25306,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		LSA = {
+		VAU = {
 			capital = geneve
 			culture = arpitan
 			religion = catholic
@@ -25426,7 +25426,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		BAS = {
+		NEC = {
 			capital = solothurn
 			culture = high_alemannic
 			religion = catholic
@@ -25556,7 +25556,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		LDA = {
+		PAA = {
 			capital = speyer
 			culture = rhine_franconian
 			religion = catholic
@@ -25696,7 +25696,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		HBR = {
+		KRC = {
 			capital = bruchsal
 			culture = rhine_franconian
 			religion = catholic
@@ -25827,7 +25827,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		FUR = {
+		SCW = {
 			capital = furstenberg
 			culture = swabian
 			religion = catholic
@@ -25958,7 +25958,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		HAC = {
+		RHI = {
 			capital = freiburg
 			culture = rhine_alemannic
 			religion = catholic
@@ -26089,7 +26089,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		MSB = {
+		ODE = {
 			capital = erbach
 			culture = rhine_franconian
 			religion = catholic
@@ -26220,7 +26220,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		NEL = {
+		HEG = {
 			capital = konstanz
 			culture = high_alemannic
 			religion = catholic
@@ -26350,7 +26350,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		ELL = {
+		HOE = {
 			capital = oettingen
 			culture = swabian
 			religion = catholic
@@ -26481,7 +26481,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		HEH = {
+		SBN = {
 			capital = ulm
 			culture = swabian
 			religion = catholic
@@ -26611,7 +26611,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		AGC = {
+		EAN = {
 			capital = augsburg
 			culture = swabian
 			religion = catholic
@@ -26741,7 +26741,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		WDB = {
+		WEN = {
 			capital = ravensburg
 			culture = high_alemannic
 			religion = catholic
@@ -26871,7 +26871,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		KMP = {
+		AGA = {
 			capital = kempten
 			culture = swabian
 			religion = catholic
@@ -27001,7 +27001,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TUB = {
+		NCK = {
 			capital = stuttgart
 			culture = swabian
 			religion = catholic
@@ -27132,7 +27132,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		NUR = {
+		RIS = {
 			capital = nuremberg
 			culture = east_franconian
 			religion = catholic
@@ -27262,7 +27262,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		EIC = {
+		FRC = {
 			capital = weissenburg
 			culture = upper_palatine
 			religion = catholic
@@ -27392,7 +27392,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		THD = {
+		FRK = {
 			capital = bamberg
 			culture = east_franconian
 			religion = catholic
@@ -27523,7 +27523,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		WBG = {
+		MAF = {
 			capital = wurzburg
 			culture = east_franconian
 			religion = catholic
@@ -27785,7 +27785,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		SWH = {
+		TUF = {
 			capital = ohringen
 			culture = east_franconian
 			religion = catholic
@@ -28440,7 +28440,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		REG = {
+		DOS = {
 			capital = regensburg
 			culture = upper_palatine
 			religion = catholic
@@ -28570,7 +28570,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		GRF = {
+		BAE = {
 			capital = passau
 			culture = danube_bavarian
 			religion = catholic
@@ -28701,7 +28701,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		LEU = {
+		OBP = {
 			capital = leuchtenberg
 			culture = upper_palatine
 			religion = catholic
@@ -30386,7 +30386,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		SFC = {
+		LOS = {
 			capital = strasbourg
 			culture = rhine_alemannic
 			religion = catholic
@@ -30516,7 +30516,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		FRT = {
+		UPA = {
 			capital = colmar
 			culture = rhine_alemannic
 			religion = catholic
@@ -32277,7 +32277,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		EWY = {
+		HEF = {
 			capital = ewyas
 			culture = welsh
 			religion = catholic
@@ -33296,7 +33296,7 @@ countries = {
 				outward_vs_inward = -60
 			}
 		}
-		DHM = {
+		DUH = {
 			capital = durham
 			culture = northumbrian
 			religion = catholic
@@ -35176,7 +35176,7 @@ countries = {
 				outward_vs_inward = -35
 			}
 		}
-		MNN = {
+		INB = {
 			capital = mann
 			culture = norse_gael
 			religion = catholic
@@ -36186,7 +36186,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		CMS = {
+		DEH = {
 			capital = pembroke
 			culture = english
 			religion = catholic
@@ -36287,7 +36287,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		DEN = {
+		GWN = {
 			capital = anglesey
 			culture = welsh
 			religion = catholic
@@ -36388,7 +36388,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		POS = {
+		POW = {
 			capital = machynlleth
 			culture = welsh
 			religion = catholic
@@ -36489,7 +36489,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		BRO = {
+		BEO = {
 			capital = brecknock
 			culture = welsh
 			religion = catholic
@@ -36590,7 +36590,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		GMG = {
+		GAG = {
 			capital = cardiff
 			culture = welsh
 			religion = catholic
@@ -36691,7 +36691,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		IMA = {
+		DUB = {
 			capital = dublin
 			culture = anglo_irish
 			religion = catholic
@@ -36792,7 +36792,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		ANN = {
+		MEA = {
 			capital = tullamore
 			culture = irish
 			religion = catholic
@@ -36995,7 +36995,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		KID = {
+		KLD = {
 			capital = kildare
 			culture = irish
 			religion = catholic
@@ -37096,7 +37096,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		OSS = {
+		KIK = {
 			capital = cullahill
 			culture = irish
 			religion = catholic
@@ -37198,7 +37198,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		GLS = {
+		ANA = {
 			capital = carrickfergus
 			culture = irish
 			religion = catholic
@@ -37299,7 +37299,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		IVG = {
+		DOW = {
 			capital = iveagh
 			culture = irish
 			religion = catholic
@@ -37401,7 +37401,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		FMA = {
+		TYO = {
 			capital = dungannon
 			culture = irish
 			religion = catholic
@@ -37503,7 +37503,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		KEE = {
+		DEY = {
 			capital = derry
 			culture = irish
 			religion = catholic
@@ -37605,7 +37605,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		TRY = {
+		DOA = {
 			capital = inishowen
 			culture = irish
 			religion = catholic
@@ -37707,7 +37707,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		OIL = {
+		OIE = {
 			capital = armagh
 			culture = irish
 			religion = catholic
@@ -37809,7 +37809,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		CLR = {
+		GAW = {
 			capital = galway
 			culture = irish
 			religion = catholic
@@ -37910,7 +37910,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		CNN = {
+		ROC = {
 			capital = sligo
 			culture = irish
 			religion = catholic
@@ -38012,7 +38012,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		BFN = {
+		BRF = {
 			capital = dromahair
 			culture = irish
 			religion = catholic
@@ -38114,7 +38114,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		MYO = {
+		MYB = {
 			capital = castlebar
 			culture = irish
 			religion = catholic
@@ -38316,7 +38316,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		MCM = {
+		DES = {
 			capital = killarney
 			culture = irish
 			religion = catholic
@@ -38519,7 +38519,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		THO = {
+		CRE = {
 			capital = ennis
 			culture = irish
 			religion = catholic
@@ -38621,7 +38621,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		ORD = {
+		TIP = {
 			capital = clonmel
 			culture = irish
 			religion = catholic
@@ -38722,7 +38722,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		DCI = {
+		WAE = {
 			capital = waterford
 			culture = irish
 			religion = catholic
@@ -38823,7 +38823,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		ANJ = {
+		ANO = {
 			capital = angers
 			culture = angevin
 			religion = catholic
@@ -39129,7 +39129,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		PRC = {
+		PEC = {
 			capital = belleme
 			culture = french
 			religion = catholic
@@ -39231,7 +39231,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		AUV = {
+		LOU = {
 			capital = clermont
 			culture = auvergnat
 			religion = catholic
@@ -39333,7 +39333,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		BOU = {
+		BOB = {
 			capital = bourbon
 			culture = berrichon
 			religion = catholic
@@ -39537,7 +39537,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		CLT = {
+		UPU = {
 			capital = saint_flour
 			culture = auvergnat
 			religion = catholic
@@ -40251,7 +40251,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		AUX = {
+		AUE = {
 			capital = auxerre
 			culture = burgundian
 			religion = catholic
@@ -40557,7 +40557,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		NEV = {
+		NEE = {
 			capital = nevers
 			culture = burgundian
 			religion = catholic
@@ -41169,7 +41169,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		RET = {
+		REH = {
 			capital = rethel
 			culture = champenais
 			religion = catholic
@@ -41271,7 +41271,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TON = {
+		SEO = {
 			capital = sens
 			culture = burgundian
 			religion = catholic
@@ -41373,7 +41373,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		MTB = {
+		AMO = {
 			capital = montbeliard
 			culture = franc_comtois
 			religion = catholic
@@ -41504,7 +41504,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		SCL = {
+		AVL = {
 			capital = saint_claude
 			culture = arpitan
 			religion = catholic
@@ -41624,7 +41624,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		BSC = {
+		MEU = {
 			capital = besancon
 			culture = franc_comtois
 			religion = catholic
@@ -41754,7 +41754,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		AST = {
+		ARC = {
 			capital = mirande
 			culture = gascon
 			religion = catholic
@@ -41856,7 +41856,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		BRR = {
+		BEE = {
 			capital = tarbes
 			culture = gascon
 			religion = catholic
@@ -41958,7 +41958,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		COM = {
+		COE = {
 			capital = muret
 			culture = gascon
 			religion = catholic
@@ -42060,7 +42060,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		MDM = {
+		TUM = {
 			capital = mont_de_marsan
 			culture = gascon
 			religion = catholic
@@ -42568,7 +42568,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		PER = {
+		PEI = {
 			capital = perigueux
 			culture = limousin
 			religion = catholic
@@ -43078,7 +43078,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		MON = {
+		PAY = {
 			capital = paris
 			culture = french
 			religion = catholic
@@ -43180,7 +43180,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		ROU = {
+		SIS = {
 			capital = laon
 			culture = champenais
 			religion = catholic
@@ -43384,7 +43384,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		FOI = {
+		FOX = {
 			capital = foix
 			culture = languedocien
 			religion = catholic
@@ -43588,7 +43588,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		NRB = {
+		NAR = {
 			capital = narbonne
 			culture = languedocien
 			religion = catholic
@@ -44257,7 +44257,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		MRC = {
+		LAR = {
 			capital = gueret
 			culture = limousin
 			religion = catholic
@@ -44359,7 +44359,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		VNT = {
+		TUE = {
 			capital = ventadour
 			culture = limousin
 			religion = catholic
@@ -44694,7 +44694,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		TUL = {
+		PYS = {
 			capital = nancy
 			culture = lorrain
 			religion = catholic
@@ -44796,7 +44796,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		SAW = {
+		SES = {
 			capital = saarwerden
 			culture = rhine_franconian
 			religion = catholic
@@ -44927,7 +44927,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		VDU = {
+		VEU = {
 			capital = verdun
 			culture = lorrain
 			religion = catholic
@@ -45381,7 +45381,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		FRZ = {
+		LYO = {
 			capital = montbrison
 			culture = arpitan
 			religion = catholic
@@ -45585,7 +45585,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		AUM = {
+		CUX = {
 			capital = aumale
 			culture = norman
 			religion = catholic
@@ -45687,7 +45687,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		MRT = {
+		CEI = {
 			capital = cherbourg
 			culture = norman
 			religion = catholic
@@ -46095,7 +46095,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		BLS = {
+		BLC = {
 			capital = blois
 			culture = berrichon
 			religion = catholic
@@ -46197,7 +46197,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		DRE = {
+		CTA = {
 			capital = chartres
 			culture = french
 			religion = catholic
@@ -46299,7 +46299,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		SAN = {
+		UPB = {
 			capital = bourges
 			culture = berrichon
 			religion = catholic
@@ -46707,7 +46707,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		CAM = {
+		LWE = {
 			capital = arras
 			culture = picard
 			religion = catholic
@@ -46809,7 +46809,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		STP = {
+		UPT = {
 			capital = saint_omer
 			culture = picard
 			religion = catholic
@@ -46911,7 +46911,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		BGN = {
+		POH = {
 			capital = boulogne_sur_mer
 			culture = picard
 			religion = catholic
@@ -47217,7 +47217,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		ANG = {
+		AGO = {
 			capital = angouleme
 			culture = saintongeais
 			religion = catholic
@@ -47745,7 +47745,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		ORA = {
+		AVI = {
 			capital = avignon
 			culture = provencal
 			religion = catholic
@@ -53321,7 +53321,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		NAV = {
+		NAE = {
 			capital = pamplona
 			culture = basque
 			religion = catholic
@@ -55200,7 +55200,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		ANR = {
+		URG = {
 			capital = andorra_la_vella
 			culture = catalan
 			religion = catholic
@@ -62612,7 +62612,7 @@ countries = {
 				outward_vs_inward = -60
 			}
 		}
-		BLG = {
+		BOO = {
 			capital = bologna
 			culture = emilian
 			religion = catholic
@@ -63089,7 +63089,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		PAR = {
+		PMA = {
 			capital = parma
 			culture = emilian
 			religion = catholic
@@ -63566,7 +63566,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		CES = {
+		RMA = {
 			capital = cesena
 			culture = romagnol
 			religion = catholic
@@ -63725,7 +63725,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		GUB = {
+		URN = {
 			capital = pesaro
 			culture = romagnol
 			religion = catholic
@@ -64844,7 +64844,7 @@ countries = {
 				outward_vs_inward = -70
 			}
 		}
-		CRR = {
+		PUT = {
 			capital = savona
 			culture = ligurian
 			religion = catholic
@@ -65957,7 +65957,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		PAV = {
+		PVI = {
 			capital = pavia
 			culture = lombard
 			religion = catholic
@@ -66275,7 +66275,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		LCA = {
+		TIC = {
 			capital = bellinzona
 			culture = lombard
 			religion = catholic
@@ -66406,7 +66406,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		ANC = {
+		MCE = {
 			capital = ascolipiceno
 			culture = neapolitan
 			religion = catholic
@@ -66565,7 +66565,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		CDC = {
+		PEU = {
 			capital = perugia
 			culture = median
 			religion = catholic
@@ -66885,7 +66885,7 @@ countries = {
 				outward_vs_inward = -60
 			}
 		}
-		TTN = {
+		ALD = {
 			capital = alessandria
 			culture = piedmontese
 			religion = catholic
@@ -67044,7 +67044,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		AOS = {
+		AOT = {
 			capital = aosta
 			culture = arpitan
 			religion = catholic
@@ -67164,7 +67164,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		ABA = {
+		MOV = {
 			capital = alba
 			culture = piedmontese
 			religion = catholic
@@ -67323,7 +67323,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		ATI = {
+		MOF = {
 			capital = asti
 			culture = piedmontese
 			religion = catholic
@@ -67641,7 +67641,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		PIE = {
+		TIN = {
 			capital = turin
 			culture = piedmontese
 			religion = catholic
@@ -67800,7 +67800,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		SAL = {
+		SLU = {
 			capital = chieri
 			culture = piedmontese
 			religion = catholic
@@ -69231,7 +69231,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		COT = {
+		ARE = {
 			capital = arezzo
 			culture = tuscan
 			religion = catholic
@@ -69390,7 +69390,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		FLO = {
+		FLR = {
 			capital = florence
 			culture = tuscan
 			religion = catholic
@@ -69549,7 +69549,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		PTG = {
+		GRO = {
 			capital = pitigliano
 			culture = median
 			religion = catholic
@@ -69708,7 +69708,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		LUC = {
+		LUA = {
 			capital = lucca
 			culture = tuscan
 			religion = catholic
@@ -69867,7 +69867,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		VLT = {
+		PIB = {
 			capital = pisa
 			culture = tuscan
 			religion = catholic
@@ -70503,7 +70503,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		PAD = {
+		PAU = {
 			capital = padova
 			culture = venetian
 			religion = catholic
@@ -71231,7 +71231,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		SRC = {
+		BLV = {
 			capital = hotin
 			culture = moldovan
 			religion = orthodox
@@ -71752,7 +71752,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		HSC = {
+		OHE = {
 			capital = chisinau
 			culture = moldovan
 			religion = orthodox
@@ -71844,7 +71844,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		SSI = {
+		SUV = {
 			capital = suceava
 			culture = moldovan
 			religion = orthodox
@@ -75442,7 +75442,7 @@ countries = {
 				outward_vs_inward = 20
 			}
 		}
-		KUR = {
+		CUR = {
 			capital = piltene
 			culture = curonian
 			religion = catholic
@@ -76002,7 +76002,7 @@ countries = {
 				outward_vs_inward = -60
 			}
 		}
-		BIO = {
+		ROI = {
 			capital = kuressaare
 			culture = estonian
 			religion = catholic
@@ -76335,7 +76335,7 @@ countries = {
 				outward_vs_inward = -60
 			}
 		}
-		RIG = {
+		SOV = {
 			capital = riga
 			culture = liv
 			religion = catholic
@@ -76446,7 +76446,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		BID = {
+		TTU = {
 			capital = tartu
 			culture = estonian
 			religion = catholic
@@ -76668,7 +76668,7 @@ countries = {
 				outward_vs_inward = -70
 			}
 		}
-		INO = {
+		KUA = {
 			capital = inowroclaw
 			culture = greater_polish
 			religion = catholic
@@ -76760,7 +76760,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		LCZ = {
+		LEZ = {
 			capital = leczyca
 			culture = lesser_polish
 			religion = catholic
@@ -76852,7 +76852,7 @@ countries = {
 				outward_vs_inward = 0
 			}
 		}
-		SDZ = {
+		SEZ = {
 			capital = sieradz
 			culture = lesser_polish
 			religion = catholic
@@ -78639,7 +78639,7 @@ countries = {
 				outward_vs_inward = 0
 			}
 		}
-		OSW = {
+		SZC = {
 			capital = oswiecim
 			culture = silesian
 			religion = catholic
@@ -80314,7 +80314,7 @@ countries = {
 				outward_vs_inward = 0
 			}
 		}
-		CHL = {
+		CLN = {
 			capital = torun
 			culture = greater_polish
 			religion = catholic
@@ -80647,7 +80647,7 @@ countries = {
 				outward_vs_inward = -70
 			}
 		}
-		SMD = {
+		LWR = {
 			capital = konigsberg
 			culture = pruthenian
 			religion = romuva
@@ -80980,7 +80980,7 @@ countries = {
 				outward_vs_inward = -70
 			}
 		}
-		PMS = {
+		UPS = {
 			capital = malbork
 			culture = pruthenian
 			religion = catholic
@@ -81091,7 +81091,7 @@ countries = {
 				outward_vs_inward = -70
 			}
 		}
-		ERM = {
+		WAM = {
 			capital = lidzbark
 			culture = prussian
 			religion = catholic
@@ -81516,7 +81516,7 @@ countries = {
 				outward_vs_inward = -70
 			}
 		}
-		GLO = {
+		GLW = {
 			capital = glogow
 			culture = silesian
 			religion = catholic
@@ -81738,7 +81738,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		OEL = {
+		OLE = {
 			capital = olesnica
 			culture = silesian
 			religion = catholic
@@ -81941,7 +81941,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		OPL = {
+		OPO = {
 			capital = opole
 			culture = silesian
 			religion = catholic
@@ -82052,7 +82052,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		SWD = {
+		SWN = {
 			capital = swidnica
 			culture = silesian
 			religion = catholic
@@ -82163,7 +82163,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		BYM = {
+		TSI = {
 			capital = raciborz
 			culture = silesian
 			religion = catholic
@@ -82274,7 +82274,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		WRC = {
+		WRL = {
 			capital = wroclaw
 			culture = silesian
 			religion = catholic
@@ -82385,7 +82385,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		ZAG = {
+		ZGA = {
 			capital = zagan
 			culture = silesian
 			religion = catholic
@@ -85993,7 +85993,7 @@ countries = {
 				outward_vs_inward = 40
 			}
 		}
-		NVS = {
+		NOS = {
 			capital = novhorod_siverskyi
 			culture = severian
 			religion = orthodox
@@ -86126,7 +86126,7 @@ countries = {
 				outward_vs_inward = 40
 			}
 		}
-		STS = {
+		STB = {
 			capital = starodub_siverskyi
 			culture = severian
 			religion = orthodox
@@ -86259,7 +86259,7 @@ countries = {
 				outward_vs_inward = 40
 			}
 		}
-		TRB = {
+		TUK = {
 			capital = rylsk
 			culture = severian
 			religion = orthodox
@@ -88394,7 +88394,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		HKK = {
+		AMY = {
 			capital = hakkari
 			culture = syriac_culture
 			religion = nestorianism
@@ -88452,7 +88452,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		HZN = {
+		BII = {
 			capital = hizan
 			culture = armenian_culture
 			religion = miaphysite
@@ -88641,7 +88641,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		CEM = {
+		HRP = {
 			capital = palu
 			culture = armenian_culture
 			religion = miaphysite
@@ -89163,7 +89163,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		KCN = {
+		KAE = {
 			capital = gandzasar
 			culture = armenian_culture
 			religion = miaphysite
@@ -89364,7 +89364,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		ARM = {
+		YER = {
 			capital = yerevan
 			culture = armenian_culture
 			religion = miaphysite
@@ -90120,7 +90120,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		AVR = {
+		AAA = {
 			capital = khunzakh
 			culture = avar_culture
 			religion = sunni
@@ -90179,7 +90179,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		LEK = {
+		LES = {
 			capital = kubachi
 			culture = dargin_culture
 			religion = orthodox
@@ -90295,7 +90295,7 @@ countries = {
 				outward_vs_inward = 60
 			}
 		}
-		DZK = {
+		SIM = {
 			capital = simsir
 			culture = nakh_culture
 			religion = vainakh_paganism
@@ -90362,7 +90362,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TRK = {
+		TAC = {
 			capital = tarki
 			culture = kumyk_culture
 			religion = sunni
@@ -90811,7 +90811,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		SKI = {
+		SHD = {
 			capital = shaki
 			culture = lezgin_culture
 			religion = orthodox
@@ -90928,7 +90928,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		FEO = {
+		GOH = {
 			capital = theodoro
 			culture = gothic_culture
 			religion = orthodox
@@ -91342,7 +91342,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		HTY = {
+		TMA = {
 			capital = copa
 			culture = circassian_culture
 			religion = orthodox
@@ -99110,7 +99110,7 @@ countries = {
 				outward_vs_inward = 30
 			}
 		}
-		DMI = {
+		ZVE = {
 			capital = dmitrov
 			culture = muscovite
 			religion = orthodox
@@ -99642,7 +99642,7 @@ countries = {
 				outward_vs_inward = 30
 			}
 		}
-		KZK = {
+		KZE = {
 			capital = kozelsk
 			culture = smolenskian_culture
 			religion = orthodox
@@ -99908,7 +99908,7 @@ countries = {
 				outward_vs_inward = 30
 			}
 		}
-		TRS = {
+		TAW = {
 			capital = tarusa
 			culture = muscovite
 			religion = orthodox
@@ -100194,7 +100194,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		FMB = {
+		BEY = {
 			capital = fomin_gorodok
 			culture = smolenskian_culture
 			religion = orthodox
@@ -100736,7 +100736,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TPS = {
+		TOP = {
 			capital = toropets
 			culture = novgorodian
 			religion = orthodox
@@ -101247,7 +101247,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		MRM = {
+		MUM = {
 			capital = murom
 			culture = muscovite
 			religion = orthodox
@@ -101646,7 +101646,7 @@ countries = {
 				outward_vs_inward = 30
 			}
 		}
-		PRK = {
+		PRB = {
 			capital = pronsk
 			culture = ryazanian
 			religion = orthodox
@@ -103782,7 +103782,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		NZH = {
+		NIN = {
 			capital = nizhny_novgorod
 			culture = muscovite
 			religion = orthodox
@@ -104048,7 +104048,7 @@ countries = {
 				outward_vs_inward = 30
 			}
 		}
-		GRS = {
+		GOO = {
 			capital = gorodets
 			culture = muscovite
 			religion = orthodox
@@ -104600,7 +104600,7 @@ countries = {
 				outward_vs_inward = 30
 			}
 		}
-		SKY = {
+		SRD = {
 			capital = starodub_on_the_klyazma
 			culture = muscovite
 			religion = orthodox
@@ -104733,7 +104733,7 @@ countries = {
 				outward_vs_inward = 30
 			}
 		}
-		YRV = {
+		SUZ = {
 			capital = yuryev_polsky
 			culture = muscovite
 			religion = orthodox
@@ -105132,7 +105132,7 @@ countries = {
 				outward_vs_inward = 30
 			}
 		}
-		UGL = {
+		UGI = {
 			capital = uglich
 			culture = muscovite
 			religion = orthodox
@@ -105265,7 +105265,7 @@ countries = {
 				outward_vs_inward = 30
 			}
 		}
-		VLR = {
+		VLA = {
 			capital = vladimir
 			culture = muscovite
 			religion = orthodox
@@ -105398,7 +105398,7 @@ countries = {
 				outward_vs_inward = 30
 			}
 		}
-		KAS = {
+		KHI = {
 			capital = kashin
 			culture = muscovite
 			religion = orthodox
@@ -105531,7 +105531,7 @@ countries = {
 				outward_vs_inward = 30
 			}
 		}
-		RZH = {
+		RZE = {
 			capital = rzhev
 			culture = muscovite
 			religion = orthodox
@@ -105797,7 +105797,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		TVE = {
+		TVR = {
 			capital = tver
 			culture = muscovite
 			religion = orthodox
@@ -105930,7 +105930,7 @@ countries = {
 				outward_vs_inward = 30
 			}
 		}
-		ZUB = {
+		ZUS = {
 			capital = zubtsov
 			culture = muscovite
 			religion = orthodox
@@ -106063,7 +106063,7 @@ countries = {
 				outward_vs_inward = 30
 			}
 		}
-		YAR = {
+		YAA = {
 			capital = yaroslavl
 			culture = muscovite
 			religion = orthodox
@@ -106595,7 +106595,7 @@ countries = {
 				outward_vs_inward = 30
 			}
 		}
-		MOG = {
+		MGA = {
 			capital = mologa
 			culture = muscovite
 			religion = orthodox
@@ -116343,7 +116343,7 @@ countries = {
 				outward_vs_inward = 30
 			}
 		}
-		TTE = {
+		GOI = {
 			capital = trieste
 			culture = slovene
 			religion = catholic
@@ -117420,7 +117420,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		RAG = {
+		SUD = {
 			capital = dubrovnik
 			culture = dalmatian
 			religion = catholic
@@ -122425,7 +122425,7 @@ countries = {
 				latinization_vs_hellenization = 80
 			}
 		}
-		THP = {
+		ABN = {
 			capital = durres
 			culture = albanian
 			religion = catholic
@@ -123022,7 +123022,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		ATH = {
+		AIC = {
 			capital = athens
 			culture = greek_culture
 			religion = orthodox
@@ -123181,7 +123181,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		CEP = {
+		ION = {
 			capital = cephalonia
 			culture = greek_culture
 			religion = orthodox
@@ -123340,7 +123340,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		NEO = {
+		NEP = {
 			capital = neopatras
 			culture = greek_culture
 			religion = orthodox
@@ -123820,7 +123820,7 @@ countries = {
 				latinization_vs_hellenization = 80
 			}
 		}
-		PAT = {
+		ACE = {
 			capital = patras
 			culture = greek_culture
 			religion = orthodox
@@ -125101,7 +125101,7 @@ countries = {
 				latinization_vs_hellenization = 80
 			}
 		}
-		CRT = {
+		CRC = {
 			capital = candia
 			culture = greek_culture
 			religion = orthodox
@@ -125260,7 +125260,7 @@ countries = {
 				outward_vs_inward = -80
 			}
 		}
-		NEG = {
+		EUB = {
 			capital = negroponte
 			culture = greek_culture
 			religion = orthodox
@@ -125581,7 +125581,7 @@ countries = {
 				latinization_vs_hellenization = 80
 			}
 		}
-		NAX = {
+		NXO = {
 			capital = naxos
 			culture = greek_culture
 			religion = orthodox
@@ -125740,7 +125740,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		KNI = {
+		ROD = {
 			capital = rodos
 			culture = greek_culture
 			religion = orthodox
@@ -126385,7 +126385,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		KTT = {
+		KUL = {
 			capital = vakhs
 			culture = khorezmian_culture
 			religion = sunni
@@ -126551,7 +126551,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		KRG = {
+		QAA = {
 			capital = gharm
 			culture = khorezmian_culture
 			religion = sunni
@@ -130141,7 +130141,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		APD = {
+		MMN = {
 			capital = andkhoy
 			culture = tajik_culture
 			religion = sunni
@@ -130307,7 +130307,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		MRV = {
+		MEV = {
 			capital = merv
 			culture = tajik_culture
 			religion = sunni
@@ -134167,7 +134167,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		SFR = {
+		ESF = {
 			capital = esfarayen
 			culture = khorasani_culture
 			religion = shia
@@ -134676,7 +134676,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		SRB = {
+		SBV = {
 			capital = sabzevar
 			culture = khorasani_culture
 			religion = shia
@@ -137853,7 +137853,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		AHI = {
+		AKA = {
 			capital = ankara
 			culture = turkish_culture
 			religion = sunni
@@ -138843,7 +138843,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		CYP = {
+		CYR = {
 			capital = nicosia_cyp
 			culture = greek_culture
 			religion = orthodox
@@ -140447,7 +140447,7 @@ countries = {
 				outward_vs_inward = -60
 			}
 		}
-		HCI = {
+		CIK = {
 			capital = bayramlu
 			culture = pontic_greek_culture
 			religion = orthodox
@@ -140802,7 +140802,7 @@ countries = {
 				outward_vs_inward = -60
 			}
 		}
-		BFR = {
+		SIO = {
 			capital = bafra
 			culture = pontic_greek_culture
 			religion = orthodox
@@ -141025,7 +141025,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		ALY = {
+		AAY = {
 			capital = alaiye
 			culture = greek_culture
 			religion = orthodox
@@ -141549,7 +141549,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		TVS = {
+		MGL = {
 			capital = tavas
 			culture = greek_culture
 			religion = orthodox
@@ -141680,7 +141680,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		SRU = {
+		SAH = {
 			capital = manisa
 			culture = greek_culture
 			religion = orthodox
@@ -141942,7 +141942,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		INA = {
+		USK = {
 			capital = lazkiye
 			culture = greek_culture
 			religion = orthodox
@@ -142571,7 +142571,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		ZBR = {
+		GAN = {
 			capital = rawanduz
 			culture = kurdish_culture
 			religion = sunni
@@ -142689,7 +142689,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		HLL = {
+		KUF = {
 			capital = hillah
 			culture = iraqi_culture
 			religion = shia
@@ -142748,7 +142748,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		SYY = {
+		SAF = {
 			capital = erbil
 			culture = kurdish_culture
 			religion = sunni
@@ -143315,7 +143315,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		DIL = {
+		HAK = {
 			capital = kozluk
 			culture = kurdish_culture
 			religion = sunni
@@ -143578,7 +143578,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		DSN = {
+		MOJ = {
 			capital = mosul
 			culture = kurdish_culture
 			religion = sunni
@@ -143744,7 +143744,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		BHT = {
+		NUY = {
 			capital = nusaybin
 			culture = syriac_culture
 			religion = nestorianism
@@ -145540,7 +145540,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		MRH = {
+		YBR = {
 			capital = yabrin
 			culture = najdi_culture
 			religion = sunni
@@ -147725,7 +147725,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		OMA = {
+		NIW = {
 			capital = nizwa
 			culture = omani_culture
 			religion = ibadi
@@ -148488,7 +148488,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		YAM = {
+		SNA = {
 			capital = najran
 			culture = yemeni_culture
 			religion = shia
@@ -149361,7 +149361,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		DHF = {
+		MHB = {
 			capital = dhufar
 			culture = dhofari_culture
 			religion = sunni
@@ -150166,7 +150166,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		DML = {
+		KHY = {
 			capital = khoy
 			culture = kurdish_culture
 			religion = sunni
@@ -150450,7 +150450,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		MKW = {
+		URM = {
 			capital = osnavieh
 			culture = kurdish_culture
 			religion = sunni
@@ -151147,7 +151147,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		JSK = {
+		TII = {
 			capital = bandar_e_jask
 			culture = baloch_culture
 			religion = sunni
@@ -151324,7 +151324,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		JUR = {
+		DAB = {
 			capital = darab
 			culture = farsi_culture
 			religion = sunni
@@ -151785,7 +151785,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		KHU = {
+		KYN = {
 			capital = khunj
 			culture = achomi_culture
 			religion = sunni
@@ -152080,7 +152080,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		FAL = {
+		SIF = {
 			capital = siraf
 			culture = farsi_culture
 			religion = sunni
@@ -152434,7 +152434,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		QOM = {
+		QOA = {
 			capital = qom
 			culture = farsi_culture
 			religion = sunni
@@ -154219,7 +154219,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		ARD = {
+		SRZ = {
 			capital = sulaymaniyah
 			culture = kurdish_culture
 			religion = sunni
@@ -154610,7 +154610,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		FMN = {
+		GIA = {
 			capital = rasht
 			culture = gilak_culture
 			religion = shia
@@ -154669,7 +154669,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		ASR = {
+		GOG = {
 			capital = astarabad
 			culture = mazanderani_culture
 			religion = shia
@@ -154953,7 +154953,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		IHB = {
+		TLI = {
 			capital = bandar_e_anzali
 			culture = gilak_culture
 			religion = shia
@@ -155366,7 +155366,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		BSD = {
+		BOT = {
 			capital = deh_kundi
 			culture = mongolian_culture
 			religion = sunni
@@ -160245,7 +160245,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		TNP = {
+		LIZ = {
 			capital = shixi
 			culture = tujia_culture
 			religion = nuo_religion
@@ -160290,7 +160290,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		ZGL = {
+		SHX = {
 			capital = lichuan
 			culture = tujia_culture
 			religion = nuo_religion
@@ -160335,7 +160335,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		YGS = {
+		YOG = {
 			capital = yongshun_yongshun
 			culture = tujia_culture
 			religion = nuo_religion
@@ -176010,7 +176010,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		HKZ = {
+		RYK = {
 			capital = urasoe
 			culture = ryukyu_culture
 			religion = utaki_religion
@@ -177056,7 +177056,7 @@ countries = {
 				sinicized_vs_unsinicized = -70
 			}
 		}
-		TMN = {
+		TME = {
 			capital = tamna
 			culture = tamna_culture
 			religion = mahayana
@@ -177505,7 +177505,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		HIY = {
+		GYG = {
 			capital = onseong
 			culture = jurchen_culture
 			religion = tungusic_shamanism
@@ -177625,7 +177625,7 @@ countries = {
 				sinicized_vs_unsinicized = -5
 			}
 		}
-		SSG = {
+		HWJ = {
 			capital = hwaju
 			culture = korean_culture
 			religion = mahayana
@@ -178420,7 +178420,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		HIJ = {
+		BOX = {
 			capital = boli
 			culture = hurga_culture
 			religion = tungusic_shamanism
@@ -180583,7 +180583,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		EJI = {
+		HUF = {
 			capital = hulan
 			culture = haixi_culture
 			religion = tungusic_shamanism
@@ -180643,7 +180643,7 @@ countries = {
 				sinicized_vs_unsinicized = 10
 			}
 		}
-		LAL = {
+		LLI = {
 			capital = boduna
 			culture = haixi_culture
 			religion = tungusic_shamanism
@@ -180703,7 +180703,7 @@ countries = {
 				sinicized_vs_unsinicized = 10
 			}
 		}
-		WUY = {
+		MDL = {
 			capital = changchun
 			culture = jurchen_culture
 			religion = tungusic_shamanism
@@ -180763,7 +180763,7 @@ countries = {
 				sinicized_vs_unsinicized = 10
 			}
 		}
-		ASU = {
+		MUJ = {
 			capital = ilan_hala
 			culture = hurga_culture
 			religion = tungusic_shamanism
@@ -180823,7 +180823,7 @@ countries = {
 				sinicized_vs_unsinicized = -5
 			}
 		}
-		TOX = {
+		TNW = {
 			capital = wehe
 			culture = hurga_culture
 			religion = tungusic_shamanism
@@ -180883,7 +180883,7 @@ countries = {
 				sinicized_vs_unsinicized = 95
 			}
 		}
-		HUI = {
+		UPH = {
 			capital = huifacheng
 			culture = jurchen_culture
 			religion = tungusic_shamanism
@@ -181096,7 +181096,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		NEM = {
+		LWN = {
 			capital = dalaiketun
 			culture = haixi_culture
 			religion = tungusic_shamanism
@@ -181695,7 +181695,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		IMN = {
+		GEA = {
 			capital = alchan
 			culture = hurga_culture
 			religion = tungusic_shamanism
@@ -181755,7 +181755,7 @@ countries = {
 				sinicized_vs_unsinicized = -5
 			}
 		}
-		MRE = {
+		MUK = {
 			capital = jixi
 			culture = hurga_culture
 			religion = tungusic_shamanism
@@ -181815,7 +181815,7 @@ countries = {
 				sinicized_vs_unsinicized = -5
 			}
 		}
-		SMN = {
+		SLR = {
 			capital = hulin
 			culture = hurga_culture
 			religion = tungusic_shamanism
@@ -181875,7 +181875,7 @@ countries = {
 				sinicized_vs_unsinicized = -5
 			}
 		}
-		NRO = {
+		SJI = {
 			capital = futi
 			culture = jurchen_culture
 			religion = tungusic_shamanism
@@ -181935,7 +181935,7 @@ countries = {
 				sinicized_vs_unsinicized = -5
 			}
 		}
-		MUH = {
+		SFU = {
 			capital = kaiyuan_warka
 			culture = jurchen_culture
 			religion = tungusic_shamanism
@@ -181995,7 +181995,7 @@ countries = {
 				sinicized_vs_unsinicized = -5
 			}
 		}
-		AID = {
+		TUQ = {
 			capital = huncun
 			culture = jurchen_culture
 			religion = tungusic_shamanism
@@ -210151,7 +210151,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		YSN = {
+		BIQ = {
 			capital = duyang
 			culture = zhuang_culture
 			religion = moism
@@ -210369,7 +210369,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		ZNN = {
+		GUS = {
 			capital = zhenan_guishun
 			culture = zhuang_culture
 			religion = moism
@@ -210587,7 +210587,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		NDN = {
+		NAB = {
 			capital = donglan
 			culture = zhuang_culture
 			religion = moism
@@ -210805,7 +210805,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		QYN = {
+		QIY = {
 			capital = xincheng_xincheng
 			culture = zhuang_culture
 			religion = moism
@@ -210895,7 +210895,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		SGS = {
+		SMH = {
 			capital = shangsi
 			culture = zhuang_culture
 			religion = moism
@@ -210940,7 +210940,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		TPG = {
+		TIX = {
 			capital = chongshan
 			culture = zhuang_culture
 			religion = moism
@@ -211030,7 +211030,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		NLG = {
+		XLO = {
 			capital = ceheng
 			culture = zhuang_culture
 			religion = moism
@@ -213151,7 +213151,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		YNN = {
+		AAZ = {
 			capital = xincheng_annan
 			culture = zhuang_culture
 			religion = moism
@@ -213196,7 +213196,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		PDN = {
+		AHN = {
 			capital = xibao
 			culture = hmong_culture
 			religion = hmongism
@@ -213286,7 +213286,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		DYN = {
+		DUY = {
 			capital = lantu
 			culture = sui_culture
 			religion = sui_religion
@@ -213331,7 +213331,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		SDG = {
+		GIH = {
 			capital = suidong
 			culture = hmong_culture
 			religion = hmongism
@@ -213376,7 +213376,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		GZH = {
+		LII = {
 			capital = xiajiang
 			culture = kam_culture
 			religion = kam_religion
@@ -213421,7 +213421,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		ALI = {
+		PIU = {
 			capital = pingyue
 			culture = zhuang_culture
 			religion = moism
@@ -213466,7 +213466,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		PAN = {
+		PUC = {
 			capital = puan_puan
 			culture = hmong_culture
 			religion = hmongism
@@ -213511,7 +213511,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		YNH = {
+		SNL = {
 			capital = yanhe
 			culture = tujia_culture
 			religion = nuo_religion
@@ -213556,7 +213556,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		QGS = {
+		SZZ = {
 			capital = taipengruodong
 			culture = kam_culture
 			religion = kam_religion
@@ -213601,7 +213601,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		DZH = {
+		SNY = {
 			capital = longchang
 			culture = hmong_culture
 			religion = hmongism
@@ -213646,7 +213646,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		TXI = {
+		TGE = {
 			capital = wuluo
 			culture = hmong_culture
 			religion = hmongism
@@ -213691,7 +213691,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		RGS = {
+		XIS = {
 			capital = wengshui
 			culture = zhuang_culture
 			religion = moism
@@ -213736,7 +213736,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		PGB = {
+		WUS = {
 			capital = shuicheng
 			culture = hmong_culture
 			religion = hmongism
@@ -213781,7 +213781,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		ZNZ = {
+		ZHB = {
 			capital = zhenzhou
 			culture = gelao_culture
 			religion = sanjiao
@@ -213826,7 +213826,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		BZH = {
+		BSE = {
 			capital = yongning_baisheng
 			culture = yi_culture
 			religion = bimoism
@@ -213917,7 +213917,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		HQG = {
+		HEQ = {
 			capital = heqing
 			culture = bai_culture
 			religion = mahayana
@@ -214008,7 +214008,7 @@ countries = {
 				sinicized_vs_unsinicized = 10
 			}
 		}
-		GYT = {
+		LJI = {
 			capital = nixi
 			culture = khampa_culture
 			religion = tibetan_buddhism
@@ -214099,7 +214099,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		MHA = {
+		MEG = {
 			capital = gengma
 			culture = tai_nua_culture
 			religion = satsana_phi
@@ -214144,7 +214144,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		MGN = {
+		MEP = {
 			capital = menglei
 			culture = tai_nua_culture
 			religion = satsana_phi
@@ -214189,7 +214189,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		MHN = {
+		SNM = {
 			capital = shunning
 			culture = tai_nua_culture
 			religion = satsana_phi
@@ -214279,7 +214279,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		YAN = {
+		YOA = {
 			capital = yaozhou
 			culture = yi_culture
 			religion = bimoism
@@ -214758,7 +214758,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		GNN = {
+		GNA = {
 			capital = fuzhou_guangnan
 			culture = zhuang_culture
 			religion = moism
@@ -214803,7 +214803,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		MLE = {
+		GNX = {
 			capital = mile
 			culture = hani_culture
 			religion = hani_religion
@@ -214848,7 +214848,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		NYZ = {
+		HNI = {
 			capital = muong_te
 			culture = dai_culture
 			religion = satsana_phi
@@ -215110,7 +215110,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		AGN = {
+		LIF = {
 			capital = jianshui
 			culture = yi_culture
 			religion = bimoism
@@ -215200,7 +215200,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		LZI = {
+		MEZ = {
 			capital = mengzi
 			culture = yi_culture
 			religion = bimoism
@@ -215245,7 +215245,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		ZYI = {
+		QUJ = {
 			capital = nanning
 			culture = yi_culture
 			religion = bimoism
@@ -215552,7 +215552,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		MWO = {
+		WEY = {
 			capital = mengban_weiyuan
 			culture = yi_culture
 			religion = satsana_phi
@@ -215597,7 +215597,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		WDG = {
+		WUI = {
 			capital = hequ_wuding
 			culture = yi_culture
 			religion = bimoism
@@ -216099,7 +216099,7 @@ countries = {
 				sinicized_vs_unsinicized = 10
 			}
 		}
-		DRG = {
+		DED = {
 			capital = derge
 			culture = khampa_culture
 			religion = tibetan_buddhism
@@ -216189,7 +216189,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		GYE = {
+		GYL = {
 			capital = durgyeling
 			culture = gyalrong_culture
 			religion = bon
@@ -216326,7 +216326,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		LTN = {
+		LTH = {
 			capital = litang
 			culture = khampa_culture
 			religion = tibetan_buddhism
@@ -216464,7 +216464,7 @@ countries = {
 				outward_vs_inward = -95
 			}
 		}
-		NBH = {
+		NUH = {
 			capital = biru
 			culture = khampa_culture
 			religion = tibetan_buddhism
@@ -216510,7 +216510,7 @@ countries = {
 				sinicized_vs_unsinicized = 10
 			}
 		}
-		NYA = {
+		NYR = {
 			capital = nyarong
 			culture = khampa_culture
 			religion = tibetan_buddhism
@@ -217055,7 +217055,7 @@ countries = {
 				outward_vs_inward = -95
 			}
 		}
-		MGG = {
+		MGY = {
 			capital = dzongkar
 			culture = utsang_culture
 			religion = tibetan_buddhism
@@ -217100,7 +217100,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		PUR = {
+		PUD = {
 			capital = purang
 			culture = utsang_culture
 			religion = tibetan_buddhism
@@ -217235,7 +217235,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		ZNK = {
+		ZAS = {
 			capital = zangla
 			culture = ladakh_culture
 			religion = tibetan_buddhism
@@ -220809,7 +220809,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		HEZ = {
+		HZO = {
 			capital = dingqiang
 			culture = amdowa_culture
 			religion = mahayana
@@ -221466,7 +221466,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		KHG = {
+		TZA = {
 			capital = kedang
 			culture = amdowa_culture
 			religion = tibetan_buddhism
@@ -223761,7 +223761,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		NPG = {
+		CNQ = {
 			capital = baxian
 			culture = shu_culture
 			religion = sanjiao
@@ -224799,7 +224799,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		YYG = {
+		YOY = {
 			capital = youyang
 			culture = tujia_culture
 			religion = nuo_religion
@@ -224844,7 +224844,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		SZU = {
+		ZHH = {
 			capital = fengdu
 			culture = shu_culture
 			religion = sanjiao
@@ -225017,7 +225017,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		YJI = {
+		BXI = {
 			capital = runyan
 			culture = yi_culture
 			religion = bimoism
@@ -225062,7 +225062,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		YNL = {
+		CGN = {
 			capital = rongxian
 			culture = shu_culture
 			religion = sanjiao
@@ -225107,7 +225107,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		CGZ = {
+		DCH = {
 			capital = huichuan_dechang
 			culture = yi_culture
 			religion = bimoism
@@ -225280,7 +225280,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		DCN = {
+		DNC = {
 			capital = dongchuan
 			culture = yi_culture
 			religion = bimoism
@@ -225543,7 +225543,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		MHU = {
+		MHD = {
 			capital = leibo
 			culture = yi_culture
 			religion = bimoism
@@ -226107,7 +226107,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		WSA = {
+		WUA = {
 			capital = wusa
 			culture = yi_culture
 			religion = bimoism
@@ -226152,7 +226152,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		WNG = {
+		WUM = {
 			capital = wumeng
 			culture = yi_culture
 			religion = bimoism
@@ -226416,7 +226416,7 @@ countries = {
 				sinicized_vs_unsinicized = 10
 			}
 		}
-		ZNX = {
+		YOI = {
 			capital = gulin
 			culture = hmong_culture
 			religion = hmongism
@@ -227845,7 +227845,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		LGZ = {
+		LGA = {
 			capital = jiangyou
 			culture = rma_culture
 			religion = rmaism
@@ -227891,7 +227891,7 @@ countries = {
 				sinicized_vs_unsinicized = 10
 			}
 		}
-		WMO = {
+		MZU = {
 			capital = wenshan
 			culture = rma_culture
 			religion = rmaism
@@ -228456,7 +228456,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		SNP = {
+		SGP = {
 			capital = songzhou_songpan
 			culture = rma_culture
 			religion = rmaism
@@ -228675,7 +228675,7 @@ countries = {
 				sinicized_vs_unsinicized = -50
 			}
 		}
-		TRH = {
+		ALW = {
 			capital = bulgan
 			culture = oirat_culture
 			religion = tengri
@@ -229764,7 +229764,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		MNL = {
+		AKC = {
 			capital = aksu
 			culture = khorezmian_culture
 			religion = sunni
@@ -234833,7 +234833,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		UJJ = {
+		AAH = {
 			capital = buxar
 			culture = bhojpuri_culture
 			religion = hindu
@@ -236332,7 +236332,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		SKT = {
+		KNF = {
 			capital = kahlur
 			culture = kangri
 			religion = hindu
@@ -236850,7 +236850,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		DOG = {
+		PUI = {
 			capital = bhimber
 			culture = punjabi
 			religion = hindu
@@ -237344,7 +237344,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		CTR = {
+		CIB = {
 			capital = chitral
 			culture = chitrali
 			religion = hindu
@@ -237762,7 +237762,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		GLI = {
+		BLQ = {
 			capital = gilgit
 			culture = shina_culture
 			religion = hindu
@@ -237847,7 +237847,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		HNZ = {
+		HUJ = {
 			capital = altit
 			culture = burusho
 			religion = hindu
@@ -237932,7 +237932,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		KSH = {
+		KMR = {
 			capital = srinagar
 			culture = kashmiri_culture
 			religion = hindu
@@ -238088,7 +238088,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		KTU = {
+		EAD = {
 			capital = kathmandu
 			culture = newar_culture
 			religion = hindu
@@ -238159,7 +238159,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		GWL = {
+		GRH = {
 			capital = chandpur_garhi
 			culture = garhwali
 			religion = hindu
@@ -238230,7 +238230,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		KMN = {
+		KMO = {
 			capital = champavati
 			culture = kumaoni
 			religion = hindu
@@ -238301,7 +238301,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		DTI = {
+		LWH = {
 			capital = dipayal
 			culture = kumaoni
 			religion = hindu
@@ -238372,7 +238372,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		CDD = {
+		LWK = {
 			capital = vijayapur
 			culture = kamarupi
 			religion = hindu
@@ -238825,7 +238825,7 @@ countries = {
 				sinicized_vs_unsinicized = 10
 			}
 		}
-		DIM = {
+		KCR = {
 			capital = dimapur
 			culture = dimasa_culture
 			religion = dimasa_religion
@@ -238896,7 +238896,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		LUR = {
+		MEY = {
 			capital = nabagram
 			culture = khasi_culture
 			religion = ka_niam_khasi_religion
@@ -239956,7 +239956,7 @@ countries = {
 				mysticism_vs_jurisprudence = -15
 			}
 		}
-		TWI = {
+		TPU = {
 			capital = laskarpur
 			culture = tripuri_culture
 			religion = hindu
@@ -240041,7 +240041,7 @@ countries = {
 				mysticism_vs_jurisprudence = -15
 			}
 		}
-		MLB = {
+		MPU = {
 			capital = imphal
 			culture = meitei_culture
 			religion = sanamahism
@@ -240894,7 +240894,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		SKK = {
+		SKM = {
 			capital = yuksom
 			culture = sikkim_culture
 			religion = hindu
@@ -241128,7 +241128,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		MJU = {
+		MYU = {
 			capital = baripada
 			culture = orissan
 			religion = hindu
@@ -241199,7 +241199,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		JPO = {
+		KLJ = {
 			capital = nandapur
 			culture = orissan
 			religion = hindu
@@ -241289,7 +241289,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		PLA = {
+		ORG = {
 			capital = narsinghpur
 			culture = orissan
 			religion = hindu
@@ -241373,7 +241373,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		KJA = {
+		KEJ = {
 			capital = keonjhar
 			culture = orissan
 			religion = hindu
@@ -241515,7 +241515,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		BNA = {
+		RAI = {
 			capital = bonaigarh
 			culture = orissan
 			religion = hindu
@@ -241993,7 +241993,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		BGR = {
+		UEV = {
 			capital = wairagarh
 			culture = marathi_culture
 			religion = hindu
@@ -242219,7 +242219,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		BST = {
+		BTR = {
 			capital = kanker
 			culture = chhattisgarhi
 			religion = hindu
@@ -242574,7 +242574,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		MAU = {
+		BHK = {
 			capital = bandogarh
 			culture = bagheli
 			religion = hindu
@@ -242858,7 +242858,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		MEW = {
+		MWR = {
 			capital = chittor
 			culture = mewari
 			religion = hindu
@@ -242929,7 +242929,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		DGR = {
+		VAG = {
 			capital = dungarpur
 			culture = bhil
 			religion = hindu
@@ -243071,7 +243071,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		GWA = {
+		GIB = {
 			capital = gwalior
 			culture = bundeli
 			religion = hindu
@@ -243142,7 +243142,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		HAD = {
+		HDO = {
 			capital = bundi
 			culture = harauti
 			religion = hindu
@@ -243213,7 +243213,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		KLI = {
+		DHN = {
 			capital = amber_loc
 			culture = dhundhari
 			religion = hindu
@@ -243284,7 +243284,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		JHI = {
+		JAS = {
 			capital = bhatnir
 			culture = bagri
 			religion = hindu
@@ -243375,7 +243375,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		JSL = {
+		JAI = {
 			capital = jaisalmer
 			culture = marwari
 			religion = hindu
@@ -243446,7 +243446,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		MRW = {
+		MRL = {
 			capital = phalvardhika
 			culture = marwari
 			religion = hindu
@@ -243672,7 +243672,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		JLW = {
+		JHA = {
 			capital = limbdi
 			culture = gujarati
 			religion = hindu
@@ -243743,7 +243743,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		PLT = {
+		GHI = {
 			capital = palitana
 			culture = gujarati
 			religion = hindu
@@ -243813,7 +243813,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		BHD = {
+		HAV = {
 			capital = bhanvad
 			culture = gujarati
 			religion = hindu
@@ -243884,7 +243884,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		JNG = {
+		SRX = {
 			capital = diu
 			culture = gujarati
 			religion = hindu
@@ -244025,7 +244025,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		RJI = {
+		LAF = {
 			capital = broach
 			culture = gujarati
 			religion = hindu
@@ -244193,7 +244193,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		IDR = {
+		SSV = {
 			capital = idar
 			culture = gujarati
 			religion = hindu
@@ -244972,7 +244972,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		YDR = {
+		SYS = {
 			capital = tirupati
 			culture = telugu
 			religion = hindu
@@ -245344,7 +245344,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		RCH = {
+		GCO = {
 			capital = golconda
 			culture = telugu
 			religion = hindu
@@ -246473,7 +246473,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		BGL = {
+		BGC = {
 			capital = salagiri
 			culture = bhil
 			religion = hindu
@@ -246628,7 +246628,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		GOA = {
+		KNP = {
 			capital = goa
 			culture = konkani
 			religion = hindu
@@ -246783,7 +246783,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		ALU = {
+		TLU = {
 			capital = karkala
 			culture = tuluva
 			religion = hindu
@@ -246854,7 +246854,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		VND = {
+		VEA = {
 			capital = kollam
 			culture = malayali
 			religion = hindu
@@ -246925,7 +246925,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		PDU = {
+		KTD = {
 			capital = karikkode
 			culture = malayali
 			religion = hindu
@@ -246996,7 +246996,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		KLT = {
+		PZH = {
 			capital = kannur
 			culture = malayali
 			religion = hindu
@@ -247067,7 +247067,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		ZMR = {
+		KDN = {
 			capital = kozhikode
 			culture = malayali
 			religion = hindu
@@ -247292,7 +247292,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		SMV = {
+		TDA = {
 			capital = kanchipuram
 			culture = tamil
 			religion = hindu
@@ -247373,7 +247373,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		TNK = {
+		PNU = {
 			capital = madurai
 			culture = tamil
 			religion = hindu
@@ -247996,7 +247996,7 @@ countries = {
 				outward_vs_inward = -10
 			}
 		}
-		DGL = {
+		MDV = {
 			capital = male_atoll
 			culture = dhivehi_culture
 			religion = sunni
@@ -248533,7 +248533,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		ADH = {
+		AYH = {
 			capital = ayodhya
 			culture = mon_culture
 			religion = theravada
@@ -248578,7 +248578,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		PTC = {
+		PHT = {
 			capital = phetchaburi
 			culture = mon_culture
 			religion = theravada
@@ -248803,7 +248803,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		SPN = {
+		SPH = {
 			capital = suphanburi
 			culture = lawa_culture
 			religion = theravada
@@ -248893,7 +248893,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		KAL = {
+		KLQ = {
 			capital = kale
 			culture = zo_culture
 			religion = mizo_religion
@@ -249028,7 +249028,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		BPR = {
+		PYY = {
 			capital = pyay
 			culture = burmese_culture
 			religion = theravada
@@ -249163,7 +249163,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		TNG = {
+		TNJ = {
 			capital = taungoo
 			culture = burmese_culture
 			religion = theravada
@@ -249388,7 +249388,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		TSM = {
+		TNM = {
 			capital = tenasserim
 			culture = mon_culture
 			religion = theravada
@@ -249523,7 +249523,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		MKN = {
+		HTM = {
 			capital = thaungdut
 			culture = zo_culture
 			religion = mizo_religion
@@ -249613,7 +249613,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		HKM = {
+		PTO = {
 			capital = putao
 			culture = jingpo_culture
 			religion = jingpo_religion
@@ -249658,7 +249658,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		WNT = {
+		WUT = {
 			capital = wuntho
 			culture = kado_culture
 			religion = theravada
@@ -250783,7 +250783,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		KED = {
+		KEH = {
 			capital = kedah
 			culture = malay_culture
 			religion = mahayana
@@ -250989,7 +250989,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		MNJ = {
+		PAK = {
 			capital = manjung
 			culture = malay_culture
 			religion = mahayana
@@ -251396,7 +251396,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		PUA = {
+		PHB = {
 			capital = pua
 			culture = khon_muang_culture
 			religion = theravada
@@ -252127,7 +252127,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		MTG = {
+		HSW = {
 			capital = hsenwi
 			culture = palaung_culture
 			religion = palaung_religion
@@ -252217,7 +252217,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		KTG = {
+		KGT = {
 			capital = kengtung
 			culture = wa_culture
 			religion = wa_religion
@@ -252262,7 +252262,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		MGT = {
+		MNW = {
 			capital = mongmit
 			culture = palaung_culture
 			religion = palaung_religion
@@ -252307,7 +252307,7 @@ countries = {
 				outward_vs_inward = 10
 			}
 		}
-		MNI = {
+		MOW = {
 			capital = mongnai
 			culture = karen_culture
 			religion = karen_religion
@@ -252769,7 +252769,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		SGU = {
+		LRK = {
 			capital = sanggau
 			culture = bidayuh_culture
 			religion = hindu
@@ -253096,7 +253096,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		SMB = {
+		SBS = {
 			capital = ngabang
 			culture = bidayuh_culture
 			religion = hindu
@@ -254295,7 +254295,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		KKG = {
+		LRM = {
 			capital = kutai_lama
 			culture = kutai_culture
 			religion = hindu
@@ -254513,7 +254513,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		SBG = {
+		SBO = {
 			capital = santubong
 			culture = bidayuh_culture
 			religion = kaharingan_religion
@@ -254731,7 +254731,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		SBU = {
+		UEK = {
 			capital = selimbau
 			culture = iban_culture
 			religion = pengarap_asal_religion
@@ -254949,7 +254949,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		BAI = {
+		BNP = {
 			capital = banggai
 			culture = banggai_culture
 			religion = banunut_religion
@@ -255058,7 +255058,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		BTE = {
+		BNQ = {
 			capital = bone
 			culture = buginese_culture
 			religion = tolotang_religion
@@ -255276,7 +255276,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		BTN = {
+		BUT = {
 			capital = kotano_muna
 			culture = muna_culture
 			religion = buton_religion
@@ -255385,7 +255385,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		BGG = {
+		DOL = {
 			capital = sigi
 			culture = kaili_culture
 			religion = tomanuru_religion
@@ -255494,7 +255494,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		GRT = {
+		GNT = {
 			capital = gorontalo
 			culture = gorontalo_culture
 			religion = gorontalo_religion
@@ -255603,7 +255603,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		RRU = {
+		MKS = {
 			capital = gowa
 			culture = makassarese_culture
 			religion = tolotang_religion
@@ -255712,7 +255712,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		PKR = {
+		MMU = {
 			capital = balanipa
 			culture = mandarese_culture
 			religion = aluk_religion
@@ -255821,7 +255821,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		BLN = {
+		MDO = {
 			capital = manado
 			culture = minahasan_culture
 			religion = malesung_religion
@@ -256911,7 +256911,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		BLI = {
+		BLX = {
 			capital = samprangan
 			culture = balinese_culture
 			religion = hindu
@@ -257020,7 +257020,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		LRT = {
+		FLE = {
 			capital = larantuka
 			culture = lamaholot_culture
 			religion = kirin_koda_religion
@@ -257129,7 +257129,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		BIM = {
+		SMW = {
 			capital = dompu
 			culture = dompu_culture
 			religion = tolotang_religion
@@ -257238,7 +257238,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		WHL = {
+		TIV = {
 			capital = laran
 			culture = tetum_culture
 			religion = mahayana
@@ -257347,7 +257347,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		MOO = {
+		TTB = {
 			capital = ternate
 			culture = ternate_culture
 			religion = kolano_religion
@@ -257456,7 +257456,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		BAC = {
+		TDR = {
 			capital = tidore
 			culture = tidore_culture
 			religion = kolano_religion
@@ -257565,7 +257565,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		IBL = {
+		IBA = {
 			capital = ibalong
 			culture = bicolano_culture
 			religion = anitism_religion
@@ -257674,7 +257674,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		MNA = {
+		KGL = {
 			capital = maynila
 			culture = tagalog_culture
 			religion = hindu
@@ -257892,7 +257892,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		TYY = {
+		PAW = {
 			capital = taytay
 			culture = cuyonon_culture
 			religion = anitism_religion
@@ -258110,7 +258110,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		PGS = {
+		SMQ = {
 			capital = binalatongan
 			culture = pangasinan_culture
 			religion = hindu
@@ -258219,7 +258219,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		LNO = {
+		AGS = {
 			capital = malabang
 			culture = iranun_culture
 			religion = anitism_religion
@@ -258328,7 +258328,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		BTU = {
+		AUA = {
 			capital = butuan
 			culture = manobo_culture
 			religion = anitism_religion
@@ -258437,7 +258437,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		MGD = {
+		MNV = {
 			capital = kuta_watu
 			culture = iranun_culture
 			religion = anitism_religion
@@ -258546,7 +258546,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		KML = {
+		SLQ = {
 			capital = maimbung
 			culture = tausug_culture
 			religion = hindu
@@ -258764,7 +258764,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		SML = {
+		ZMB = {
 			capital = samboangan
 			culture = subanon_culture
 			religion = hindu
@@ -258982,7 +258982,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		BOL = {
+		CNY = {
 			capital = singhapala
 			culture = cebuano_culture
 			religion = hindu
@@ -259963,7 +259963,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		INR = {
+		RIA = {
 			capital = rengat
 			culture = malay_culture
 			religion = mahayana
@@ -260561,7 +260561,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		BUS = {
+		BUQ = {
 			capital = barus
 			culture = batak_culture
 			religion = mahayana
@@ -260788,7 +260788,7 @@ countries = {
 				mysticism_vs_jurisprudence = 20
 			}
 		}
-		PSA = {
+		NRC = {
 			capital = pasai
 			culture = acehnese_culture
 			religion = sunni
@@ -260906,7 +260906,7 @@ countries = {
 				mysticism_vs_jurisprudence = 20
 			}
 		}
-		PNI = {
+		PAF = {
 			capital = pannai
 			culture = malay_culture
 			religion = mahayana
@@ -261572,7 +261572,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		VNA = {
+		MBN = {
 			capital = maguela
 			culture = mboma
 			religion = bantu_religion
@@ -261624,7 +261624,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		NSU = {
+		KIN = {
 			capital = ngimbo_amburi
 			culture = solongo
 			religion = bantu_religion
@@ -261914,7 +261914,7 @@ countries = {
 				outward_vs_inward = 0
 			}
 		}
-		DBE = {
+		DBA = {
 			capital = manadeley
 			culture = afar_culture
 			religion = sunni
@@ -262521,7 +262521,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		DHK = {
+		BLW = {
 			capital = massawa
 			culture = tigre
 			religion = miaphysite
@@ -262606,7 +262606,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		BZN = {
+		BZI = {
 			capital = tesenei
 			culture = kunama_culture
 			religion = anna_religion
@@ -263381,7 +263381,7 @@ countries = {
 				outward_vs_inward = 0
 			}
 		}
-		HDY = {
+		HDI = {
 			capital = hadiya
 			culture = gurage
 			religion = sunni
@@ -263556,7 +263556,7 @@ countries = {
 				outward_vs_inward = 0
 			}
 		}
-		DAM = {
+		SDM = {
 			capital = bossa
 			culture = sidama_culture
 			religion = sunni
@@ -264544,7 +264544,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		SKN = {
+		SUQ = {
 			capital = suakin
 			culture = beja_culture
 			religion = sunni
@@ -264736,7 +264736,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		HRL = {
+		ADL = {
 			capital = harar
 			culture = harla_culture
 			religion = sunni
@@ -265427,7 +265427,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TDE = {
+		MJE = {
 			capital = alula
 			culture = somali_culture
 			religion = sunni
@@ -265599,7 +265599,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		MDI = {
+		BNR = {
 			capital = mogadishu
 			culture = somali_culture
 			religion = sunni
@@ -266041,7 +266041,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		WNA = {
+		MAW = {
 			capital = mumias
 			culture = luhya_culture
 			religion = bantu_religion
@@ -266095,7 +266095,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		AGH = {
+		MOQ = {
 			capital = mozambique
 			culture = makhuwa_culture
 			religion = bantu_religion
@@ -266157,7 +266157,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		QLM = {
+		UCU = {
 			capital = quelimane
 			culture = makhuwa_culture
 			religion = bantu_religion
@@ -266921,7 +266921,7 @@ countries = {
 				outward_vs_inward = -80
 			}
 		}
-		PTE = {
+		LAP = {
 			capital = lamu
 			culture = swahili_culture
 			religion = sunni
@@ -267007,7 +267007,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		MLI = {
+		LWF = {
 			capital = malindi
 			culture = swahili_culture
 			religion = sunni
@@ -267386,7 +267386,7 @@ countries = {
 				outward_vs_inward = -80
 			}
 		}
-		PEM = {
+		ZNB = {
 			capital = zanzibar
 			culture = swahili_culture
 			religion = sunni
@@ -267483,7 +267483,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		BMB = {
+		COJ = {
 			capital = ngazidja
 			culture = swahili_culture
 			religion = bantu_religion
@@ -267545,7 +267545,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		ABV = {
+		ATN = {
 			capital = ambovontany
 			culture = tandroy_culture
 			religion = sunni
@@ -267608,7 +267608,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		ZFI = {
+		ATE = {
 			capital = manabondro
 			culture = antaisaka_culture
 			religion = sunni
@@ -267671,7 +267671,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		BMK = {
+		NRR = {
 			capital = bemanevika
 			culture = betsimisaraka_culture
 			religion = fomba_gasy_religion
@@ -267733,7 +267733,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		VOH = {
+		AAK = {
 			capital = vohemar
 			culture = swahili_culture
 			religion = sunni
@@ -267796,7 +267796,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		NTL = {
+		IBO = {
 			capital = boeny
 			culture = sakalava_culture
 			religion = fomba_gasy_religion
@@ -267858,7 +267858,7 @@ countries = {
 				outward_vs_inward = -30
 			}
 		}
-		MTO = {
+		MAX = {
 			capital = maintirano
 			culture = sakalava_culture
 			religion = fomba_gasy_religion
@@ -273410,7 +273410,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		GFS = {
+		DJR = {
 			capital = gafsa
 			culture = tunisian
 			religion = sunni
@@ -274681,7 +274681,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		DJE = {
+		CTS = {
 			capital = ghadames
 			culture = eastern_amazigh
 			religion = ibadi
@@ -275101,7 +275101,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		MZB = {
+		MZC = {
 			capital = ghardaia
 			culture = mozabite
 			religion = ibadi
@@ -275206,7 +275206,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		OGL = {
+		OUG = {
 			capital = ouargla
 			culture = mozabite
 			religion = ibadi
@@ -275416,7 +275416,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TGT = {
+		TUG = {
 			capital = touggourt
 			culture = mozabite
 			religion = ibadi
@@ -275521,7 +275521,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		INH = {
+		INM = {
 			capital = inhambane
 			culture = tsonga_culture
 			religion = bantu_religion
@@ -275730,7 +275730,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		SFA = {
+		PUG = {
 			capital = sofala
 			culture = shona_culture
 			religion = bantu_religion
@@ -276045,7 +276045,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		OWO = {
+		NRN = {
 			capital = ondo
 			culture = yoruba
 			religion = isese_religion
@@ -276639,7 +276639,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		KET = {
+		FON = {
 			capital = ketu
 			culture = yoruba
 			religion = isese_religion
@@ -276749,7 +276749,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		DGB = {
+		DAG = {
 			capital = yendi
 			culture = dagbani
 			religion = buyli_religion
@@ -276802,7 +276802,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		MPR = {
+		MMP = {
 			capital = tirekka
 			culture = mamprusi
 			religion = naa_wuni_religion
@@ -277279,7 +277279,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		KNG = {
+		KOH = {
 			capital = kong
 			culture = dagbani
 			religion = buyli_religion
@@ -277334,7 +277334,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		NUP = {
+		NPE = {
 			capital = bida
 			culture = nupe
 			religion = isese_religion
@@ -277645,7 +277645,7 @@ countries = {
 				individualism_vs_communalism = 60
 			}
 		}
-		IJB = {
+		IEB = {
 			capital = eko
 			culture = yoruba
 			religion = isese_religion
@@ -277755,7 +277755,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		IFE = {
+		IFB = {
 			capital = ife
 			culture = yoruba
 			religion = isese_religion
@@ -277810,7 +277810,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		ISO = {
+		IGB = {
 			capital = oke_ila
 			culture = yoruba
 			religion = isese_religion
@@ -278202,7 +278202,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		GUR = {
+		NUN = {
 			capital = nungu
 			culture = gurma
 			religion = rogo_miki_religion
@@ -278255,7 +278255,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		BSM = {
+		BOM = {
 			capital = boussouma
 			culture = mossi
 			religion = rogo_miki_religion
@@ -278308,7 +278308,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		TEN = {
+		TED = {
 			capital = tenkodogo
 			culture = mossi
 			religion = rogo_miki_religion
@@ -278361,7 +278361,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		TFK = {
+		HOM = {
 			capital = bourem
 			culture = songhai
 			religion = sunni
@@ -278429,7 +278429,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TMK = {
+		GAE = {
 			capital = gao
 			culture = songhai
 			religion = sunni
@@ -278837,7 +278837,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		SGH = {
+		AGI = {
 			capital = awlil
 			culture = godala_culture
 			religion = godala_religion
@@ -279685,7 +279685,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		DAA = {
+		KTI = {
 			capital = katsina
 			culture = hausa
 			religion = bori_religion
@@ -280358,7 +280358,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		KBR = {
+		MCB = {
 			capital = macina
 			culture = bambara
 			religion = sunni
@@ -280546,7 +280546,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		GWI = {
+		GWK = {
 			capital = sya
 			culture = mossi
 			religion = rogo_miki_religion
@@ -280601,7 +280601,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		YAT = {
+		YAG = {
 			capital = yatenga
 			culture = mossi
 			religion = rogo_miki_religion
@@ -280912,7 +280912,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		ONO = {
+		ONA = {
 			capital = tsikahiotsisto
 			culture = onondagega_culture
 			religion = iroquoian_totemism
@@ -280950,7 +280950,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		GYO = {
+		GYH = {
 			capital = skaniatares
 			culture = gayogohono_culture
 			religion = iroquoian_totemism
@@ -280988,7 +280988,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		ONN = {
+		OON = {
 			capital = canadaigua
 			culture = onondowaga_culture
 			religion = iroquoian_totemism
@@ -281334,7 +281334,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		CUL = {
+		TCO = {
 			capital = tetzcoco
 			culture = nahua_culture
 			religion = nahuatl
@@ -281374,7 +281374,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TNC = {
+		AHC = {
 			capital = azcapotzalco
 			culture = nahua_culture
 			religion = nahuatl
@@ -281414,7 +281414,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		QLL = {
+		TLH = {
 			capital = huaxtepec
 			culture = nahua_culture
 			religion = nahuatl
@@ -281454,7 +281454,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		YCH = {
+		TLF = {
 			capital = tlapan
 			culture = mephaa_culture
 			religion = mesoamerican
@@ -281494,7 +281494,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		YOH = {
+		YOL = {
 			capital = chiautla
 			culture = nahua_culture
 			religion = nahuatl
@@ -281534,7 +281534,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TLA = {
+		YOT = {
 			capital = tecoanapa
 			culture = mephaa_culture
 			religion = nahuatl
@@ -281574,7 +281574,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TPT = {
+		CIF = {
 			capital = zacatollan
 			culture = tolimec_culture
 			religion = nahuatl
@@ -281614,7 +281614,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		ATO = {
+		TPO = {
 			capital = tollantzinco
 			culture = iztachichimecah_culture
 			religion = chichimecah_religion
@@ -281694,7 +281694,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		QIG = {
+		TTT = {
 			capital = tututepec
 			culture = mixtec_culture
 			religion = mesoamerican
@@ -281734,7 +281734,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		THT = {
+		THC = {
 			capital = tehuantepec
 			culture = zapotec_culture
 			religion = mesoamerican
@@ -281774,7 +281774,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TCQ = {
+		TCI = {
 			capital = juxtlahuaca
 			culture = mixtec_culture
 			religion = nahuatl
@@ -281814,7 +281814,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		COI = {
+		COX = {
 			capital = yucucui
 			culture = zapotec_culture
 			religion = mesoamerican
@@ -281854,7 +281854,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		YAU = {
+		CYL = {
 			capital = zaachila
 			culture = zapotec_culture
 			religion = mesoamerican
@@ -281894,7 +281894,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		CCN = {
+		TTI = {
 			capital = teotitlan
 			culture = popoloca_culture
 			religion = mesoamerican
@@ -281934,7 +281934,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		CSM = {
+		TCT = {
 			capital = tozlan
 			culture = nahua_culture
 			religion = nahuatl
@@ -281974,7 +281974,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TSE = {
+		AEP = {
 			capital = ozumacin
 			culture = mixtec_culture
 			religion = mesoamerican
@@ -282014,7 +282014,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		CTX = {
+		CEX = {
 			capital = otatitlan
 			culture = nahua_culture
 			religion = nahuatl
@@ -282054,7 +282054,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		CTC = {
+		CCM = {
 			capital = coatlicamac
 			culture = zoque_culture
 			religion = nahuatl
@@ -282094,7 +282094,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		CTZ = {
+		CZA = {
 			capital = coatzacoalco
 			culture = nahua_culture
 			religion = nahuatl
@@ -282134,7 +282134,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		CUO = {
+		CCC = {
 			capital = cuauhtochco
 			culture = nahua_culture
 			religion = nahuatl
@@ -282174,7 +282174,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		XIC = {
+		CMH = {
 			capital = xicochimalco
 			culture = nahua_culture
 			religion = nahuatl
@@ -282214,7 +282214,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TLX = {
+		TXC = {
 			capital = cholollan
 			culture = nahua_culture
 			religion = nahuatl
@@ -282254,7 +282254,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		IXT = {
+		TTD = {
 			capital = zacatlan
 			culture = otomanguean_culture
 			religion = chichimecah_religion
@@ -282294,7 +282294,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TPY = {
+		TPE = {
 			capital = tepexi
 			culture = popoloca_culture
 			religion = mesoamerican
@@ -282334,7 +282334,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		PPT = {
+		TTQ = {
 			capital = tlatlauquitepec
 			culture = totonac_culture
 			religion = mayan
@@ -282374,7 +282374,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		MZT = {
+		XAA = {
 			capital = xalapa
 			culture = nahua_culture
 			religion = nahuatl
@@ -282414,7 +282414,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		HST = {
+		TXA = {
 			capital = pantepec
 			culture = nahua_culture
 			religion = nahuatl
@@ -282454,7 +282454,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TZI = {
+		TZN = {
 			capital = tzintzuntzan
 			culture = purepecha_culture
 			religion = mesoamerican
@@ -282494,7 +282494,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		CRK = {
+		CUF = {
 			capital = churumekua
 			culture = purepecha_culture
 			religion = mesoamerican
@@ -282654,7 +282654,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		AMP = {
+		CLF = {
 			capital = coliman
 			culture = teco_culture
 			religion = nahuatl
@@ -282694,7 +282694,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TCC = {
+		TCA = {
 			capital = teloloapan
 			culture = chontal_culture
 			religion = nahuatl
@@ -282734,7 +282734,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TCH = {
+		TMP = {
 			capital = temascaltepec
 			culture = nahua_culture
 			religion = nahuatl
@@ -282774,7 +282774,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		MAT = {
+		MTT = {
 			capital = tollohcan
 			culture = matlatzinca_culture
 			religion = nahuatl
@@ -282814,7 +282814,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		XIL = {
+		XIT = {
 			capital = xilotepec
 			culture = otomanguean_culture
 			religion = chichimecah_religion
@@ -282854,7 +282854,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TZP = {
+		TTP = {
 			capital = huayacocotla
 			culture = huastec_culture
 			religion = mayan
@@ -282894,7 +282894,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TZH = {
+		MZL = {
 			capital = oxtlipan
 			culture = huastec_culture
 			religion = mayan
@@ -282934,7 +282934,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		OZL = {
+		HTE = {
 			capital = tamtoc
 			culture = huastec_culture
 			religion = mayan
@@ -282974,7 +282974,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TZE = {
+		ZIA = {
 			capital = quechula
 			culture = tzeltal_culture
 			religion = mayan
@@ -283214,7 +283214,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		CNL = {
+		PUL = {
 			capital = calkini
 			culture = yucatec_culture
 			religion = mayan
@@ -283414,7 +283414,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		SAY = {
+		TCN = {
 			capital = tlamazolan
 			culture = purepecha_culture
 			religion = mesoamerican
@@ -283454,7 +283454,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		CCL = {
+		CUP = {
 			capital = cuzalapa
 			culture = otomanguean_culture
 			religion = chichimecah_religion
@@ -283494,7 +283494,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TMT = {
+		TMQ = {
 			capital = tomatlan
 			culture = otomanguean_culture
 			religion = chichimecah_religion
@@ -283534,7 +283534,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TAA = {
+		CCO = {
 			capital = tlalpan
 			culture = nahua_culture
 			religion = nahuatl
@@ -283574,7 +283574,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		ETZ = {
+		AUL = {
 			capital = autlan
 			culture = nahua_culture
 			religion = nahuatl
@@ -283614,7 +283614,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TZZ = {
+		AHL = {
 			capital = tzapotzingo
 			culture = huichol_culture
 			religion = chichimecah_religion
@@ -283654,7 +283654,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		SNT = {
+		AZN = {
 			capital = xalisco
 			culture = nahua_culture
 			religion = nahuatl
@@ -283694,7 +283694,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TNL = {
+		TLJ = {
 			capital = coinan
 			culture = tonala_culture
 			religion = chichimecah_religion
@@ -283734,7 +283734,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		MIT = {
+		TCL = {
 			capital = xalostotitlan
 			culture = tonala_culture
 			religion = chichimecah_religion
@@ -283854,7 +283854,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		KAQ = {
+		KKI = {
 			capital = kakol_kiej
 			culture = kaqchikel_culture
 			religion = mayan
@@ -283894,7 +283894,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		QAN = {
+		CCU = {
 			capital = pismachi
 			culture = kiche_culture
 			religion = mayan
@@ -283974,7 +283974,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		KUS = {
+		KKT = {
 			capital = kuskatan
 			culture = pipil_culture
 			religion = nahuatl
@@ -284014,7 +284014,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		TEY = {
+		SWK = {
 			capital = ialophaybo
 			culture = tanoan_culture
 			religion = kachina_religion
@@ -284041,7 +284041,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		XOC = {
+		TLK = {
 			capital = xochipillan
 			culture = caxcan_culture
 			religion = chichimecah_religion
@@ -284108,7 +284108,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		TAI = {
+		MGC = {
 			capital = teyuna
 			culture = tayrona_culture
 			religion = naoma_religion
@@ -284135,7 +284135,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		ZIP = {
+		CUS = {
 			capital = chunsua
 			culture = muisca_culture
 			religion = muisca_religion
@@ -284162,7 +284162,7 @@ countries = {
 				outward_vs_inward = 50
 			}
 		}
-		CAV = {
+		HTU = {
 			capital = calvas
 			culture = palta_culture
 			religion = pi_religion
@@ -284258,7 +284258,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		ICM = {
+		ISM = {
 			capital = ishma
 			culture = ychsma_culture
 			religion = inti
@@ -284290,7 +284290,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		CIC = {
+		ICA = {
 			capital = chinchay
 			culture = chincha_culture
 			religion = chincha_religion
@@ -284322,7 +284322,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		CHJ = {
+		CLH = {
 			capital = atico
 			culture = churajon_culture
 			religion = inti
@@ -284450,7 +284450,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		MYM = {
+		WAC = {
 			capital = allpas
 			culture = chanka_culture
 			religion = chanka_religion
@@ -284482,7 +284482,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		URC = {
+		HUP = {
 			capital = huaman_karpa
 			culture = chanka_culture
 			religion = chanka_religion
@@ -284514,7 +284514,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		PCO = {
+		TCS = {
 			capital = tucssa
 			culture = wari_culture
 			religion = inti
@@ -284632,7 +284632,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		LUP = {
+		HTQ = {
 			capital = chucuito
 			culture = aimara_culture
 			religion = inti
@@ -284664,7 +284664,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		PCJ = {
+		TIW = {
 			capital = axawiri
 			culture = aimara_culture
 			religion = inti
@@ -284792,7 +284792,7 @@ countries = {
 				outward_vs_inward = -20
 			}
 		}
-		CSU = {
+		ACM = {
 			capital = pikillaqta
 			culture = wari_culture
 			religion = inti
@@ -284882,7 +284882,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		CUI = {
+		MRU = {
 			capital = markahuamachuco
 			culture = wari_culture
 			religion = inti
@@ -284978,7 +284978,7 @@ countries = {
 				outward_vs_inward = -40
 			}
 		}
-		HAW = {
+		HWI = {
 			capital = kohala
 			culture = kanaka_maoli_culture
 			religion = tapu_religion
@@ -285012,7 +285012,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		MUI = {
+		MUZ = {
 			capital = o_ahu
 			culture = kanaka_maoli_culture
 			religion = tapu_religion
@@ -285216,7 +285216,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		YAP = {
+		YAF = {
 			capital = yap
 			culture = yap_culture
 			religion = yanolop_religion
@@ -285250,7 +285250,7 @@ countries = {
 				outward_vs_inward = -50
 			}
 		}
-		KAM = {
+		BME = {
 			capital = kaimana
 			culture = buruwai_culture
 			religion = imunu_religion

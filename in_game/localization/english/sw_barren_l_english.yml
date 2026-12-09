@@ -1,0 +1,8 @@
+﻿l_english:
+ rule_sw_barren_colonisation: "The Empty Half of the World"
+ setting_sw_barren_until_discovery: "Closed until the Age of Discovery"
+ setting_sw_barren_until_discovery_desc: "One half was lost in the snap. The empty land can be colonised once the [ShowAgeName('age_3_discovery')] begins in 1437."
+ setting_sw_barren_closed_forever: "Closed forever"
+ setting_sw_barren_closed_forever_desc: "One half was lost in the snap. The empty land can never be colonised."
+ setting_sw_barren_open: "Open to colonists from the start"
+ setting_sw_barren_open_desc: "One half was lost in the snap. The empty land can be colonised from the start."

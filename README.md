@@ -31,7 +31,9 @@ Generated files are committed, so the mod works without running the tools.
    `in_game/map_data`, `in_game/setup`, `in_game/localization/english`, `main_menu/setup`.
 2. Run `python tools/generate.py` (Python 3, no extra packages), then
    `python tools/generate.py --variant europe` and `--variant asia` for the submods
-   (written to `../Shattered World - Europe` and `../Shattered World - Asia`).
+   (written to `../Shattered World - Europe` and `../Shattered World - Asia`), and
+   `--bookmark areas`, `--bookmark europe` and `--bookmark asia` for the extra bookmarks
+   (written to `main_menu/setup/sw_*`).
 3. Run `../sync.py`, check `docs/GENERATED.md` and the game's `error.log`, then commit.
 
 Scope (which regions become nations / go barren) is set in `tools/scope.py`.

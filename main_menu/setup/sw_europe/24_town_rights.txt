@@ -1,0 +1,1 @@
+include = "setup/1337/24_town_rights"

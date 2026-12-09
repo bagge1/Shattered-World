@@ -2,7 +2,7 @@
   "name": "Shattered World",
   "id": "shattered_world",
   "version": "1.0",
-  "supported_game_version": "1.*",
+  "supported_game_version": "1.4.*",
   "short_description": "Every province in Europe, North Africa, the Levant and Anatolia starts as its own independent monarchy. Conquer the region and reform a lost country",
   "tags": [
     "Alternative History",
